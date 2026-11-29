@@ -6,3 +6,6 @@ Reedição da J405 (que já era reedição da J308) com a data nova, a pedido do
 - SEGUNDA-FEIRA · 30/11 · 19H (com o ponto vermelho)
 - MESA DE CONSELHO
 - sala fechada · empresas selecionadas
+
+## Versão story (9:16)
+- `instagram/story-01.png` (1080x1920): mesma arte, foto mais alta e o bloco de texto subido pra ficar fora da faixa de baixo do story (resposta/curtir).
