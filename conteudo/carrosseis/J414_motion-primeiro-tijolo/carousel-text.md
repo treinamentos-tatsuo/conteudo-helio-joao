@@ -29,6 +29,12 @@ No pilar Crescimento do MBV, crescer não vem do plano perfeito. Vem de decidir 
 
 Qual tijolo da sua empresa está no nível há meses e ainda não foi assentado?
 
+Dia 7 de dezembro o Hélio Tatsuo dá uma aula sobre como preparar a sua empresa pra 2027. Comenta 2027 que a gente te manda o link da inscrição.
+
+Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
+
+(30/11/2026: CTA da aula de 07/12, palavra 2027, mesmo caminho do J428 e do reel de cultura. Na terceira pessoa porque o perfil é da Academy. Publicar antes de 07/12.)
+
 ## Arquivos
 - `motion/cena.html`: a animação (SVG + HTML, função `renderAt(t)`).
 - `motion/render.js`: `node render.js previa 1,4,9` (grade de quadros) e `node render.js video saida.mp4` (MP4 30 fps), rodando da raiz do repositório.
