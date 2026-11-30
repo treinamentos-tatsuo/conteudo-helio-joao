@@ -1,0 +1,24 @@
+{
+ "images": [
+  {
+   "n": 2,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: close-up of a paper wall calendar on an office desk in a Brazilian company, a hand turning the last page of December to reveal January, under it a messy pile of printed invoices and tax receipts, a cold cup of coffee, early morning window light, sense of a deadline arriving. Camera slightly above, the calendar in the upper half of the frame, empty dark desk space at the bottom of the image."
+  },
+  {
+   "n": 4,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: a large magnifying glass held over a pile of printed invoices and receipts on a dark desk, behind it out of focus a computer monitor showing rows of data and graphs cross-referencing numbers, an auditor's hand holding the magnifier, tense investigative mood, no faces. Camera at desk level, subject in the upper half of the frame, empty dark space at the bottom of the image."
+  },
+  {
+   "n": 5,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: a traditional Brazilian street shop with its metal roll-up door half lowered, empty display window, while in the foreground a delivery van loaded with cardboard parcels drives past on the street, the shift from storefront to delivery, overcast daylight, no people facing camera. Camera at eye level across the street, subject in the upper half of the frame, empty space at the bottom of the image."
+  },
+  {
+   "n": 6,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: on a company owner's desk, a tall neat stack of paid tax payment slips stamped and clipped together on the left, and on the right an open blank management spreadsheet notebook with empty columns and a pen lying on it untouched, contrast between taxes paid and numbers nobody reads, dramatic side light. Camera slightly above, both objects in the upper half of the frame, empty dark desk space at the bottom of the image."
+  },
+  {
+   "n": 7,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: a man's hand hovering hesitantly over an old desktop calculator with a long paper roll half printed and torn, a pen lying across a sheet with crossed-out numbers, the decision being made by guess, uncertain mood, dim office light, no face visible. Camera close and slightly above, subject in the upper half of the frame, empty dark space at the bottom of the image."
+  }
+ ]
+}
