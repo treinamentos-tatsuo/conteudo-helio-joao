@@ -1006,5 +1006,5 @@ Opções de 09/11 pra última frase da semana:
 | 214 | Calo não se herda. (8.281 shares) | Calo não se empresta. | descartada (João 01/12: "não gostei") |
 | 215 | Varal frouxo não segura roupa. (5.087 shares) | Varal bambo não segura roupa. | aprovada 01/12 (post J434, dom 06/12) |
 | 216 | O peso procura quem aguenta. (4.371 shares) | A carga procura quem aguenta. | aprovada 01/12 (post J435, seg 07/12) |
-| 217 | Ninguém elogia o alicerce. (3.919) | Ninguém aplaude o alicerce. | em produção (post J436, qui 03/12; reserva no lugar do feijão) |
-| 218 | Parede torta começa no primeiro tijolo. (3.719) | Muro torto começa no primeiro tijolo. | em produção (post J437, sáb 05/12; reserva no lugar do calo) |
+| 217 | Ninguém elogia o alicerce. (3.919) | Ninguém aplaude o alicerce. | aprovada 01/12 (post J436, qui 03/12; reserva no lugar do feijão) |
+| 218 | Parede torta começa no primeiro tijolo. (3.719) | Muro torto começa no primeiro tijolo. | aprovada 01/12 (post J437, sáb 05/12; reserva no lugar do calo) |
