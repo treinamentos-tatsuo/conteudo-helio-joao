@@ -1,0 +1,24 @@
+{
+ "images": [
+  {
+   "n": 3,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: an enormous e-commerce fulfillment warehouse aisle, towering metal shelves packed with thousands of identical cardboard boxes stretching to the vanishing point, and in the foreground on the concrete floor a single cardboard box lying open and completely empty, cold industrial light, sense of selling a lot and keeping little. Subject in the upper half of the frame, empty dark space at the bottom of the image."
+  },
+  {
+   "n": 4,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: the back doors of a delivery van wide open at a loading dock at night, workers loading small cardboard parcels from a conveyor into the van, many small packages, motion and urgency, generic unbranded vehicle and boxes, no faces in focus. Subject in the upper half of the frame, empty dark space at the bottom of the image."
+  },
+  {
+   "n": 5,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: the front door of a Brazilian middle-class house, a customer's hands receiving a small cardboard parcel from a delivery courier, the courier's motorcycle blurred at the curb, morning light, convenience and speed, no faces, generic unbranded box. Subject in the upper half of the frame, empty dark space at the bottom of the image."
+  },
+  {
+   "n": 6,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: an old mechanical balance scale on a dark warehouse table, on one pan a cardboard shipping box, on the other pan a small pile of coins, the scale clearly tipped down on the side of the box, the coins lifted up, losing money on every sale, dramatic side light. Subject in the upper half of the frame, empty dark space at the bottom of the image."
+  },
+  {
+   "n": 7,
+   "prompt": "WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. Black and white documentary photojournalism photograph, high contrast, deep blacks, natural film grain, shot on 35mm, editorial newspaper style, realistic, no text, no logos, no readable letters anywhere. SCENE: close-up of a shop counter: a printed sales receipt with a price crossed out by hand with a pen, next to it a small gift box tied with a ribbon and a free shipping sticker without readable letters, a calculator nearby, an owner's hand hesitating over the receipt, giving away margin without counting. Subject in the upper half of the frame, empty dark space at the bottom of the image."
+  }
+ ]
+}
