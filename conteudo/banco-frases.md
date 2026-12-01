@@ -992,3 +992,17 @@ Opções de 09/11 pra última frase da semana:
 | 207 | dom 29 | quem se adapta resiste | Bambu enverga, mas não quebra. | candidata (= 113) |
 | 208 | seg 30 | o que não se alimenta morre | Fogo que ninguém alimenta apaga. | candidata |
 | 209 | seg 30 | é na dificuldade que se conhece o valor | Telhado bom se conhece na chuva. | candidata |
+
+## Lote 30 — campeãs do ano com imagem nova e 1-2 palavras trocadas (01/12, semana 01-07/12)
+
+> Pedido do João em 01/12. Ranking por shares no desempenho.json (pulled_at 15/11). A louça (J346, 9.732) ficou de fora por ser recente e já ser versão da calçada.
+
+| # | Original (shares) | Nova | Status |
+|---|---|---|---|
+| 210 | No raso não existe pressão. (40.864 shares) | No raso não nasce pérola. | em produção (post J429, ter 01/12) |
+| 211 | Cansar é um privilégio de quem está no jogo. (5.571)) | Cansar é um privilégio de quem está em campo. | em produção (post J430, qua 02/12) |
+| 212 | Sem pressão, o feijão não cozinha. (14.190 shares) | Sem pressão, o feijão não amolece. | em produção (post J431, qui 03/12) |
+| 213 | Calçada varrida não precisa de discurso. (12.435 shares) | Quintal varrido não precisa de discurso. | em produção (post J432, sex 04/12) |
+| 214 | Calo não se herda. (8.281 shares) | Calo não se empresta. | em produção (post J433, sáb 05/12) |
+| 215 | Varal frouxo não segura roupa. (5.087 shares) | Varal bambo não segura roupa. | em produção (post J434, dom 06/12) |
+| 216 | O peso procura quem aguenta. (4.371 shares) | A carga procura quem aguenta. | em produção (post J435, seg 07/12) |
