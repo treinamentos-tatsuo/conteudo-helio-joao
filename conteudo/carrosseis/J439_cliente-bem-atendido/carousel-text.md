@@ -12,4 +12,4 @@
 
 **Legenda:** `legenda.txt`, curta, primeira pessoa, puxa pro lucro (recompra custa menos que cliente novo), CTA pro link da bio.
 
-**Status:** entregue pra hoje (01/12), aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 01/12 ("salve na pasta com a legenda"). Etiquetada em 01/12 (mediana, 60-256 shares).
