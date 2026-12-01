@@ -999,10 +999,10 @@ Opções de 09/11 pra última frase da semana:
 
 | # | Original (shares) | Nova | Status |
 |---|---|---|---|
-| 210 | No raso não existe pressão. (40.864 shares) | No raso não nasce pérola. | em produção (post J429, ter 01/12) |
-| 211 | Cansar é um privilégio de quem está no jogo. (5.571)) | Cansar é um privilégio de quem está em campo. | em produção (post J430, qua 02/12) |
-| 212 | Sem pressão, o feijão não cozinha. (14.190 shares) | Sem pressão, o feijão não amolece. | em produção (post J431, qui 03/12) |
-| 213 | Calçada varrida não precisa de discurso. (12.435 shares) | Quintal varrido não precisa de discurso. | em produção (post J432, sex 04/12) |
-| 214 | Calo não se herda. (8.281 shares) | Calo não se empresta. | em produção (post J433, sáb 05/12) |
-| 215 | Varal frouxo não segura roupa. (5.087 shares) | Varal bambo não segura roupa. | em produção (post J434, dom 06/12) |
-| 216 | O peso procura quem aguenta. (4.371 shares) | A carga procura quem aguenta. | em produção (post J435, seg 07/12) |
+| 210 | No raso não existe pressão. (40.864 shares) | No raso não nasce pérola. | aprovada 01/12 (post J429, ter 01/12) |
+| 211 | Cansar é um privilégio de quem está no jogo. (5.571)) | Cansar é um privilégio de quem está em campo. | aprovada 01/12 (post J430, qua 02/12) |
+| 212 | Sem pressão, o feijão não cozinha. (14.190 shares) | Sem pressão, o feijão não amolece. | descartada (João 01/12: "não gostei") |
+| 213 | Calçada varrida não precisa de discurso. (12.435 shares) | Quintal varrido não precisa de discurso. | aprovada 01/12 (post J432, sex 04/12) |
+| 214 | Calo não se herda. (8.281 shares) | Calo não se empresta. | descartada (João 01/12: "não gostei") |
+| 215 | Varal frouxo não segura roupa. (5.087 shares) | Varal bambo não segura roupa. | aprovada 01/12 (post J434, dom 06/12) |
+| 216 | O peso procura quem aguenta. (4.371 shares) | A carga procura quem aguenta. | aprovada 01/12 (post J435, seg 07/12) |

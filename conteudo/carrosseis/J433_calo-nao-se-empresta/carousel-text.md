@@ -10,4 +10,4 @@
 
 **Dia sugerido:** sáb 05/12, 7h.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** REPROVADA pelo João em 01/12 ("as 3 e 5 não gostei"). Fica só no repositório; saiu do POSTS.

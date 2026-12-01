@@ -10,4 +10,4 @@
 
 **Dia sugerido:** dom 06/12, 7h.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 01/12 ("1, 2, 4, 6 e 7 aprovadas"). Etiquetada em 01/12 (mediana, 120-320 shares).
