@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;}
+  /* Slide 10 do repost: arte original do 94 (print de tweet) com o segundo paragrafo trocado pelo CTA 2027.
+     O primeiro paragrafo e o cabecalho ficam com os pixels originais. */
+  .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:url("../original/slide-10.png") 0 0/1080px 1350px no-repeat;}
+  /* papel limpo do proprio slide (faixa vazia de baixo) cobrindo o paragrafo antigo */
+  .patch{position:absolute;left:110px;top:762px;width:880px;height:260px;background:url("../original/slide-10.png") -110px -1050px/1080px 1350px no-repeat;}
+  .txt{position:absolute;left:143px;top:772px;font-family:'Source Serif 4',serif;font-size:42.7px;line-height:59px;color:#1a1a1a;white-space:nowrap;}
+  .txt b{font-weight:700;}
+</style>
+</head>
+<body><div class="slide">
+  <div class="patch"></div>
+  <div class="txt">Dia 7 de dezembro eu dou uma aula pra<br>preparar a sua empresa pra 2027.<br>Comenta "<b>2027</b>" que eu te mando o link.</div>
+</div></body>
+</html>
