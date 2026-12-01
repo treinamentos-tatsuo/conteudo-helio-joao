@@ -10,4 +10,4 @@
 
 **Dia sugerido:** seg 07/12, 7h.
 
-**Status:** APROVADA pelo João em 01/12 ("1, 2, 4, 6 e 7 aprovadas"). Etiquetada em 01/12 (mediana, 120-320 shares).
+**Status:** APROVADA pelo João em 01/12 ("1, 2, 4, 6 e 7 aprovadas"). Etiquetada em 01/12 (mediana, 120-256 shares).
