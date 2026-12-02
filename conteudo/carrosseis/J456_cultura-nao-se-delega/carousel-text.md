@@ -16,4 +16,4 @@ Dá pra contratar RH, pintar a missão na parede e fazer festa de fim de ano. Se
 
 Se quiser construir a cultura que você sonha pra sua empresa, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 60-256 shares). Entregue em POSTS/Frase foto/.

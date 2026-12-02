@@ -16,4 +16,4 @@ Já vi empresa com fila de cliente fechar as portas. Vendia muito, recebia em se
 
 Se quiser colocar o caixa da sua empresa sob controle, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 60-256 shares). Entregue em POSTS/Frase foto/.

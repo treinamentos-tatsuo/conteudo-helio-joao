@@ -16,4 +16,4 @@ Nenhum funcionário confia no dono porque ele pediu. Confia porque viu o dono cu
 
 Se quiser construir um time que confia em você, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 60-256 shares). Entregue em POSTS/Frase foto/.

@@ -16,4 +16,4 @@ Antes de dizer que o time não tem compromisso, vale olhar pra quem contratou, t
 
 Se quiser ter um time que seja motivo de orgulho, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 50-256 shares). Entregue em POSTS/Frase foto/.

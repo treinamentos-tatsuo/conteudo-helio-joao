@@ -16,4 +16,4 @@ Muito dono comemora o faturamento recorde e, no fim do mês, não consegue tirar
 
 Se quiser saber quanto a sua empresa realmente deixa pra você, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 80-256 shares). Entregue em POSTS/Frase foto/.
