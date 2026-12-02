@@ -12,4 +12,4 @@
 
 **Legenda:** `legenda.txt`, curta, primeira pessoa, lastro na Hoken em quatro continentes, CTA pro link da bio.
 
-**Status:** entregue em 02/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovado"). Etiquetada em 02/12 (mediana, 60-256 shares).
