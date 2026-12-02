@@ -1,21 +1,19 @@
-# J457 — Sem previsibilidade, você vende no achismo. (fotos do Hélio)
+# J457 — Cuidado na hora de reclamar do seu time. Ele é o seu espelho. (fotos do Hélio)
 
-**Origem:** João em 02/12 pediu frases fortes do próprio Hélio pra um post no modelo de 2 fotos com frase (referência mandada por ele) e depois "teria alguma fala dele que fala de planejamento". Garimpo nas transcrições do MBV; João escolheu 1, 3, 4, 5 e 6 ("cada uma com fotos diferentes das outras.. pode intercalar com fotos de palco, dele com pessoas na plateia e pod cast").
+**Origem:** João em 02/12 pediu frases fortes do próprio Hélio pro modelo de 2 fotos com frase. Primeira rodada (falas sobre planejamento: longo prazo, operacional, sonho vira plano, previsibilidade, boca a boca) foi apagada pelo João no mesmo dia: "deleta todas essas que vc fez agora.. as frases que eu queria eram essas aqui mantenha as fotos e mude para essas". Fotos mantidas; frase e legenda trocadas.
 
-**Fonte da frase:** dia 2, bloco de vendas ("se você não tem previsibilidade está sofrendo... venda baseada no acho, no feeling"); sem certeza de que quem fala é o Hélio.
+**Fonte da frase:** transcrição do MBV, dia 3, adaptada ("cuidado na hora que você começar a reclamar dos outros, lembre-se que ele é teu espelho").
 
 **Variante:** A, 2 faixas, modelo do J374 (Montserrat, linha pequena + linha grande por faixa, degradê no pé e na emenda).
 
-**Frase:** Sem previsibilidade, / você vende no achismo.
+**Frase:** Cuidado na hora de reclamar do seu time. / Ele é o seu espelho.
 
-**Fotos (v2, final):** palco com o gráfico do ângulo do vértice ao fundo, mesma sequência: cima `mbv-recebido-2026-11-06_11` (P&B, apontando pro gráfico), baixo `mbv-recebido-2026-11-06_12` (cor, mão erguida).
-
-**v1 (reprovada pelo João em 02/12, "o 4 não gostei das fotos mude"):** Parabellum 22/10, IMG_5663 e IMG_5665, com o telão vermelho cortado atrás. Guardada em `instagram/v1/` e `imagens/v1/`.
+**Fotos:** palco com o gráfico do ângulo do vértice ao fundo, mesma sequência: cima mbv-recebido-2026-11-06_11 (P&B), baixo mbv-recebido-2026-11-06_12 (cor).
 
 ## Legenda
 
-Tem empresa que vende bem num mês e passa aperto no outro, e o dono não sabe explicar por quê. Venda no achismo não deixa planejar contratação, estoque nem investimento. Em todas as empresas que construí, venda boa teve número antes de ter sorte.
+Antes de dizer que o time não tem compromisso, vale olhar pra quem contratou, treinou e cobra esse time. No meu caso, quase sempre o problema que eu enxergava nos outros começava em mim, e foi isso que mais me fez crescer como dono.
 
-Se quiser colocar previsibilidade nas vendas da sua empresa, o link tá na bio.
+Se quiser ter um time que seja motivo de orgulho, o link tá na bio.
 
-**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 40-200 shares).
+**Status:** aguardando aprovação do João. Etiqueta na aprovação.

@@ -1,19 +1,19 @@
-# J456 — Olha como o sonho muda quando ele vira plano. (fotos do Hélio)
+# J456 — Cultura não se delega. Ela começa e termina no dono. (fotos do Hélio)
 
-**Origem:** João em 02/12 pediu frases fortes do próprio Hélio pra um post no modelo de 2 fotos com frase (referência mandada por ele) e depois "teria alguma fala dele que fala de planejamento". Garimpo nas transcrições do MBV; João escolheu 1, 3, 4, 5 e 6 ("cada uma com fotos diferentes das outras.. pode intercalar com fotos de palco, dele com pessoas na plateia e pod cast").
+**Origem:** João em 02/12 pediu frases fortes do próprio Hélio pro modelo de 2 fotos com frase. Primeira rodada (falas sobre planejamento: longo prazo, operacional, sonho vira plano, previsibilidade, boca a boca) foi apagada pelo João no mesmo dia: "deleta todas essas que vc fez agora.. as frases que eu queria eram essas aqui mantenha as fotos e mude para essas". Fotos mantidas; frase e legenda trocadas.
 
-**Fonte da frase:** dia 1, adaptada (aluno que fechou o orçamento de 2027: "estão executando o plano, olha como o sonho muda").
+**Fonte da frase:** transcrição do MBV, dia 3, literal ("cultura não se delega, não é o RH que constrói, não é o mercado que define, ela começa e termina no dono").
 
 **Variante:** A, 2 faixas, modelo do J374 (Montserrat, linha pequena + linha grande por faixa, degradê no pé e na emenda).
 
-**Frase:** Olha como o sonho muda / quando ele vira plano.
+**Frase:** Cultura não se delega. / Ela começa e termina no dono.
 
 **Fotos:** plateia de braço erguido, MBV de julho: cima MBV-TATSUOAC-213 (31/07 09:33:35), baixo MBV-TATSUOAC-214 (09:34:05).
 
 ## Legenda
 
-Todo dono tem um sonho pra empresa. Enquanto ele fica só na cabeça, nada muda. Quando vira número, prazo e responsável, a empresa inteira começa a andar na mesma direção. Já vi isso acontecer muitas vezes, com dono que chegou sem plano nenhum.
+Dá pra contratar RH, pintar a missão na parede e fazer festa de fim de ano. Se o dono chega atrasado, fala mal do cliente e não cumpre o que promete, a cultura da empresa é essa. O time copia o que vê, não o que está escrito.
 
-Se quiser transformar o sonho da sua empresa em plano, o link tá na bio.
+Se quiser construir a cultura que você sonha pra sua empresa, o link tá na bio.
 
-**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 60-256 shares).
+**Status:** aguardando aprovação do João. Etiqueta na aprovação.
