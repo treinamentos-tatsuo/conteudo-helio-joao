@@ -8,7 +8,9 @@
 
 **Frase:** Sem previsibilidade, / você vende no achismo.
 
-**Fotos:** palco com a plateia em primeiro plano, Parabellum 22/10: cima IMG_5663 (cor), baixo IMG_5665 (P&B).
+**Fotos (v2, final):** palco com o gráfico do ângulo do vértice ao fundo, mesma sequência: cima `mbv-recebido-2026-11-06_11` (P&B, apontando pro gráfico), baixo `mbv-recebido-2026-11-06_12` (cor, mão erguida).
+
+**v1 (reprovada pelo João em 02/12, "o 4 não gostei das fotos mude"):** Parabellum 22/10, IMG_5663 e IMG_5665, com o telão vermelho cortado atrás. Guardada em `instagram/v1/` e `imagens/v1/`.
 
 ## Legenda
 
