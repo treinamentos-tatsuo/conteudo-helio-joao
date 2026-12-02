@@ -8,7 +8,7 @@ OUT.mkdir(exist_ok=True)
 
 # img, posição do foco (background-position), l1, l2, corpo (lista de parágrafos; ** = negrito)
 SLIDES = [
-    ("img-01.jpg", "50% 50%", "QUEM PAGA A CONTA<br>DO PAÍS", "É O DONO<br>DE EMPRESA.",
+    ("img-01.jpg", "50% 50%", "QUEM PAGA A CONTA<br>DO PAÍS", "É O DONO DE EMPRESA.",
      ["Eu não vou entrar na briga de Brasília. Mas esse número ensina."], ""),
     ("img-02.png", "50% 40%", "32,4% DO PIB", "VIRA IMPOSTO.",
      ["Em 2025, a carga tributária bateu o recorde da série do Tesouro Nacional, que começa em 2010."], ""),
@@ -23,15 +23,16 @@ SLIDES = [
      ["Eu já vi muito dono confundir cansaço com controle.",
       "**Trabalhar muito não mostra pra onde o dinheiro vai.**"], "1ª lição"),
     ("img-07.png", "50% 40%", "NÃO SABER COMO<br>O MÊS FECHA", "É FALTA DE NÚMERO.",
-     ["Lembra? Não é azar. É olhar o saldo do banco no lugar do resultado.",
-      "**Quem não mede, só descobre no fim do mês.**"], "2ª lição"),
+     ["Lembra? Você olha o saldo do banco, acha que sobrou e vai dormir tranquilo. No dia 10, o boleto mostra que não sobrou.",
+      "**Saldo no banco não é lucro. É dinheiro que já tem dono.**"], "2ª lição"),
     ("img-08.jpg", "50% 19%", "IMPOSTO NO RECORDE", "COBRA MARGEM<br>CONHECIDA.",
-     ["Com um terço da economia virando imposto, não sobra espaço pra preço no chute.",
-      "**Quem não sabe a margem paga o imposto com o próprio lucro.**"], "3ª lição"),
-    ("img-09.jpg", "50% 26%", "EM 38 ANOS DE EMPRESA,", "EU APRENDI UMA COISA.",
-     ["**A conta do país eu não escolho. A conta da minha empresa, sim.**"], ""),
+     ["Quem forma preço no chute trabalha o mês inteiro, paga o imposto, paga a folha, e o que sobra pra ele é o cansaço.",
+      "**Você vira sócio do imposto. O único sócio que não recebe.**"], "3ª lição"),
+    ("img-09.jpg", "50% 26%", "A CONTA DO PAÍS", "EU NÃO ESCOLHO.",
+     ["A da minha empresa, sim. Em 38 anos, eu vi muita empresa fechar com o imposto em dia e o dono sem saber a margem.",
+      "**Imposto pago não segura porta aberta.**"], ""),
     ("img-10.jpg", "50% 62%", "VOCÊ SABE COMO<br>O SEU MÊS", "VAI FECHAR?",
-     ["Se a resposta é \"depende\", quem decide é a sorte.",
+     ["Se a resposta é \"depende\", quem manda na sua empresa é o boleto, não você.",
       "**Dia 7 de dezembro eu dou uma aula pra preparar a sua empresa pra 2027. [[Comenta 2027]] que eu te mando o link.**"], ""),
 ]
 
@@ -87,7 +88,7 @@ for i, (img, pos, l1, l2, body, kick) in enumerate(SLIDES, 1):
   <div class="ft"><div class="h"><span class="dm"></span>@helio.tatsuo{seta}</div><div class="dots">{dots}</div></div>
 </div>
 <script>document.fonts.ready.then(()=>{{const h=document.querySelector('h1'),l=h.querySelector('.l1');let f=64;const n=l.querySelectorAll('br').length+1;
-while(l.getBoundingClientRect().height>n*f*1.2&&f>54){{f--;h.style.fontSize=f+'px'}}}});</script>
+while(l.getBoundingClientRect().height>n*f*1.2&&f>54){{f--;h.style.fontSize=f+'px'}}const l2=h.querySelector('.l2');if(!l2.innerHTML.includes('<br>')){{while(l2.getClientRects().length>1&&f>44){{f--;h.style.fontSize=f+'px'}}}}const t=document.querySelector('.txt');if(t.offsetTop>700){{t.style.top='700px';t.style.bottom='auto'}}}});</script>
 </body></html>"""
     (OUT / f"slide-{i:02d}.html").write_text(html, encoding="utf-8")
 print("ok", len(SLIDES))

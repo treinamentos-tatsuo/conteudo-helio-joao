@@ -1,10 +1,11 @@
-# J446 — Quem paga a conta do país é o dono de empresa (Carrossel Notícia, v1)
+# J446 — Quem paga a conta do país é o dono de empresa (Carrossel Notícia, v2)
 
 **Formato:** carrossel notícia (modelo `carrossel-noticia`, padrão J406, J413, J428 e J438).
 **Origem:** post do @leonardoleaoof ("Quem paga a conta do país não está em Brasília"), trazido pelo João em 01/12/2026. Regime de leitura: **tema**. Do post vem só a frase de entrada e a cena do dono que não sabe como o mês fecha. A tese dele, que a culpa é de Brasília, ficou de fora porque contradiz a doutrina ("a culpa nunca termina no governo; sempre volta pro dono"). O João escolheu a virada pro dono em 01/12. A foto dos ministros do STF também ficou de fora: é peça de deboche com rosto de autoridade, com risco jurídico.
 **Perfil:** collab @helio.tatsuo + Tatsuo Academy (capa em terceira pessoa).
 **Slides:** 10 (1080×1350).
 **Publicar:** antes de 07/12 (dia da aula do CTA).
+**v2 (02/12, pedido do João):** capa com a placa numa linha só; texto subido nos slides de corpo curto; slides 7 a 10 reescritos com mais acidez (a acidez mira a consequência, o boleto do dia 10 e a porta fechada, nunca o caráter do dono); o slide 9 trocou o "Em 38 anos eu aprendi uma coisa", que se repetia nos carrosséis notícia. A v1 está em `_rodadas/v1-aprovada-render1.md`.
 
 ## Declarações (passo 2c)
 
@@ -61,24 +62,25 @@ Eu já vi muito dono confundir cansaço com controle.
 **7 (2ª lição)**
 NÃO SABER COMO O MÊS FECHA
 **É FALTA DE NÚMERO.**
-Lembra? Não é azar. É olhar o saldo do banco no lugar do resultado.
-**Quem não mede, só descobre no fim do mês.**
+Lembra? Você olha o saldo do banco, acha que sobrou e vai dormir tranquilo. No dia 10, o boleto mostra que não sobrou.
+**Saldo no banco não é lucro. É dinheiro que já tem dono.**
 
 **8 (3ª lição)**
 IMPOSTO NO RECORDE
 **COBRA MARGEM CONHECIDA.**
-Com um terço da economia virando imposto, não sobra espaço pra preço no chute.
-**Quem não sabe a margem paga o imposto com o próprio lucro.**
+Quem forma preço no chute trabalha o mês inteiro, paga o imposto, paga a folha, e o que sobra pra ele é o cansaço.
+**Você vira sócio do imposto. O único sócio que não recebe.**
 
 **9**
-EM 38 ANOS DE EMPRESA,
-**EU APRENDI UMA COISA.**
-A conta do país eu não escolho. A conta da minha empresa, sim.
+A CONTA DO PAÍS
+**EU NÃO ESCOLHO.**
+A da minha empresa, sim. Em 38 anos, eu vi muita empresa fechar com o imposto em dia e o dono sem saber a margem.
+**Imposto pago não segura porta aberta.**
 
 **10 (CTA)**
 VOCÊ SABE COMO O SEU MÊS
 **VAI FECHAR?**
-Se a resposta é "depende", quem decide é a sorte.
+Se a resposta é "depende", quem manda na sua empresa é o boleto, não você.
 Dia 7 de dezembro eu dou uma aula pra preparar a sua empresa pra 2027. Comenta 2027 que eu te mando o link.
 
 ## Legenda (post)
@@ -91,11 +93,11 @@ Brasília você não controla. O fechamento do seu mês, sim.
 
 Primeira coisa: 14 horas por dia não é gestão. Tem muito dono confundindo cansaço com controle. Trabalhar muito não mostra pra onde o dinheiro vai.
 
-Segunda: não saber como o mês fecha é falta de número, não é azar. O dono olha o saldo do banco e acha que está olhando o resultado. Não está. O saldo mostra o que entrou e saiu, não o que sobrou.
+Segunda: não saber como o mês fecha é falta de número, não é azar. O dono olha o saldo do banco, acha que sobrou e vai dormir tranquilo. No dia 10, o boleto mostra que não sobrou. Saldo no banco não é lucro, é dinheiro que já tem dono.
 
-Terceira: imposto no recorde cobra margem conhecida. Quando um terço da economia vira imposto, não tem espaço pra preço no chute. Quem não sabe a margem do que vende paga o imposto com o próprio lucro e só percebe quando o caixa aperta.
+Terceira: imposto no recorde cobra margem conhecida. Quando um terço da economia vira imposto, não tem espaço pra preço no chute. Quem forma preço no chute trabalha o mês inteiro, paga o imposto, paga a folha, e o que sobra pra ele é o cansaço. Vira sócio do imposto, o único sócio que não recebe.
 
-A conta do país eu não escolho. A conta da minha empresa, sim. E a sua também.
+A conta do país eu não escolho. A da minha empresa, sim. Em 38 anos, eu vi muita empresa fechar com o imposto em dia e o dono sem saber a margem. Imposto pago não segura porta aberta.
 
 Então eu te pergunto: você sabe como o seu mês vai fechar?
 
