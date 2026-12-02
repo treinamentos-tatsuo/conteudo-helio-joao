@@ -18,4 +18,4 @@ Tem empresa que vende bem num mês e passa aperto no outro, e o dono não sabe e
 
 Se quiser colocar previsibilidade nas vendas da sua empresa, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 40-200 shares).

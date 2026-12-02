@@ -16,4 +16,4 @@ Todo dono tem um sonho pra empresa. Enquanto ele fica só na cabeça, nada muda.
 
 Se quiser transformar o sonho da sua empresa em plano, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 60-256 shares).

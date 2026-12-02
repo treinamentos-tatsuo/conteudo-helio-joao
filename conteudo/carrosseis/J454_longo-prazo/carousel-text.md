@@ -16,4 +16,4 @@ Todo mês aparece uma promessa de resultado rápido: a campanha milagrosa, o ata
 
 Se quiser construir uma empresa que dure, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 60-256 shares).

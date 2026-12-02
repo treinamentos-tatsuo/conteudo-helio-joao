@@ -16,4 +16,4 @@ Dono que passa o dia apagando incêndio não tem tempo de olhar pra onde a empre
 
 Se quiser sair do operacional e voltar a pensar o futuro da sua empresa, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 50-256 shares).

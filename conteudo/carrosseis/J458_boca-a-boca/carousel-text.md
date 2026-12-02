@@ -16,4 +16,4 @@ Boca a boca é ótimo, mas tem mês que chove indicação e mês que não aparec
 
 Se quiser montar um sistema de indicação na sua empresa, o link tá na bio.
 
-**Status:** aguardando aprovação do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 02/12 ("Aprovados"). Etiquetada em 02/12 (mediana, 50-256 shares).
