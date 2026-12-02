@@ -1,4 +1,4 @@
-# J446 — Quem paga a conta do país é o dono de empresa (Carrossel Notícia, v4)
+# J446 — Quem paga a conta do país é o dono de empresa (Carrossel Notícia, v5)
 
 **Formato:** carrossel notícia (modelo `carrossel-noticia`, padrão J406, J413, J428 e J438).
 **Origem:** post do @leonardoleaoof ("Quem paga a conta do país não está em Brasília"), trazido pelo João em 01/12/2026. Regime de leitura: **tema**. Do post vem só a frase de entrada e a cena do dono que não sabe como o mês fecha. A tese dele, que a culpa é de Brasília, ficou de fora porque contradiz a doutrina ("a culpa nunca termina no governo; sempre volta pro dono"). O João escolheu a virada pro dono em 01/12. A foto dos ministros do STF também ficou de fora: é peça de deboche com rosto de autoridade, com risco jurídico.
@@ -8,6 +8,7 @@
 **v2 (02/12, pedido do João):** capa com a placa numa linha só; texto subido nos slides de corpo curto; slides 7 a 10 reescritos com mais acidez (a acidez mira a consequência, o boleto do dia 10 e a porta fechada, nunca o caráter do dono); o slide 9 trocou o "Em 38 anos eu aprendi uma coisa", que se repetia nos carrosséis notícia. A v1 está em `_rodadas/v1-aprovada-render1.md`.
 **v3 (02/12, pedido do João):** mais acidez na fala dos slides 5, 7, 8 e 10. A v2 está em `_rodadas/v2.md`.
 **v4 (02/12, pedido do João):** corpo dos slides 5, 7, 8 e 10 resumido, mantendo a acidez. A v3 está em `_rodadas/v3.md`.
+**v5 (02/12, pedido do João):** títulos dos slides 5, 7, 8 e 10 reescritos na voz do Hélio, como lei ou pergunta que encurrala. A v4 está em `_rodadas/v4.md`.
 
 ## Declarações (passo 2c)
 
@@ -51,8 +52,8 @@ BRASÍLIA VOCÊ
 Reclamar do imposto não muda a alíquota. E não fecha o seu mês.
 
 **5**
-O FECHAMENTO DO MÊS,
-**ESSE VOCÊ CONTROLA.**
+QUEM FECHA O SEU MÊS
+**É VOCÊ, NÃO O GOVERNO.**
 Ninguém em Brasília vai rever o seu preço. Ou você faz, ou ninguém faz.
 
 **6 (1ª lição)**
@@ -62,14 +63,14 @@ Eu já vi muito dono confundir cansaço com controle.
 **Trabalhar muito não mostra pra onde o dinheiro vai.**
 
 **7 (2ª lição)**
-NÃO SABER COMO O MÊS FECHA
-**É FALTA DE NÚMERO.**
+SALDO NO BANCO
+**NÃO É LUCRO.**
 Lembra? O saldo parece sobra. No dia 10, o boleto mostra que você pagou pra trabalhar.
-**Saldo no banco não é lucro.**
+**Quem não tem número descobre o prejuízo no boleto.**
 
 **8 (3ª lição)**
-IMPOSTO NO RECORDE
-**COBRA MARGEM CONHECIDA.**
+QUEM CHUTA O PREÇO
+**TRABALHA PRO IMPOSTO.**
 Paga imposto, folha e fornecedor. No fim do mês, o único que não recebe é você.
 **Sem margem, você é o funcionário mais mal pago da empresa.**
 
@@ -80,8 +81,8 @@ A da minha empresa, sim. Em 38 anos, eu vi muita empresa fechar com o imposto em
 **Imposto pago não segura porta aberta.**
 
 **10 (CTA)**
-VOCÊ SABE COMO O SEU MÊS
-**VAI FECHAR?**
+QUANTO SOBRA PRA VOCÊ
+**NO FIM DO MÊS?**
 Se a resposta é "depende", você não tem empresa. Tem uma aposta com CNPJ.
 Dia 7 de dezembro eu dou uma aula pra preparar a sua empresa pra 2027. Comenta 2027 que eu te mando o link.
 
@@ -91,17 +92,17 @@ Quem paga a conta do país é o dono de empresa. Isso é verdade, e eu não vou 
 
 O número é este: em 2025, a carga tributária chegou a 32,4% do PIB, o maior nível da série do Tesouro Nacional. Um terço de tudo o que o país produz vira imposto. E quem segura essa conta é o dono que trabalha 12, 14 horas por dia, paga a folha, paga o boleto e muitas vezes não sabe como o mês vai fechar.
 
-Brasília você não controla. O fechamento do seu mês, sim. Ninguém lá vai olhar a sua margem, rever o seu preço ou cortar a sua despesa. Ou você faz, ou ninguém faz.
+Brasília você não controla. Quem fecha o seu mês é você, não o governo. Ninguém lá vai olhar a sua margem, rever o seu preço ou cortar a sua despesa. Ou você faz, ou ninguém faz.
 
 Primeira coisa: 14 horas por dia não é gestão. Tem muito dono confundindo cansaço com controle. Trabalhar muito não mostra pra onde o dinheiro vai.
 
-Segunda: não saber como o mês fecha é falta de número, não é azar. O dono olha o saldo do banco e acha que está sobrando. No dia 10, chega o boleto e ele descobre que estava pagando pra trabalhar.
+Segunda: saldo no banco não é lucro. O dono olha o saldo do banco e acha que está sobrando. No dia 10, chega o boleto e ele descobre que estava pagando pra trabalhar.
 
-Terceira: imposto no recorde cobra margem conhecida. Quem forma preço no chute paga o imposto, a folha e o fornecedor, e no fim do mês o único que não recebe é ele. Vira o funcionário mais mal pago da própria empresa.
+Terceira: quem chuta o preço trabalha pro imposto. Paga o imposto, a folha e o fornecedor, e no fim do mês o único que não recebe é ele. Vira o funcionário mais mal pago da própria empresa.
 
 A conta do país eu não escolho. A da minha empresa, sim. Imposto pago não segura porta aberta.
 
-Então eu te pergunto: você sabe como o seu mês vai fechar? Se a resposta é "depende", você não tem uma empresa. Tem uma aposta com CNPJ, e quem banca é a sua família.
+Então eu te pergunto: quanto sobra pra você no fim do mês? Se a resposta é "depende", você não tem uma empresa. Tem uma aposta com CNPJ, e quem banca é a sua família.
 
 Dia 7 de dezembro eu vou dar uma aula sobre como preparar a sua empresa pra 2027. Comenta 2027 que eu te mando o link da inscrição.
 
