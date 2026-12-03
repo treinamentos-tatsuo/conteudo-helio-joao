@@ -33,7 +33,7 @@ Mesmo dia e mesmo terno, momentos diferentes (no mesmo momento não havia foto s
 - v2 (atual): fotos maiores, texto desceu, quebra em "Medir o que sobra, / não o que vende".
 
 ## Legenda
-Ver legenda.txt (versão final, CTA "Comenta 2027"). Anteriores: legenda-v1.txt, legenda-v2.txt.
+Ver legenda.txt (versão final, CTA "Comenta 2027"). Anteriores: legenda-v1.txt, legenda-v2.txt, legenda-v3.txt (curta). Final: versão longa, pedida pelo João em 03/12.
 Status: aprovado pelo João em 03/12/2026, postagem no mesmo dia.
 
 ## Divergência registrada (03/12/2026)
