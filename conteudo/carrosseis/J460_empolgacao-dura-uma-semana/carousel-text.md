@@ -12,4 +12,4 @@
 
 **Legenda:** `legenda.txt`, curta, primeira pessoa, gancho de começo de ano (publicação em dezembro), CTA pro link da bio.
 
-**Status:** entregue em 03/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 03/12 ("Aprovado"). Etiquetada em 03/12 (mediana, 60-256 shares).
