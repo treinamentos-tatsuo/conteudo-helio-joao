@@ -42,3 +42,4 @@ O Claude argumentou duas vezes contra: a doutrina diz que o Hélio nunca é gera
 - v5 (atual): feliz IMG_5647 + triste editada por IA.
 - v6: feliz IMG_5647 (enquadramento aberto) + triste editada da 5647 — em instagram/v6/.
 - v7 (atual): duas imagens mandadas pelo João em 03/12, palco, terno azul: imagens/feliz-enviada-joao-2.webp (rindo) e imagens/triste-enviada-joao-2.webp (a mesma foto com a expressão trocada por IA). Mesma divergência registrada acima, decisão do João.
+- v9 (final): CTA da imagem trocado por "LEIA A LEGENDA" (pedido do João, 03/12); o "Comenta 2027" ficou só na legenda.
