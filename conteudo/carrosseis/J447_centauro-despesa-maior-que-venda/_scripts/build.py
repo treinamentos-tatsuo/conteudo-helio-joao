@@ -8,8 +8,8 @@ OUT.mkdir(exist_ok=True)
 
 # img, posição do foco (background-position), l1, l2, corpo (lista de parágrafos; ** = negrito)
 SLIDES = [
-    ("img-01.jpg", "50% 30%", "O QUE O DONO DE PEQUENA<br>E MÉDIA EMPRESA<br>PODE APRENDER", "COM O BALANÇO DO<br>DONO DA CENTAURO.",
-     ["Eu não conheço os números de lá por dentro. Mas esse balanço ensina."], ""),
+    ("img-01.jpg", "50% 30%", "O QUE O DONO DE EMPRESA", "APRENDE COM<br>A CENTAURO.",
+     ["Esse balanço ensina."], ""),
     ("img-02.jpg", "50% 30%", "VENDA 5,1% MAIOR", "EM UM ANO.",
      ["No 3º trimestre, o Grupo SBF, dono da Centauro, faturou R$ 2 bilhões."], ""),
     ("img-03.png", "50% 40%", "E O RESULTADO", "CAIU 14,3%.",
@@ -23,8 +23,8 @@ SLIDES = [
      ["Lembra? A venda subiu 5%, a despesa subiu mais. A diferença saiu do resultado.",
       "**Toda contratação e todo aluguel novo precisam de venda que pague.**"], "1ª lição"),
     ("img-07.png", "50% 40%", "FATURAMENTO SUBINDO", "NÃO É SINAL VERDE.",
-     ["Eu já vi muito dono contratar, alugar e comprar porque o faturamento subiu.",
-      "**Ele olhou a venda e esqueceu de olhar o que sobra.**"], "2ª lição"),
+     ["Antes de contratar, alugar ou comprar, olhe a venda pensando no que sobra dela.",
+      "**Venda que não deixa sobra não paga crescimento.**"], "2ª lição"),
     ("img-08.jpg", "40% 30%", "CRESCER COM DÍVIDA", "COBRA JURO DO LUCRO.",
      ["Quando a margem aperta e a dívida sobe, quem recebe primeiro é o banco.",
       "**Dívida boa é a que o resultado paga.**"], "3ª lição"),
@@ -88,7 +88,7 @@ for i, (img, pos, l1, l2, body, kick) in enumerate(SLIDES, 1):
   <div class="ft"><div class="h"><span class="dm"></span>@helio.tatsuo{seta}</div><div class="dots">{dots}</div></div>
 </div>
 <script>document.fonts.ready.then(()=>{{const h=document.querySelector('h1'),l=h.querySelector('.l1');let f=64;const n=l.querySelectorAll('br').length+1;
-while(l.getBoundingClientRect().height>n*f*1.2&&f>54){{f--;h.style.fontSize=f+'px'}}}});</script>
+while(l.getBoundingClientRect().height>n*f*1.2&&f>54){{f--;h.style.fontSize=f+'px'}}const t=document.querySelector('.txt');if(t.offsetTop>700){{t.style.top='700px';t.style.bottom='auto'}}}});</script>
 </body></html>"""
     (OUT / f"slide-{i:02d}.html").write_text(html, encoding="utf-8")
 print("ok", len(SLIDES))

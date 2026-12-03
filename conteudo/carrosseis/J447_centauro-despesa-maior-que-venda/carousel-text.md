@@ -24,6 +24,8 @@
 - Investing.com (apresentação de resultados do 3T26): despesa operacional ex-IFRS +9,3%.
 - **Ajuste ao post do Léo:** ele chama de "lucro operacional" o que o balanço chama de EBITDA ajustado. A peça diz "resultado".
 
+**v3 (03/12, correções do João):** capa com metade do texto (a ressalva "não conheço por dentro" fica na legenda, como o modelo permite); texto subido nos slides de corpo curto; slide 7 sem a frase "ele olhou a venda e esqueceu de olhar o que sobra", que, logo depois dos números da Centauro, soava como afirmação sobre a marca. A lição virou orientação pro dono. A v2 aprovada está em `_rodadas/v2-aprovada.md`.
+
 ## Contexto de cada slide (guia a imagem)
 
 1. Loja Centauro (foto real, tratada, vermelho da marca em carmim). 2. Outra foto real de loja Centauro. 3. Loja de artigos esportivos cheia de placas de promoção e quase sem cliente (gerada, sem marca). 4. Mãos assinando contrato de empréstimo no banco (gerada). 5. Caixa registradora de loja média com fila, e o dono olhando o extrato de lado (gerada). 6. Escritório novo e grande, cheio de mesas vazias recém-montadas (gerada). 7. Placa de "aluga-se" sendo trocada por uma faixa de inauguração de filial (gerada). 8. Hélio explicando (foto real). 9. Hélio falando firme (foto real). 10. Hélio sério (foto real).
@@ -31,9 +33,9 @@
 ## Texto dos slides
 
 **1 (capa)**
-O QUE O DONO DE PEQUENA E MÉDIA EMPRESA PODE APRENDER
-**COM O BALANÇO DO DONO DA CENTAURO.**
-Eu não conheço os números de lá por dentro. Mas esse balanço ensina.
+O QUE O DONO DE EMPRESA
+**APRENDE COM A CENTAURO.**
+Esse balanço ensina.
 
 **2**
 VENDA 5,1% MAIOR
@@ -65,8 +67,8 @@ Lembra? A venda subiu 5%, a despesa subiu mais. A diferença saiu do resultado.
 **7 (2ª lição)**
 FATURAMENTO SUBINDO
 **NÃO É SINAL VERDE.**
-Eu já vi muito dono contratar, alugar e comprar porque o faturamento subiu.
-**Ele olhou a venda e esqueceu de olhar o que sobra.**
+Antes de contratar, alugar ou comprar, olhe a venda pensando no que sobra dela.
+**Venda que não deixa sobra não paga crescimento.**
 
 **8 (3ª lição)**
 CRESCER COM DÍVIDA
@@ -94,7 +96,7 @@ No 3º trimestre, a venda cresceu 5,1% e passou de R$ 2 bilhões. O resultado ca
 
 Primeira coisa: estrutura que cresce mais que a venda come o lucro. Toda contratação, todo aluguel novo e todo sistema novo precisam de uma venda que pague. Se a despesa anda mais rápido que a venda, a diferença sai do resultado, todo mês.
 
-Segunda: faturamento subindo não é sinal verde. Tem muito dono que contrata, aluga e compra porque o faturamento subiu. Ele olhou a venda e esqueceu de olhar o que sobra. Um ano depois, vende mais e tem menos no caixa.
+Segunda: faturamento subindo não é sinal verde. Antes de contratar, alugar ou comprar, o dono de pequena e média empresa precisa olhar a venda pensando no que sobra dela. Se não olhar, um ano depois vende mais e tem menos no caixa.
 
 Terceira: crescer com dívida cobra juro do lucro. Quando a margem aperta e a dívida sobe ao mesmo tempo, quem recebe primeiro é o banco. Dívida boa é a que o resultado paga, não a que o faturamento promete pagar.
 
