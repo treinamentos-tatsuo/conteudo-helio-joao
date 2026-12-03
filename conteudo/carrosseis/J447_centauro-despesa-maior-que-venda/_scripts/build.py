@@ -88,7 +88,7 @@ for i, (img, pos, l1, l2, body, kick) in enumerate(SLIDES, 1):
   <div class="ft"><div class="h"><span class="dm"></span>@helio.tatsuo{seta}</div><div class="dots">{dots}</div></div>
 </div>
 <script>document.fonts.ready.then(()=>{{const h=document.querySelector('h1'),l=h.querySelector('.l1');let f=64;const n=l.querySelectorAll('br').length+1;
-while(l.getBoundingClientRect().height>n*f*1.2&&f>54){{f--;h.style.fontSize=f+'px'}}const t=document.querySelector('.txt');if(t.offsetTop>700){{t.style.top='700px';t.style.bottom='auto'}}}});</script>
+while(l.getBoundingClientRect().height>n*f*1.2&&f>54){{f--;h.style.fontSize=f+'px'}}const t=document.querySelector('.txt');if(t.offsetTop>790){{t.style.top='790px';t.style.bottom='auto'}}}});</script>
 </body></html>"""
     (OUT / f"slide-{i:02d}.html").write_text(html, encoding="utf-8")
 print("ok", len(SLIDES))
