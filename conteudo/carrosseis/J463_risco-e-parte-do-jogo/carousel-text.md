@@ -12,4 +12,4 @@
 
 **Legenda:** `legenda.txt`, curta, primeira pessoa, traz a doutrina (arriscar com número na mão), CTA pro link da bio.
 
-**Status:** entregue em 04/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 04/12 ("Aprovado"). Etiquetada em 04/12 (mediana, 60-256 shares).
