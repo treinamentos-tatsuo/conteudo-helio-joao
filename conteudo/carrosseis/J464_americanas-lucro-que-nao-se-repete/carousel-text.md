@@ -1,4 +1,4 @@
-# J464 — Americanas: o lucro do ano passado não era da operação (Carrossel Notícia, v2)
+# J464 — Americanas: o lucro do ano passado não era da operação (Carrossel Notícia, v3 = texto da v1)
 
 **Formato:** carrossel notícia (modelo `carrossel-noticia`, padrão J406 a J462).
 **Origem:** post do @leonardoleaoof (Dgm5SABoGSO, 06/12/2026), trazido pelo João em 07/12. Regime de leitura: **tema**. Da fonte vem só a notícia. O ângulo dele (vender mais pede mais compra, prende dinheiro no prazo do cliente, desconto tira margem) **não está nas matérias** como causa do prejuízo da Americanas, e o modelo proíbe afirmar causa que a matéria não dá. Além disso, "vende mais e sobra menos" já foi a dor do J438 (Mercado Livre) e do J447 (Centauro). Aqui o ângulo é o que as matérias mostram: o lucro de um ano antes vinha de ganho extraordinário, e quando ele acabou apareceu a operação.
@@ -12,8 +12,8 @@
 - **Dor (uma só):** o dono que fecha o ano achando que a empresa dá lucro, quando o lucro veio de um evento que não se repete (imóvel vendido, crédito de imposto, aporte), e no ano seguinte descobre a operação no vermelho.
 - **Causa técnica:** não separar o resultado da operação (o que se repete todo mês) do resultado extraordinário. Sem DRE gerencial, o dono decide em cima de um lucro que não existe.
 - **Sujeito do nervo:** sistema (o número misturado), não o caráter do dono.
-- **Caminho do CTA (v2, pedido do João em 07/12):** palavra 2027, sem data de aula no texto, porque a aula de 07/12 já terá passado quando o post sair. A automação GLOBAL `IG | GLOBAL | 2026-11-26 | 2027` responde em qualquer post; conferir na publicação que ela está LIVE e que o link dela ainda leva pra uma página ativa depois de 07/12. Antes (v1) era RAIO-X, palavra RAIOX. A peça fecha numa pergunta sobre a empresa dele ("quanto do seu lucro vem da operação?"). **Ressalva do Claude (v1):** a aula do 2027 é hoje, 07/12; este post sai depois dela.
-- **Manychat:** coberto pela global do 2027 (não precisa de automação própria).
+- **Caminho do CTA:** RAIO-X, palavra RAIOX. A peça fecha numa pergunta sobre a empresa dele ("quanto do seu lucro vem da operação?"). **Por que não 2027:** a aula do 2027 é hoje, 07/12, e o João confirmou que o CTA 2027 só vale até hoje. Teve uma v2 com 2027 (`_rodadas/v2-2027.md`), desfeita.
+- **Manychat:** a palavra RAIOX precisa de automação própria na publicação (`/manychat`).
 
 ## Fontes (conferidas em 07/12/2026)
 
@@ -77,10 +77,10 @@ QUAL LUCRO SE REPETE
 **Lucro de verdade é o que a operação entrega todo mês.**
 
 **10 (CTA)**
-EM 2027, QUANTO DO SEU LUCRO
-**VAI VIR DA OPERAÇÃO?**
+QUANTO DO SEU LUCRO
+**VEM DA OPERAÇÃO?**
 Se você não sabe separar, não sabe se a sua empresa dá lucro.
-Comenta 2027 que eu te mando o link pra você preparar a sua empresa pra 2027.
+Comenta RAIOX que eu te mando o link da aula onde você faz o raio-x da sua empresa.
 
 ## Legenda (post)
 
@@ -96,9 +96,9 @@ Terceira: o dono que não separa o extra comemora lucro que não tem. Tem muito 
 
 Quando eu vejo um resultado bom, eu pergunto: qual parte desse lucro se repete no ano que vem? Lucro de verdade é o que a operação entrega todo mês.
 
-Então eu te pergunto: em 2027, quanto do seu lucro vai vir da operação?
+Então eu te pergunto: quanto do seu lucro vem da operação?
 
-Comenta 2027 que eu te mando o link pra você preparar a sua empresa pra 2027 e separar o que é operação do que é extra.
+Comenta RAIOX que eu te mando o link da aula onde você faz o raio-x da sua empresa e separa o que é operação do que é extra.
 
 Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
 
