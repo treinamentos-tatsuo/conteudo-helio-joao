@@ -33,7 +33,7 @@ SLIDES = [
       "**Venda que a empresa não consegue entregar vira problema, não lucro.**"], ""),
     ("img-10.jpg", "50% 52%", "SE AS VENDAS<br>DOBRASSEM AMANHÃ,", "A SUA EMPRESA<br>ENTREGARIA?",
      ["Se você não sabe responder, não sabe onde a sua operação quebra.",
-      "**[[Comenta RAIOX]] que eu te mando o link da aula onde você faz o raio-x da sua empresa.**"], ""),
+      "**[[Comenta DIAGNÓSTICO]] que eu vou selecionar alguns empresários pra fazer um diagnóstico gratuito da empresa.**"], ""),
 ]
 
 CSS = """

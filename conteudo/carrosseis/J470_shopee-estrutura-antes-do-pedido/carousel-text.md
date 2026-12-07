@@ -1,4 +1,4 @@
-# J470 — Shopee: a estrutura vem antes do pedido (Carrossel Notícia, v1)
+# J470 — Shopee: a estrutura vem antes do pedido (Carrossel Notícia, v2)
 
 **Formato:** carrossel notícia (modelo `carrossel-noticia`, padrão J406 a J464).
 **Origem:** post do @marcospelozato.oficial (Dgpt4NflJcD, 07/12/2026), trazido pelo João em 07/12. Regime de leitura: **tema**. A fonte é um post de admiração pela obra (piso, drenagem, distância do aeroporto) sem lição de gestão. Daqui vem só o fato. As lições são nossas.
@@ -12,8 +12,8 @@
 - **Dor (uma só):** o dono que só mexe na estrutura (gente, espaço, processo) quando o pedido já atrasou. Cresce no susto, atrasa a entrega e perde o cliente justo no melhor mês.
 - **Causa técnica:** falta de planejamento de capacidade: saber quanto a empresa aguenta vender a mais e o que precisa estar pronto (gente treinada, espaço, processo) antes de a venda vir.
 - **Sujeito do nervo:** sistema (a estrutura que não foi planejada), não o caráter do dono.
-- **Caminho do CTA:** RAIO-X, palavra RAIOX. A peça fecha numa pergunta sobre a empresa dele ("se as vendas dobrassem amanhã, a sua empresa entregaria?"), que é o raio-x da operação. **Por que não 2027:** a aula do 2027 é hoje à noite, e o J464 já sai hoje com ela. Este post sai depois, e aí o CTA estaria morto.
-- **Manychat:** automação própria por post na publicação (`/manychat`), palavra RAIOX.
+- **Caminho do CTA (v2, pedido do João em 07/12):** DIAGNÓSTICO, palavra DIAGNOSTICO (com e sem acento no Manychat), diagnóstico gratuito da empresa, no texto padrão dos reposts de novembro ("vou selecionar alguns empresários"). Link do Manychat: `https://mbv.tatsuoacademy.com/dgc1` com UTM. Na v1 era RAIO-X, palavra RAIOX (`_rodadas/v1.md`). A peça fecha na mesma pergunta ("se as vendas dobrassem amanhã, a sua empresa entregaria?").
+- **Manychat:** automação própria por post na publicação (`/manychat`), caminho DIAGNÓSTICO, link `dgc1`.
 - **Status (07/12):** entregue em POSTS com NP, aguardando a aprovação do Pedro pra decidir se posta. A pedido do João, também foi copiado pro Drive em `DEZEMBRO/08-12-2026/NP J470_...` antes de postar (a regra da máquina é Drive só depois de postado): se não for ao ar em 08/12, apagar ou mover essa pasta do Drive; se for, tirar o NP lá e aqui.
 - **Fotos:** slides 1, 2 e 4 são fotos de divulgação do blog da Shopee (caminhão, banners de um CD fulfillment e o CD de São Bernardo do Campo), nenhuma do galpão de Guarulhos.
 
@@ -83,7 +83,7 @@ PLANEJAR NÃO É
 SE AS VENDAS DOBRASSEM AMANHÃ,
 **A SUA EMPRESA ENTREGARIA?**
 Se você não sabe responder, não sabe onde a sua operação quebra.
-Comenta RAIOX que eu te mando o link da aula onde você faz o raio-x da sua empresa.
+Comenta DIAGNÓSTICO que eu vou selecionar alguns empresários pra fazer um diagnóstico gratuito da empresa.
 
 ## Legenda (post)
 
@@ -103,7 +103,7 @@ Planejar não é gastar antes. É saber quanto a sua empresa aguenta vender a ma
 
 Então eu te pergunto: se as vendas dobrassem amanhã, a sua empresa entregaria?
 
-Comenta RAIOX que eu te mando o link da aula onde você faz o raio-x da sua empresa.
+Comenta DIAGNÓSTICO que eu vou selecionar alguns empresários pra fazer um diagnóstico gratuito da empresa e mostrar onde a operação quebra quando a venda cresce.
 
 Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
 
