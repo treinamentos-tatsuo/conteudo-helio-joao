@@ -1,0 +1,104 @@
+{
+ "base": "black-and-white editorial vintage documentary photograph, desaturated, high contrast, grainy film texture. WIDE HORIZONTAL LANDSCAPE orientation, 3:2 aspect ratio, much wider than tall. FRAMING IS CRITICAL: the camera is CLOSE and the subject is VERY LARGE, filling the entire BOTTOM THREE QUARTERS of the frame from the left edge to the right edge, extending past the bottom edge. Only a NARROW BAND across the very TOP of the frame, about one fifth of the height, is empty pale bright almost-white wall or light, completely free of objects. EVERYTHING IS IN SHARP CRISP FOCUS, deep depth of field, no blur, no bokeh, no soft focus. This is ONE single real photographic exposure, never a composite: every element shares the same light and grain. THE TOP OF THE FRAME IS BRIGHT OVEREXPOSED LIGHT, and the transition from the scene into that light is GRADUAL and soft, as if the light swallows the upper part of the scene: NO horizontal edge anywhere, no shelf edge, no ceiling line, no sign, no roofline crossing the top. Surfaces and objects fade softly upward into the light. THE TOP BAND IS A HARD REQUIREMENT: that top fifth must be ONE single continuous evenly-lit pale surface spanning the FULL width, bright and uniform, with NOTHING crossing it at all: no shelf, no beam, no lamp, no head, no edge of any object. It must read as smooth blank paper. NO fog, NO mist, NO haze and NO smoke anywhere inside the scene itself; only that narrow band at the very top is pale. Natural unposed body language. Brazil; every sign, card, notebook, photograph, uniform or object in the scene is PLAIN and UNBRANDED: no printed brand names, no logos, no legible writing of any kind; any papers, notebooks, punch cards or photographs show only vague illegible marks, never readable letters or numbers. No text, no words, no letters, no numbers, no logos, no emojis, no gradients, no added color, no stock photo look.",
+ "cinema": " CINEMATIC DIRECTION: camera at chest height, one strong directional light source raking across the scene, deep shadows, dramatic contrast. People LARGE and CLOSE, chest up, heads at about one fifth from the top of the frame. Every person is FULLY inside the frame: heads complete with clear empty space above them, nobody cropped at the neck, shoulders or waist, nobody touching the left or right edges.",
+ "fit": " COMPOSITION FOR THE SLIDE (HARD REQUIREMENT): the subject occupies ONLY the LOWER 55 percent of the frame; the ENTIRE UPPER 45 percent of the frame is a plain, flat, evenly lit surface in a very pale OFF-WHITE tone (like unbleached linen paper, hex F3F3F3), with a faint fine texture and absolutely nothing on it: no shelves, no objects, no doorway, no window, no sign, no ceiling line, no heads. That pale surface is part of the photograph and simply continues upward, staying very pale and uniform to the top edge.",
+ "setting": "",
+ "images": [
+  {
+   "n": 1,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a middle-aged Brazilian businessman in a suit sitting at his office desk with his head held between both hands, elbows on the desk, piles of papers and folders all around him, exhausted. No readable text anywhere."
+  },
+  {
+   "n": 2,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a tired middle-aged Brazilian business owner in shirt sleeves and loosened tie, standing behind the counter of a small office, gesturing with one open hand as if venting a complaint to someone off camera. No readable text anywhere."
+  },
+  {
+   "n": 3,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE and LARGE: an office desk with three tall, leaning stacks of paper files and folders about to topple over. NO PEOPLE. No readable text anywhere."
+  },
+  {
+   "n": 4,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE: a man's hand taking off a pair of thick-rimmed reading glasses and setting them down on a wooden desk. Only hand and forearm visible. No readable text anywhere."
+  },
+  {
+   "n": 5,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE and LARGE: the facade of a small, old, modest shop with a faded blank sign above the door and the same worn shutters it has had for decades. NO PEOPLE. No readable text anywhere."
+  },
+  {
+   "n": 6,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE: a man's hand holding a very thin, almost empty paper pay envelope. Only hand and forearm visible. No readable text anywhere."
+  },
+  {
+   "n": 7,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a Brazilian man in a suit with his head down, carrying a leather briefcase, walking in through the heavy glass door of an old bank branch. No readable text anywhere."
+  },
+  {
+   "n": 8,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a man in a suit sitting alone and still on a park bench in a city square, while crowds of people walk past him blurred by motion. No readable text anywhere."
+  },
+  {
+   "n": 9,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE and LARGE: a neatly made bed with white sheets standing in the middle of an empty two-lane country road. NO PEOPLE. No readable text anywhere."
+  },
+  {
+   "n": 10,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a man lying in a hammock on the porch of a simple house, eyes closed, arms crossed over his chest, calm and still. No readable text anywhere."
+  },
+  {
+   "n": 11,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE: an opened bill envelope and paper bill lying on a desk with a heavy man's hand pressed flat on top of it. Only hand and forearm visible. No readable text anywhere."
+  },
+  {
+   "n": 12,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a construction worker climbing up a wooden ladder on a building site carrying a stack of bricks on his shoulder, straining. No readable text anywhere."
+  },
+  {
+   "n": 13,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE and LARGE: a tall irregular tower of stacked grey concrete blocks, with one small man standing on the very top with both arms raised in victory. No readable text anywhere."
+  },
+  {
+   "n": 14,
+   "cinema": false,
+   "fit": true,
+   "scene": "Brazil, 1970s, CLOSE and LARGE: a tall irregular tower of stacked grey concrete blocks, with one small man standing on the ground at its base looking up at it. No readable text anywhere."
+  },
+  {
+   "n": 15,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a Brazilian businessman in a suit sitting in a large leather armchair, legs crossed, looking straight into the camera with a serious, challenging expression. No readable text anywhere."
+  },
+  {
+   "n": 16,
+   "cinema": true,
+   "fit": true,
+   "scene": "Brazil, 1970s, a business owner with his shirt sleeves rolled up standing in front of his team in a workshop in the morning, one hand raised in a decisive gesture, the team listening. No readable text anywhere."
+  }
+ ]
+}
