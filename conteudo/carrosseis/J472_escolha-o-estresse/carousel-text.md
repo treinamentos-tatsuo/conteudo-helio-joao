@@ -1,5 +1,7 @@
 # J472 — Estresse, todo dono tem (base: "Escolha o seu estresse", 28/03/2026)
 
+**Status:** aprovado pelo João em 07/12 ("ta aprovado sobe na pasta"), com a mudança dos slides 5 a 7 (sem pobreza e governo). Data de postagem a definir. Entregue em `POSTS/Carrossel sem rosto/NP J472_escolha-o-estresse/`.
+**Manychat (quando publicar):** palavra MAIOR, caminho imersão MBV: a DM manda o link do próximo MBV (pedido do João, 07/12). Link `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=AAAA-MM-DD-MAIOR` + `utm_content` do post. DM sugerida: "Ficar do mesmo tamanho também cobra. Quer ver como eu ensino o dono a crescer com lucro, no próximo MBV?" Botão `>> Quero ver <<`.
 **Status (v1, 07/12):** texto mostrado ao João no CHECKPOINT 1; ele pediu pra ver as imagens antes de aprovar ("moste as imagens para ver como fica"). Slides gerados (imagens de primeira; slide 14 alinhado à esquerda pra não cortar o homem). Aguardando aprovação. Data de postagem ainda não definida.
 
 **Origem:** pedido do João em 07/12: "o primeiro que mandou. vamos escrever ele com outras palavras e usar o estilo de escrita e designer do J399". É o carrossel de março de 2026 com imagem de IA de maior engajamento.
