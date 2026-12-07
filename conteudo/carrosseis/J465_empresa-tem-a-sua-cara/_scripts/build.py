@@ -38,8 +38,8 @@ SLIDES = [
            ("punch", "E o reflexo só muda<br>quando muda quem está<br>na frente do espelho.", 56)]),
     ("d", [("lead", "Muda como você pensa,<br>como você cobra<br>e como você lê o número."), ("punch", "E a empresa muda junto.<br>Sem trocar<br>o time inteiro.")]),
     ("w", [("lead", "Agora me responde:"), ("punch", "olhando os números<br>da sua empresa hoje,<br>você gosta do dono<br>que aparece?")]),
-    ("w", [("lead", "Eu tenho uma aula<br>em que eu mostro"), ("punch", "como eu leio<br>uma empresa<br>em poucos minutos.", 64),
-           ("body", "Você faz o raio-x da sua<br>e vê o seu reflexo nos números.<br><br>**Comenta RAIOX**<br>**que eu te mando o link no direct.**")]),
+    ("w", [("lead", "Hoje à noite eu dou uma aula pra você<br>preparar a sua empresa pra 2027:"), ("punch", "quanto tem que sobrar,<br>quanto vender<br>e como pôr o time<br>no plano.", 60),
+           ("body", "Começando por quem está<br>na frente do espelho.<br><br>**Comenta 2027**<br>**que eu te mando o link no direct.**")]),
 ]
 
 CSS = """

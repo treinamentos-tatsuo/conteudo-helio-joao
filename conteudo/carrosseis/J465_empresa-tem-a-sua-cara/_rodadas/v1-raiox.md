@@ -1,0 +1,85 @@
+# J465 — A sua empresa tem a sua cara (modelo joel, v1)
+
+**Modelo:** joel (só texto, Montserrat, branco / grafite / carmim). 11 slides, 1080×1350.
+**Origem:** vídeo do Hélio (transcrição colada pelo João em 07/12/2026): "talvez você não vai gostar do que eu estou falando"; "não estou aqui pra falar o que você gosta"; "você é o problema"; "a sua empresa é reflexo de como você pensa, de como você se comporta, de como você enxerga as coisas". Fala do próprio Hélio, então o regime de leitura não se aplica. Os três reflexos (pensa, se comporta, enxerga) viraram a espinha dos slides 4 a 6.
+**Perfil:** @helio.tatsuo.
+**Drive (07/12, pedido do João):** o João mandou gerar as imagens e salvar no Drive em `HÉLIO TATSUO/DEZEMBRO/07-12-2026/` no mesmo dia, antes de confirmar a publicação. Divergência registrada: a regra de 21/10 é que o Drive só guarda o que já foi ao ar. No POSTS a peça fica com NP até ele confirmar que postou.
+**Vizinhança:** o mesmo vídeo virou o reel "você é o problema (reflexo)" (conteudo/videos/2026-12-03_voce-e-o-problema-reflexo, CTA 2027). O carrossel não repete a legenda do reel ("dono bagunçado tem empresa bagunçada", "dono que não olha número", "empurra a conversa difícil", "o único que não foi trocado foi ele"). O J461 (03/12) já usou "o gargalo é você / e essa é a notícia boa"; aqui a virada é outra: o reflexo só muda quando muda quem está na frente do espelho.
+
+## Declarações (passo 2c)
+
+- **Interlocutor:** o dono de PME. Nenhum slide fala com quem executa.
+- **Dor (uma só):** a empresa travou e o dono procura o culpado fora (juro, imposto, vendedor, concorrente), quando o que trava é o jeito dele de pensar, de se comportar e de ler o número.
+- **Causa técnica:** gestão do dono. O time copia o que o dono faz (regra que ele mesmo fura), e a empresa decide pelo que o dono enxerga (o saldo do banco no lugar da margem).
+- **Sujeito do nervo:** o dono, mas pela consequência concreta e não pelo caráter: cada reflexo é um fato da empresa (fatura e não sobra; time que não cumpre regra; venda que dá prejuízo). A lei do carmim fecha apontando o que muda.
+- **Caminho do CTA:** RAIO-X, palavra RAIOX. A peça termina numa pergunta sobre a empresa dele ("olhando os números da sua empresa, você gosta do dono que aparece?"), e o raio-x é a aula em que ele olha esse reflexo com os números. **Por que não 2027:** a aula do 2027 é hoje, 07/12, e este post sai depois dela.
+- **Oferta do RAIO-X:** aula gravada do Hélio, "como eu leio uma empresa em poucos minutos". Custa R$ 97 com garantia: nunca chamar de gratuita.
+- **Manychat:** a palavra RAIOX precisa de automação por post específico na publicação (`/manychat`).
+
+## Texto dos slides
+
+Notação: fundo w (branco) / d (grafite) / r (carmim). lead = setup pequeno; **punch** = frase forte; body = explicação.
+
+**1 (w, capa)**
+hero: A sua empresa / tem a sua cara.
+sub: Pro bem / e pro mal.
+cue: Arrasta pro lado →
+
+**2 (d)**
+lead: Talvez você não goste do que eu vou te falar.
+punch: Mas eu não estou aqui / pra falar o que você gosta. / Estou aqui pra falar / o que é bom pra você.
+
+**3 (w)**
+lead: Em 38 anos de empresa, eu aprendi isto:
+punch: empresa pequena / e média é o reflexo / de quem é o dono.
+
+**4 (w)**
+lead: Reflexo de como você pensa.
+punch: Dono que só pensa / em vender tem empresa / que fatura e não sobra.
+
+**5 (d)**
+lead: Reflexo de como você se comporta.
+punch: Dono que fura / a própria regra / tem time que não cumpre / regra nenhuma.
+
+**6 (w)**
+lead: Reflexo de como você enxerga as coisas.
+punch: Dono que olha o saldo / e não olha a margem / tem empresa que comemora / venda que dá prejuízo.
+
+**7 (w)**
+lead: Aí a empresa trava, e o dono faz uma lista:
+punch: o juro, o imposto, / o vendedor fraco, / o concorrente / que joga sujo.
+body: Na lista tem todo mundo. / Menos o nome dele.
+
+**8 (r, a lei)**
+lead: Creia ou não em mim:
+punch: o problema real / da sua empresa / é você.
+punch: E o reflexo só muda / quando muda quem está / na frente do espelho.
+
+**9 (d)**
+lead: Muda como você pensa, / como você cobra e como você lê o número.
+punch: E a empresa muda junto. / Sem trocar o time inteiro.
+
+**10 (w)**
+lead: Agora me responde:
+punch: olhando os números / da sua empresa hoje, / você gosta do dono / que aparece?
+
+**11 (w, CTA)**
+lead: Eu tenho uma aula em que eu mostro
+punch: como eu leio uma / empresa em poucos minutos.
+body: Você faz o raio-x da sua / e vê o seu reflexo nos números. / **Comenta RAIOX** / **que eu te mando o link no direct.**
+
+## Legenda (post)
+
+Todo dono quer uma empresa diferente. Mais organizada, mais lucrativa, com um time que resolve sem precisar dele. O problema é que quase todo dono quer isso sem mudar nada em si mesmo.
+
+Só que a empresa pequena e média não tem como ser diferente do dono. Ela não tem conselho, não tem diretoria, não tem ninguém acima de você pra corrigir o rumo. Tudo o que acontece lá dentro passa pela sua cabeça, pelo seu jeito e pela sua agenda.
+
+O seu time não aprende com o que você fala na reunião. Aprende com o que você faz depois dela. Se você combina o horário e chega atrasado, se cria a regra e abre exceção pro cliente amigo, se pede número e nunca abre o relatório, o recado está dado. E ele vale mais do que qualquer quadro na parede.
+
+Por isso eu digo que a empresa é reflexo. Não é castigo, é lógica. Ela devolve exatamente o que recebe de quem está no comando.
+
+Pode ser duro de ouvir, mas é a coisa mais libertadora que um dono pode entender. Você não controla o juro, o imposto nem o concorrente. Mas controla como pensa, como se comporta e como enxerga os seus números. E é aí que a empresa começa a mudar.
+
+Eu tenho uma aula em que eu mostro como leio uma empresa em poucos minutos. Você faz o raio-x da sua e vê, nos números, o reflexo que ela está devolvendo. Comenta RAIOX que eu te mando o link no direct.
+
+Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.

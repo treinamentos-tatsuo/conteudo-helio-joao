@@ -1,4 +1,6 @@
-# J465 — A sua empresa tem a sua cara (modelo joel, v1)
+# J465 — A sua empresa tem a sua cara (modelo joel, v2)
+
+**v2 (07/12, pedido do João):** CTA trocado de RAIOX pra 2027, a aula de hoje à noite (07/12). Mudaram o slide 11, o fim da legenda e as declarações do CTA. A v1 (RAIOX) está em `_rodadas/v1-raiox.md`. **Postar hoje, antes da aula:** depois de 07/12 o CTA 2027 perde o sentido.
 
 **Modelo:** joel (só texto, Montserrat, branco / grafite / carmim). 11 slides, 1080×1350.
 **Origem:** vídeo do Hélio (transcrição colada pelo João em 07/12/2026): "talvez você não vai gostar do que eu estou falando"; "não estou aqui pra falar o que você gosta"; "você é o problema"; "a sua empresa é reflexo de como você pensa, de como você se comporta, de como você enxerga as coisas". Fala do próprio Hélio, então o regime de leitura não se aplica. Os três reflexos (pensa, se comporta, enxerga) viraram a espinha dos slides 4 a 6.
@@ -12,9 +14,8 @@
 - **Dor (uma só):** a empresa travou e o dono procura o culpado fora (juro, imposto, vendedor, concorrente), quando o que trava é o jeito dele de pensar, de se comportar e de ler o número.
 - **Causa técnica:** gestão do dono. O time copia o que o dono faz (regra que ele mesmo fura), e a empresa decide pelo que o dono enxerga (o saldo do banco no lugar da margem).
 - **Sujeito do nervo:** o dono, mas pela consequência concreta e não pelo caráter: cada reflexo é um fato da empresa (fatura e não sobra; time que não cumpre regra; venda que dá prejuízo). A lei do carmim fecha apontando o que muda.
-- **Caminho do CTA:** RAIO-X, palavra RAIOX. A peça termina numa pergunta sobre a empresa dele ("olhando os números da sua empresa, você gosta do dono que aparece?"), e o raio-x é a aula em que ele olha esse reflexo com os números. **Por que não 2027:** a aula do 2027 é hoje, 07/12, e este post sai depois dela.
-- **Oferta do RAIO-X:** aula gravada do Hélio, "como eu leio uma empresa em poucos minutos". Custa R$ 97 com garantia: nunca chamar de gratuita.
-- **Manychat:** a palavra RAIOX precisa de automação por post específico na publicação (`/manychat`).
+- **Caminho do CTA (v2):** aula de hoje à noite, 07/12, "preparar a empresa pra 2027" (planner2027), palavra 2027, escolha do João. A ponte: a empresa é reflexo do dono, e a aula prepara 2027 começando por quem está na frente do espelho.
+- **Manychat:** a global `IG | GLOBAL | 2026-11-26 | 2027` responde em qualquer post; conferir na publicação que está LIVE e que o link ainda leva pra página da aula.
 
 ## Texto dos slides
 
@@ -64,9 +65,9 @@ lead: Agora me responde:
 punch: olhando os números / da sua empresa hoje, / você gosta do dono / que aparece?
 
 **11 (w, CTA)**
-lead: Eu tenho uma aula em que eu mostro
-punch: como eu leio uma / empresa em poucos minutos.
-body: Você faz o raio-x da sua / e vê o seu reflexo nos números. / **Comenta RAIOX** / **que eu te mando o link no direct.**
+lead: Hoje à noite eu dou uma aula pra você / preparar a sua empresa pra 2027:
+punch: quanto tem que sobrar, / quanto vender / e como pôr o time no plano.
+body: Começando por quem está na frente do espelho. / **Comenta 2027** / **que eu te mando o link no direct.**
 
 ## Legenda (post)
 
@@ -80,6 +81,6 @@ Por isso eu digo que a empresa é reflexo. Não é castigo, é lógica. Ela devo
 
 Pode ser duro de ouvir, mas é a coisa mais libertadora que um dono pode entender. Você não controla o juro, o imposto nem o concorrente. Mas controla como pensa, como se comporta e como enxerga os seus números. E é aí que a empresa começa a mudar.
 
-Eu tenho uma aula em que eu mostro como leio uma empresa em poucos minutos. Você faz o raio-x da sua e vê, nos números, o reflexo que ela está devolvendo. Comenta RAIOX que eu te mando o link no direct.
+Hoje à noite eu dou uma aula pra você preparar a sua empresa pra 2027: quanto tem que sobrar, quanto vender e como pôr o time no plano. Começando por você. Comenta 2027 que eu te mando o link no direct.
 
 Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
