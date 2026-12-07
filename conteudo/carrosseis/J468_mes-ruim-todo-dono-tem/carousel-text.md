@@ -10,4 +10,4 @@
 
 **Legenda:** `legenda.txt`, 381 caracteres, primeira pessoa, CTA pro link da bio.
 
-**Status:** entregue em 07/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 07/12 ("Aprovadas"). Etiquetada em 07/12 (mediana, 60-256 shares).
