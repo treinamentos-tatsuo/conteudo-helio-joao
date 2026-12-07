@@ -24,21 +24,22 @@ OUT = ROOT / "instagram"
 OUT.mkdir(exist_ok=True)
 
 SLIDES = [
-    ("w", [("hero", "A sua empresa<br>tem a sua cara.", 98), ("sub", "Pro bem<br>e pro mal.", 72), ("cue", "Arrasta pro lado →")]),
+    ("w", [("hero", "A sua empresa<br>tem a sua cara.", 98), ("sub", "Por bem<br>ou por mal.", 72), ("cue", "Arrasta pro lado →")]),
     ("d", [("lead", "Talvez você não goste<br>do que eu vou te falar."),
            ("punch", "Mas eu não estou aqui<br>pra falar o que você gosta.", 60),
            ("punch", "Estou aqui pra falar<br>o que é bom pra você.", 60)]),
-    ("w", [("lead", "Em 38 anos de empresa,<br>eu aprendi isto:"), ("punch", "empresa pequena<br>e média é o reflexo<br>de quem é o dono.", 72)]),
-    ("w", [("lead", "Reflexo de como você pensa."), ("punch", "Dono que só pensa<br>em vender tem empresa<br>que fatura e não sobra.")]),
-    ("d", [("lead", "Reflexo de como você se comporta."), ("punch", "Dono que fura<br>a própria regra<br>tem time que não<br>cumpre regra nenhuma.")]),
-    ("w", [("lead", "Reflexo de como você<br>enxerga as coisas."), ("punch", "Dono que olha o saldo<br>e não olha a margem<br>tem empresa que<br>comemora venda<br>que dá prejuízo.")]),
-    ("w", [("lead", "Aí a empresa trava,<br>e o dono faz uma lista:"), ("punch", "o juro, o imposto,<br>o vendedor fraco,<br>o concorrente<br>que joga sujo."),
+    ("w", [("lead", "São 38 anos como empresário,<br>amigos, e eu vou te falar:"), ("punch", "a empresa<br>é o reflexo<br>do dono.", 88)]),
+    ("w", [("punch", "Reflexo de como<br>você pensa.", 80), ("body", "Dono que só pensa em vender<br>tem empresa que fatura e não sobra.")]),
+    ("d", [("punch", "Reflexo de como<br>você se comporta.", 80), ("body", "Dono que fura a própria regra<br>tem time que não cumpre<br>regra nenhuma.")]),
+    ("w", [("punch", "Reflexo de como<br>você enxerga<br>as coisas.", 80), ("body", "Dono que olha o saldo<br>e não olha a margem<br>tem empresa que comemora<br>venda que dá prejuízo.")]),
+    ("w", [("lead", "Aí a empresa trava, e o dono<br>faz uma lista pra achar o culpado:"), ("punch", "o juro, o imposto,<br>o vendedor fraco,<br>o concorrente<br>que joga sujo."),
            ("body", "Na lista tem todo mundo.<br>Menos o nome dele.")]),
     ("r", [("lead", "Creia ou não em mim:"), ("punch", "o problema real<br>da sua empresa<br>é você.", 72),
            ("punch", "E o reflexo só muda<br>quando muda quem está<br>na frente do espelho.", 56)]),
-    ("d", [("lead", "Muda como você pensa,<br>como você cobra<br>e como você lê o número."), ("punch", "E a empresa muda junto.<br>Sem trocar<br>o time inteiro.")]),
-    ("w", [("lead", "Agora me responde:"), ("punch", "olhando os números<br>da sua empresa hoje,<br>você gosta do dono<br>que aparece?")]),
-    ("w", [("lead", "Hoje à noite eu dou uma aula pra você<br>preparar a sua empresa pra 2027:"), ("punch", "quanto tem que sobrar,<br>quanto vender<br>e como pôr o time<br>no plano.", 60),
+    ("d", [("lead", "Então começa por você:"), ("punch", "muda como você pensa.<br>Muda como você cobra.<br>Muda como você<br>lê o número.", 64),
+           ("body", "E a empresa muda junto,<br>sem trocar o time inteiro.")]),
+    ("w", [("lead", "Agora me responde:"), ("punch", "olhando pra sua<br>empresa hoje,<br>você gosta do dono<br>que aparece<br>no reflexo?")]),
+    ("w", [("lead", "Dentro de 1 hora eu vou dar<br>uma aula pra você preparar<br>a sua empresa pra 2027:"), ("punch", "quanto tem que sobrar,<br>quanto vender<br>e como pôr o time<br>no plano.", 60),
            ("body", "Começando por quem está<br>na frente do espelho.<br><br>**Comenta 2027**<br>**que eu te mando o link no direct.**")]),
 ]
 

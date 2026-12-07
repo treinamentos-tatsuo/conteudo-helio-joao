@@ -1,6 +1,8 @@
-# J465 — A sua empresa tem a sua cara (modelo joel, v2)
+# J465 — A sua empresa tem a sua cara (modelo joel, v3)
 
 **v2 (07/12, pedido do João):** CTA trocado de RAIOX pra 2027, a aula de hoje à noite (07/12). Mudaram o slide 11, o fim da legenda e as declarações do CTA. A v1 (RAIOX) está em `_rodadas/v1-raiox.md`. **Postar hoje, antes da aula:** depois de 07/12 o CTA 2027 perde o sentido.
+
+**v3 (07/12, ajustes do João):** capa "Por bem ou por mal"; slide 3 com a fala dele ("São 38 anos como empresário, amigos"); nos slides 4 a 6 o "Reflexo de como você..." virou o destaque e a consequência desceu pro corpo; slide 7 "pra achar o culpado"; slide 9 no imperativo; slide 10 "aparece no reflexo"; CTA "Dentro de 1 hora". A v2 está em `_rodadas/v2-2027.md`. **Divergência registrada:** o "Dentro de 1 hora" só é verdade nos primeiros minutos do post; quem vê depois lê um horário errado. Recomendei "Hoje à noite" ou a hora exata da aula; o João escolheu o relativo.
 
 **Modelo:** joel (só texto, Montserrat, branco / grafite / carmim). 11 slides, 1080×1350.
 **Origem:** vídeo do Hélio (transcrição colada pelo João em 07/12/2026): "talvez você não vai gostar do que eu estou falando"; "não estou aqui pra falar o que você gosta"; "você é o problema"; "a sua empresa é reflexo de como você pensa, de como você se comporta, de como você enxerga as coisas". Fala do próprio Hélio, então o regime de leitura não se aplica. Os três reflexos (pensa, se comporta, enxerga) viraram a espinha dos slides 4 a 6.
@@ -23,7 +25,7 @@ Notação: fundo w (branco) / d (grafite) / r (carmim). lead = setup pequeno; **
 
 **1 (w, capa)**
 hero: A sua empresa / tem a sua cara.
-sub: Pro bem / e pro mal.
+sub: Por bem / ou por mal.
 cue: Arrasta pro lado →
 
 **2 (d)**
@@ -31,23 +33,23 @@ lead: Talvez você não goste do que eu vou te falar.
 punch: Mas eu não estou aqui / pra falar o que você gosta. / Estou aqui pra falar / o que é bom pra você.
 
 **3 (w)**
-lead: Em 38 anos de empresa, eu aprendi isto:
-punch: empresa pequena / e média é o reflexo / de quem é o dono.
+lead: São 38 anos como empresário, / amigos, e eu vou te falar:
+punch: a empresa / é o reflexo / do dono.
 
 **4 (w)**
-lead: Reflexo de como você pensa.
-punch: Dono que só pensa / em vender tem empresa / que fatura e não sobra.
+punch: Reflexo de como / você pensa.
+body: Dono que só pensa em vender / tem empresa que fatura e não sobra.
 
 **5 (d)**
-lead: Reflexo de como você se comporta.
-punch: Dono que fura / a própria regra / tem time que não cumpre / regra nenhuma.
+punch: Reflexo de como / você se comporta.
+body: Dono que fura a própria regra / tem time que não cumpre / regra nenhuma.
 
 **6 (w)**
-lead: Reflexo de como você enxerga as coisas.
-punch: Dono que olha o saldo / e não olha a margem / tem empresa que comemora / venda que dá prejuízo.
+punch: Reflexo de como / você enxerga / as coisas.
+body: Dono que olha o saldo / e não olha a margem / tem empresa que comemora / venda que dá prejuízo.
 
 **7 (w)**
-lead: Aí a empresa trava, e o dono faz uma lista:
+lead: Aí a empresa trava, e o dono / faz uma lista pra achar o culpado:
 punch: o juro, o imposto, / o vendedor fraco, / o concorrente / que joga sujo.
 body: Na lista tem todo mundo. / Menos o nome dele.
 
@@ -57,15 +59,16 @@ punch: o problema real / da sua empresa / é você.
 punch: E o reflexo só muda / quando muda quem está / na frente do espelho.
 
 **9 (d)**
-lead: Muda como você pensa, / como você cobra e como você lê o número.
-punch: E a empresa muda junto. / Sem trocar o time inteiro.
+lead: Então começa por você:
+punch: muda como você pensa. / Muda como você cobra. / Muda como você / lê o número.
+body: E a empresa muda junto, / sem trocar o time inteiro.
 
 **10 (w)**
 lead: Agora me responde:
-punch: olhando os números / da sua empresa hoje, / você gosta do dono / que aparece?
+punch: olhando pra sua / empresa hoje, / você gosta do dono / que aparece / no reflexo?
 
 **11 (w, CTA)**
-lead: Hoje à noite eu dou uma aula pra você / preparar a sua empresa pra 2027:
+lead: Dentro de 1 hora eu vou dar / uma aula pra você preparar / a sua empresa pra 2027:
 punch: quanto tem que sobrar, / quanto vender / e como pôr o time no plano.
 body: Começando por quem está na frente do espelho. / **Comenta 2027** / **que eu te mando o link no direct.**
 
@@ -81,6 +84,6 @@ Por isso eu digo que a empresa é reflexo. Não é castigo, é lógica. Ela devo
 
 Pode ser duro de ouvir, mas é a coisa mais libertadora que um dono pode entender. Você não controla o juro, o imposto nem o concorrente. Mas controla como pensa, como se comporta e como enxerga os seus números. E é aí que a empresa começa a mudar.
 
-Hoje à noite eu dou uma aula pra você preparar a sua empresa pra 2027: quanto tem que sobrar, quanto vender e como pôr o time no plano. Começando por você. Comenta 2027 que eu te mando o link no direct.
+Dentro de 1 hora eu vou dar uma aula pra você preparar a sua empresa pra 2027: quanto tem que sobrar, quanto vender e como pôr o time no plano. Começando por você. Comenta 2027 que eu te mando o link no direct.
 
 Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
