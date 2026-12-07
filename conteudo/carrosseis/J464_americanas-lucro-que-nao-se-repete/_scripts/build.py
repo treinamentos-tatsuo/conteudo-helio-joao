@@ -31,9 +31,9 @@ SLIDES = [
     ("img-09.jpg", "50% 25%", "QUAL LUCRO SE REPETE", "NO ANO QUE VEM?",
      ["É a pergunta que eu faço quando vejo um resultado bom.",
       "**Lucro de verdade é o que a operação entrega todo mês.**"], ""),
-    ("img-10.jpg", "40% 25%", "QUANTO DO SEU LUCRO", "VEM DA OPERAÇÃO?",
+    ("img-10.jpg", "40% 25%", "EM 2027, QUANTO<br>DO SEU LUCRO", "VAI VIR DA OPERAÇÃO?",
      ["Se você não sabe separar, não sabe se a sua empresa dá lucro.",
-      "**[[Comenta RAIOX]] que eu te mando o link da aula onde você faz o raio-x da sua empresa.**"], ""),
+      "**Hoje à noite eu dou uma aula pra preparar a sua empresa pra 2027. [[Comenta 2027]] que eu te mando o link.**"], ""),
 ]
 
 CSS = """
