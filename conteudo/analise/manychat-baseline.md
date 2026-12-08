@@ -1635,3 +1635,14 @@ Caminho **RAIO-X**; `utm_campaign=2026-11-26-RAIOX`; `utm_content=https://www.in
   - Atualização: desta vez a automação **ficou STOPPED** com os dois toggles desligados (a pegadinha não repetiu porque os toggles já estavam desligados no rascunho). Ativada ligando só o toggle do gatilho de post; o de live ficou desligado. Selo foi a LIVE na hora.
   - Conferido recarregando: LIVE, gatilho de live "Desabilitado", gatilho de post ligado, `Dgs-R8pETmJ` no HTML, 0 envios. O canvas da versão publicada não expõe DM/link no innerText (o JS só achou o código do post); DM e botão conferidos no screenshot.
   - NP tirado em `POSTS/Carrossel Joel/` e no Drive (movida de `08-12-2026/POSTADOS   PROGRAMADOS/` pra `08-12-2026/J473_tubarao-no-tanque/`). post_id no registro-posts.csv.
+
+## 08/12/2026 — `IG | 2026-12-08 | QUERENCIA | vontade come talento repost` (repost 348) — MONTADA STOPPED ~16h30 (outra sessão), LIVE ~20h33 (post às 20h30)
+- Caminho MBV. `utm_campaign=2026-12-08-QUERENCIA`, `utm_content=https://www.instagram.com/p/DgtJ0JBkf5X/`.
+- Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-08-QUERENCIA&utm_content=https://www.instagram.com/p/DgtJ0JBkf5X/`
+- Palavras: `QUERÊNCIA, querência, Querência, QUERENCIA, querencia, Querencia`. Busca "querencia" e "querência": só esta automação (sem global).
+- DM (do kit, 89 caracteres): "Querência sem método é correr sem sair do lugar. Quer ver como eu ensino o método no MBV?". Botão `>> Quero ver <<`.
+- A automação já existia parada (content20261208192208_071175), presa ao post do modelo `Dgn4Kc4EezH`; não foi duplicada de novo. Kit em `Desktop/348_vontade-come-talento-repost/manychat-kit.md` (o kit dizia 18h35; o João avisou 20h10).
+- Timer 20h11 (Windows: sleep em segundo plano + keep-awake do app). O post não saiu às 20h10: rechecado 20h13, 20h16, 20h21 e 20h31; subiu às 20h30 (`DgtJ0JBkf5X`, legenda "Todo mundo conhece alguém brilhante que nunca saiu do lugar", capa dos dois senhores no muro, card "há 3 minutos" na grade).
+- Pegadinha: o "Atualização" de uma automação STOPPED já deixou LIVE (o botão virou "Interromper"); não foi preciso clicar em Ativar.
+- Conferido recarregando: LIVE, `DgtJ0JBkf5X` no HTML, `Dgn4Kc4EezH` fora, campaign e DM certos, 1 botão. Nenhum comentário antes da ativação.
+- O 348 não tem ficha no `registro-posts.csv` desta máquina (foi produzido na máquina do Pedro).
