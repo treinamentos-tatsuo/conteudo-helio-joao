@@ -1,5 +1,6 @@
 # J474 — O meu maior prejuízo (base: carrossel FEIRA do Ricardo Nunes, 07/12/2026)
 
+**Status (v2, 08/12):** o João pediu fotos do Hélio ("vamos mudar e usar nesse carrossel fotos do helio"). Imagens de IA trocadas por fotos reais do acervo, em cor (lista em `_scripts/fotos.txt`; as de IA ficaram em `imagens/_ia-NN.png`). Foto da feira cortada pra tirar a legenda gravada. Aguardando aprovação.
 **Status (v1, 08/12):** o João pediu as imagens pra aprovar junto com o texto ("crie as imagens para eu aprovar"). Versão SEM ROSTO (conversa Carrossel sem rosto): cenas por IA sem o Hélio, na diagramação do modelo (foto no alto, faixa preta, Inter, sublinhado carmim). Imagens 7 e 9 regeradas (v1 em `imagens/_img-NN-v1.png`: estudante mulher e uma pessoa aleatória nas moedas). Aguardando aprovação. Data de postagem ainda não definida.
 
 **Origem:** pedido do João em 08/12: "vamos usar esse carrossel do link de modelo" (https://www.instagram.com/p/DgqWIU9ketY/, @ricardonuneseletro, 950 comentários e 7.556 curtidas em 1 dia) e "crie uma versão usando a linguagem do helio para esse carrossel".
