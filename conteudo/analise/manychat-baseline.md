@@ -1646,3 +1646,12 @@ Caminho **RAIO-X**; `utm_campaign=2026-11-26-RAIOX`; `utm_content=https://www.in
 - Pegadinha: o "Atualização" de uma automação STOPPED já deixou LIVE (o botão virou "Interromper"); não foi preciso clicar em Ativar.
 - Conferido recarregando: LIVE, `DgtJ0JBkf5X` no HTML, `Dgn4Kc4EezH` fora, campaign e DM certos, 1 botão. Nenhum comentário antes da ativação.
 - O 348 não tem ficha no `registro-posts.csv` desta máquina (foi produzido na máquina do Pedro).
+
+## 09/12/2026 — `IG | 2026-12-09 | PRESSAO | pressao comando repost` (repost 350) — MONTADA STOPPED 08/12 (outra sessão), LIVE ~18h37 (post às 18h35)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-09-PRESSAO&utm_content=https://www.instagram.com/p/DgvjrBPEkRy/`
+- Palavras: `PRESSÃO, pressão, Pressão, PRESSAO, pressao, Pressao`. Busca "pressao": só ela e a `IG | 2026-09-08 | RECOMPENSA | repost pressao` (específica do repost 97, LIVE). Sem global.
+- DM (do kit, 88 caracteres): "Pressão todo dono tem. Comando se aprende. Quer ver como eu ensino a ter comando no MBV?". Botão `>> Quero ver <<`.
+- Automação content20261208192320_267339, já pronta e parada, presa ao post do modelo `Dgn4Kc4EezH`. Kit no Drive (`POST CLAUDE/HÉLIO TATSUO/DEZEMBRO/09-12-2026/POSTADAS/350_pressao-comando-repost/manychat-kit.md`).
+- Timer 18h36 disparou na hora; post achado `DgvjrBPEkRy` ("Tem dono que carrega a pressão inteira da empresa", capa da mancha vermelha, card "há 2 minutos").
+- Desta vez o "Atualização" deixou STOPPED (no QUERÊNCIA de 08/12 tinha ido direto pra LIVE): foi preciso clicar em Ativar. Conferir sempre o botão depois de salvar.
+- Conferido recarregando: LIVE, `DgvjrBPEkRy` no HTML, modelo fora, campaign e DM certos, 1 botão. Nenhum comentário antes da ativação.
