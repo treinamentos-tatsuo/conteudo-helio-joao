@@ -1,0 +1,14 @@
+placa-banheiro-feminino
+placa-banheiro-masculino
+placa-copa
+placa-sala-reuniao
+placa-sala-aula
+placa-luzes-ar
+placa-buffet-banheiros
+porta-banheiro-masculino
+porta-banheiro-feminino
+porta-sala-de-aula
+porta-sala-de-reuniao
+porta-copa
+porta-recepcao
+porta-restrito
