@@ -260,6 +260,8 @@ function enso(seed = 11) {
 function parede(w, h, { kicker, titulo, itens, lembrete3, kanji, kanjiLegenda, estilo }) {
   const css = `
   :root { --graf: #3B3A3A; --vinho: #8E2B2F; }
+  /* sem o overflow no html, o ensō vaza pra direita e o Chrome encolhe a página inteira no PDF (texto ia pro canto) */
+  html, body { overflow: hidden; }
   body { background: #F4F2EE; color: var(--graf); padding: 2.4rem 2rem 1.2rem; align-items: center; text-align: center; }
   .enso { position: absolute; width: 27rem; height: 27rem; left: -1.2rem; top: 3.2rem; z-index: 0; opacity: .3; }
   header, main, .rodape { position: relative; z-index: 1; }
@@ -533,8 +535,11 @@ const PICTO = {
     <circle cx="21.6" cy="27" r="1.3" fill="${V}"/><circle cx="42.4" cy="27" r="1.3" fill="${V}"/></svg>`,
 };
 
-function porta(w, h, { nome, sub, ico }) {
-  const css = `
+function porta(w, h, { nome, sub, ico, centro }) {
+  const css = (centro ? `
+  main { align-items: center; text-align: center; }
+  main.com-ico { justify-content: center !important; text-align: left; }
+  main.com-ico > div { display: flex; flex-direction: column; align-items: flex-start; }` : '') + `
   main { flex: 1; justify-content: center; padding: 0 1.5rem; }
   .regua { width: 1.4rem; height: .08rem; margin-bottom: .55rem; }
   .titulo .fit { font-size: 1.7rem; }
@@ -641,7 +646,7 @@ const PLACAS = [
       if (n === 'placa-sala-aula' || n === 'placa-luzes-ar') {
         PLACAS.push([D + n, w, h, comBordo(modelo), { ...dados, ico: n === 'placa-sala-aula' ? 'silencio' : 'interruptor' }, dpi]); continue; }
       const ico = n.endsWith('porta-banheiro-masculino') ? 'executivo' : n.endsWith('porta-banheiro-feminino') ? 'executiva' : null;
-      PLACAS.push([D + n, w, h, comParede(modelo), ico ? { ...dados, ico } : dados, dpi]);
+      PLACAS.push([D + n, w, h, comParede(modelo), { ...dados, ...(ico ? { ico } : {}), centro: n.includes('porta-') }, dpi]);
     }
   }
   if (filtro.includes('opcoes')) for (const sexo of ['masculino', 'feminino']) {

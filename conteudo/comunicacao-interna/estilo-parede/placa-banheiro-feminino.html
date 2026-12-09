@@ -21,6 +21,8 @@ html { font-size: 10mm; } html, body { width: 210mm; height: 297mm; }
   main { display: flex; flex-direction: column; }
 
   :root { --graf: #3B3A3A; --vinho: #8E2B2F; }
+  /* sem o overflow no html, o ensō vaza pra direita e o Chrome encolhe a página inteira no PDF (texto ia pro canto) */
+  html, body { overflow: hidden; }
   body { background: #F4F2EE; color: var(--graf); padding: 2.4rem 2rem 1.2rem; align-items: center; text-align: center; }
   .enso { position: absolute; width: 27rem; height: 27rem; left: -1.2rem; top: 3.2rem; z-index: 0; opacity: .3; }
   header, main, .rodape { position: relative; z-index: 1; }
