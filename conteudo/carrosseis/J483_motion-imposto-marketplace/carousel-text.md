@@ -73,4 +73,4 @@ Fontes: InvestNews (09/12/2026) e BTG Pactual.
 - `motion/J483_imposto-marketplace-v3.mp4`: **a que vale**, narração ácida (34 s). Falas em `motion/audio/n1–n7.mp3` entrando em 0,25 / 4,99 / 8,29 / 11,80 / 15,55 / 22,83 / 27,35 s.
 
 ## Status
-Roteiro e v1 aprovados pelo João em 10/12/2026; etiquetado no mesmo dia (mediana 1-3 com. em D+7). Entregue em `Desktop/POSTS/Video Motion Tatsuo Academy/NP J483_motion-imposto-marketplace/`. Manychat novo pra palavra MARGEM na hora de postar. Postar enquanto a notícia está quente (o projeto ainda está no Senado).
+**Publicado em 10/12/2026 ~13h10** no @tatsuo.academy (reel DgxjNMAPx0H), versão v3 (narração ácida). Roteiro, v1 e v3 aprovados pelo João no mesmo dia; etiquetado (mediana 1-3 com. em D+7). CTA: palavra MARGEM levando pro diagnóstico gratuito (`dgc1`), Manychat LIVE ~13h11 na conta Tatsuo Academy. Pasta sem NP em `Desktop/POSTS/Video Motion Tatsuo Academy/J483_motion-imposto-marketplace/` e no Drive em `POST CLAUDE/TATSUO ACADEMY/DEZEMBRO/10-12-2026/`.

@@ -1663,3 +1663,14 @@ Caminho **RAIO-X**; `utm_campaign=2026-11-26-RAIOX`; `utm_content=https://www.in
 - DM (do kit, 88 caracteres): "Talvez o mediano seja você. Quer ver como eu ensino gestão pra segurar gente boa no MBV?". Botão `>> Quero ver <<`.
 - Automação content20261209202929_967238. Timer 21h01 disparou na hora; post `Dgv0URcFOAC` ("Todo mês aparece um dono me dizendo que não existe mais gente boa no mercado", capa "CABEÇA DE DONO", card "há 2 minutos").
 - "Atualização" deixou STOPPED; Ativar clicado. Conferido recarregando: LIVE, post novo no HTML, modelo fora, campaign 12-09 (12-10 fora), DM certa, 1 botão. Renomeada pelo ⋮ da lista e conferida. Nenhum comentário antes da ativação.
+
+## 10/12/2026 — `IG | 2026-12-10 | MARGEM | reel imposto marketplace diagnostico` (reel J483, perfil @tatsuo.academy) — MONTADA STOPPED ~13h03, LIVE ~13h11 (post ~13h10)
+Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb5390299`, trocar no seletor de contas do topo da barra lateral; a do Hélio é `fb2015128`). Reel com CTA, pedido do João (exceção à regra "reel fica só com a global"). Caminho **diagnóstico** com palavra própria: o João quis a palavra MARGEM levando pro link do diagnóstico.
+- `utm_campaign=2026-12-10-MARGEM`; `utm_content=https://www.instagram.com/reel/DgxjNMAPx0H/`.
+- Link: `https://mbv.tatsuoacademy.com/dgc1?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-10-MARGEM&utm_content=https://www.instagram.com/reel/DgxjNMAPx0H/`
+- Palavras: `MARGEM, margem, Margem`. Colisão: na conta da Academy só existem as globais `IG | GLOBAL | 2026-11-30 | 2027` e `MBV`; nenhuma com MARGEM. (Na conta do Hélio há MARGEM global viva, `IG | 2026-07-31 | MARGEM`, mas é outra conta e não dispara aqui.)
+- DM (Claude, 99 chars): "Imposto novo na comissão: a conta chega na sua margem. Quer um diagnóstico gratuito da sua empresa?" Botão `>> Quero agora <<`.
+- Modelo duplicado: a global 2027 da Academy (intocada, segue LIVE); a cópia nasce STOPPED e "qualquer publicação": trocada pra publicação específica na amarração.
+- Post: reel DgxjNMAPx0H, legenda "A Câmara aprovou em 9 de dezembro um imposto novo...", primeiro card da grade com a prévia da legenda conferida.
+- Conferido recarregando: LIVE, post novo, campaign novo, dgc1, nada de planner2027, DM nova, um botão só.
+- **Pegadinhas novas:** (1) o texto do botão tem **limite de 20 caracteres** (">> Quero o diagnóstico <<" não salva; o modal mostra o erro e não grava nem o link); conferir o botão depois de fechar o modal. (2) O primeiro "Atualização" salvou palavras e DM mas não o botão (o modal com erro ficou pra trás): refeito na amarração.
