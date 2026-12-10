@@ -1655,3 +1655,11 @@ Caminho **RAIO-X**; `utm_campaign=2026-11-26-RAIOX`; `utm_content=https://www.in
 - Timer 18h36 disparou na hora; post achado `DgvjrBPEkRy` ("Tem dono que carrega a pressão inteira da empresa", capa da mancha vermelha, card "há 2 minutos").
 - Desta vez o "Atualização" deixou STOPPED (no QUERÊNCIA de 08/12 tinha ido direto pra LIVE): foi preciso clicar em Ativar. Conferir sempre o botão depois de salvar.
 - Conferido recarregando: LIVE, `DgvjrBPEkRy` no HTML, modelo fora, campaign e DM certos, 1 botão. Nenhum comentário antes da ativação.
+
+## 09/12/2026 — `IG | 2026-12-09 | MEDIANO | gente boa mediano repaginado` (353 repaginado) — MONTADA STOPPED ~17h30 (outra sessão), LIVE ~21h02 (post às 21h00)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-09-MEDIANO&utm_content=https://www.instagram.com/p/Dgv0URcFOAC/`
+- O kit (Drive, `09-12-2026/353_gente-boa-mediano-repaginado/manychat-kit.md`) dizia 10/12 21h; o João confirmou hoje 09/12 21h. Nome e `utm_campaign` trocados de 2026-12-10 pra 2026-12-09 na ativação (0 cliques antes). A troca de data foi feita só na hora de amarrar, porque salvar a automação parada podia ligá-la no post do modelo (DgtJ0JBkf5X, do 348).
+- Palavras: `MEDIANO, mediano, Mediano`. Busca "mediano": só ela e a DIAGNOSTICO-1 de 09/09 (específica; "mediano" está só no texto da DM). Sem global.
+- DM (do kit, 88 caracteres): "Talvez o mediano seja você. Quer ver como eu ensino gestão pra segurar gente boa no MBV?". Botão `>> Quero ver <<`.
+- Automação content20261209202929_967238. Timer 21h01 disparou na hora; post `Dgv0URcFOAC` ("Todo mês aparece um dono me dizendo que não existe mais gente boa no mercado", capa "CABEÇA DE DONO", card "há 2 minutos").
+- "Atualização" deixou STOPPED; Ativar clicado. Conferido recarregando: LIVE, post novo no HTML, modelo fora, campaign 12-09 (12-10 fora), DM certa, 1 botão. Renomeada pelo ⋮ da lista e conferida. Nenhum comentário antes da ativação.
