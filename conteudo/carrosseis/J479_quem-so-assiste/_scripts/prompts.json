@@ -1,0 +1,15 @@
+{
+ "_como_usar": "Copiar pra conteudo/carrosseis/<N>_<nome>/_scripts/prompts.json. Cada imagem nova ganha um número novo em images (nunca reaproveitar número: a versão anterior fica). Cena em inglês, curta, dizendo o objeto, onde ele está apoiado, que fica na metade de baixo e 'Nothing else'. Use base_alto quando o objeto precisa subir (postes, geladeira): parede só nos 30% de cima. Rodar: python3 .claude/skills/frase/scripts/gen.py conteudo/carrosseis/<N>_<nome> 1",
+ "base": "black-and-white editorial fine-art photograph, desaturated, high contrast, fine film grain. SQUARE 1:1 aspect ratio. Minimal composition, like a museum object photograph. The ENTIRE UPPER HALF of the image is a plain, smooth, light plaster wall, bright and empty, fading to near-white at the top edge for clean compositing. Everything that matters sits in the lower half of the frame; nothing enters from above. No text, no words, no logos, no gradients, no added color, no stock photo look, no clutter, no people, no face.",
+ "base_alto": "black-and-white editorial fine-art photograph, desaturated, high contrast, fine film grain. SQUARE 1:1 aspect ratio. Minimal composition, like a museum object photograph. The upper 30% of the image is a plain, smooth, light plaster wall, bright and empty, fading to near-white at the top edge for clean compositing; nothing enters from above. No text, no words, no logos, no gradients, no added color, no stock photo look, no clutter, no people, no face.",
+ "images": [
+  {
+   "scene": "A wire chain-link fence of an amateur football field against the plain plaster wall: an old football jersey, completely soaked with sweat and stained with mud and grass, hangs folded over the top of the fence, dripping, a few drops on the dusty ground below. Low in the lower half of the frame. Nothing else. Hard low side light, long shadow.",
+   "n": 1
+  },
+  {
+   "scene": "A wire chain-link fence of an amateur football field against the plain plaster wall: an old football jersey, completely soaked with sweat and stained with mud and grass, hangs from a nail on a short wooden post beside the fence, dripping, a few drops on the dusty ground below. Low in the lower half of the frame. Nothing else. Hard low side light, long shadow.",
+   "n": 2
+  }
+ ]
+}
