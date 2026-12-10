@@ -1,6 +1,6 @@
 # Trilha original (sem direito autoral): pad grave em lá menor + pulso suave, 31 s (J483).
 import numpy as np, wave, sys
-SR=44100; T=31.0; t=np.arange(int(SR*T))/SR
+SR=44100; T=34.0; t=np.arange(int(SR*T))/SR
 def note(f): return 440*2**((f-69)/12)
 def pad(freqs,a,b):
     y=np.zeros_like(t); m=(t>=a)&(t<b); tt=t[m]-a; d=b-a

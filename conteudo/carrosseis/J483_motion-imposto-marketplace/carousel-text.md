@@ -26,6 +26,21 @@
 | 6 | 23,1–28,4 s | A LIÇÃO | Três balcões lado a lado: LOJA, SITE, MARKETPLACE, cada um com a sua barra de sobra de tamanho diferente. Pílula central: "PILAR LUCRATIVIDADE" | Cada canal tem a sua margem. Quem não conhece a sua trabalha pra plataforma. |
 | 7 | 28,5–33,0 s | COMENTA | Cartela final: "COMENTA **MARGEM**" com a pergunta em cima, bonecos parados ao fundo. | Você sabe quanto sobra de cada venda no marketplace? |
 
+## Narração v3 (valendo): tom ácido, pedido do João em 10/12/2026
+A tabela acima é a v1/v2 (narração informativa, "não ficou muito provocativo"). A v3 mantém as 7 cenas e troca só as falas, devolvendo o fato pro dono no tom do Hélio:
+
+| # | Pílula | Fala (= legenda na tela) | Início |
+|---|---|---|---|
+| 1 | NOVO IMPOSTO | Aprovaram mais um imposto: 5% em cima da comissão dos marketplaces. | 0,40 s |
+| 2 | ONDE PEGA | E você aí, achando que quem paga é o Mercado Livre. | 5,15 s |
+| 3 | O REPASSE | Eles já avisaram: a conta vai cair no colo do lojista. | 8,45 s |
+| 4 | A MARGEM | E se você não sabe a sua margem, nem vai perceber de onde saiu. | 11,95 s |
+| 5 | O ERRO | Vende mais todo mês e continua sem dinheiro. Isso não é azar. É analfabetismo empresarial. | 15,70 s |
+| 6 | A LIÇÃO | Quem não conhece a margem de cada canal trabalha de graça pra plataforma. | 23,00 s |
+| 7 | COMENTA | Você sabe quanto sobra de cada venda? Comenta MARGEM. | 27,50 s |
+
+Total 34 s. Cartela final "DIAGNÓSTICO GRATUITO / COMENTA MARGEM" (o CTA virou diagnóstico a pedido do João; a v1 dizia "Quer o link do MBV?"). "Aprovaram" sem sujeito de propósito, pra não puxar briga política.
+
 Marca d'água @TATSUO.ACADEMY no chão, eyebrow "TATSUO · MBV", fundo carmim do layout da Academy, bonecos brancos como no J414. Sem logo de marca real: "MARKETPLACE" genérico na fachada; o Mercado Livre aparece só escrito na etiqueta, como fonte do fato.
 
 ## Legenda do post
@@ -42,7 +57,7 @@ No pilar Lucratividade do MBV, cada canal tem a sua conta. Loja física, site e 
 
 Você sabe quanto sobra de cada venda que faz no marketplace?
 
-A próxima turma do MBV, o treinamento de gestão do Hélio Tatsuo pra donos de pequenas e médias empresas, é em janeiro, e lucratividade é o primeiro pilar. Comenta MARGEM que a gente te manda o link.
+Comenta MARGEM que a gente vai selecionar alguns empresários pra fazer um diagnóstico gratuito da empresa e mostrar quanto sobra de cada venda.
 
 Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
 
@@ -53,7 +68,9 @@ Fontes: InvestNews (09/12/2026) e BTG Pactual.
 - `motion/render.js`: `node render.js previa 1,4,9` e `node render.js video saida.mp4`, rodando da raiz do repositório.
 - `motion/audio/n1–n7.mp3`: falas (edge-tts, pt-BR-AntonioNeural, rate +8%). Cada fala entra no início da legenda: 0,24 / 4,54 / 7,94 / 11,89 / 15,54 / 19,04 / 23,74 s. A 7ª fecha com "Comenta margem", junto da cartela (27,45 s).
 - `motion/musica.py`: trilha original de 31 s (mesma do J414, ciclo de 16,8 s). Mixagem em `motion/audio/mix.wav`: voz +4 dB, trilha a 0,11.
-- `motion/J483_imposto-marketplace-v1.mp4`: v1 com narração e trilha.
+- `motion/J483_imposto-marketplace-v1.mp4`: v1 (narração informativa, cartela do MBV); áudio dela em `motion/audio/v1/`.
+- `motion/J483_imposto-marketplace-v2.mp4`: v1 com a cartela trocada pro diagnóstico.
+- `motion/J483_imposto-marketplace-v3.mp4`: **a que vale**, narração ácida (34 s). Falas em `motion/audio/n1–n7.mp3` entrando em 0,25 / 4,99 / 8,29 / 11,80 / 15,55 / 22,83 / 27,35 s.
 
 ## Status
 Roteiro e v1 aprovados pelo João em 10/12/2026; etiquetado no mesmo dia (mediana 1-3 com. em D+7). Entregue em `Desktop/POSTS/Video Motion Tatsuo Academy/NP J483_motion-imposto-marketplace/`. Manychat novo pra palavra MARGEM na hora de postar. Postar enquanto a notícia está quente (o projeto ainda está no Senado).

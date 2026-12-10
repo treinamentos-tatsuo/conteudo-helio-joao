@@ -31,7 +31,7 @@ svg{position:absolute;left:0;top:0;}
   <div id="pill" class="mono"><div class="dot"></div><span id="pilltxt"></span></div>
   <div id="center" class="mono">Pilar lucratividade</div>
   <div id="tags"></div>
-  <div id="cta"><div class="c0 mono">Quer o link do MBV?</div><div class="c1">COMENTA</div><div class="c2">MARGEM</div></div>
+  <div id="cta"><div class="c0 mono">Diagnóstico gratuito</div><div class="c1">COMENTA</div><div class="c2">MARGEM</div></div>
   <div id="cap"></div>
 </div>
 <script>
@@ -154,18 +154,19 @@ function cart(x){
 
 // ---------- tempos ----------
 const CAPS=[ // [início, fim, texto, duração da fala]
- [0.40,4.50,'A Câmara aprovou um *imposto* *novo* *de* *5%* sobre os marketplaces.',3.83],
- [4.70,7.90,'Ele cai na *comissão* que a plataforma cobra de quem vende lá.',2.90],
- [8.10,11.85,'E o Mercado Livre já avisou: *parte* *dessa* *conta* *vai* *pro* *lojista.*',3.47],
- [12.05,15.50,'Se a taxa sobe e o preço fica, *quem* *paga* *é* *a* *sua* *margem.*',3.20],
- [15.70,19.00,'Tem dono *vendendo* *mais* todo mês e *ganhando* *menos* em cada venda.',3.08],
- [19.20,21.30,'Cada canal tem a *sua* *margem.*',1.48],
- [21.50,23.45,'Quem não conhece a sua *trabalha* *pra* *plataforma.*',2.60],
- [23.90,27.15,'Você sabe *quanto* *sobra* de cada venda no marketplace?',2.85],
+ [0.40,4.95,'Aprovaram *mais* *um* *imposto:* 5% em cima da comissão dos marketplaces.',4.31],
+ [5.15,8.25,'E você aí, achando que *quem* *paga* *é* *o* *Mercado* *Livre.*',2.88],
+ [8.45,11.75,'Eles já avisaram: a conta vai cair *no* *colo* *do* *lojista.*',3.05],
+ [11.95,15.50,'E se você *não* *sabe* *a* *sua* *margem,* nem vai perceber de onde saiu.',3.33],
+ [15.70,18.40,'Vende mais todo mês e *continua* *sem* *dinheiro.*',2.43],
+ [18.90,20.55,'Isso *não* *é* *azar.*',0.94],
+ [20.65,22.60,'É *analfabetismo* *empresarial.*',1.55],
+ [23.00,27.05,'Quem não conhece a margem de cada canal *trabalha* *de* *graça* *pra* *plataforma.*',3.81],
+ [27.50,29.60,'Você sabe *quanto* *sobra* de cada venda?',1.88],
 ];
-const SCN=[0,4.55,7.95,11.9,15.55,19.05,23.7];
+const SCN=[0,5.0,8.3,11.8,15.45,22.75,27.3];
 const PILLS=['Novo imposto','Onde pega','O repasse','A margem','O erro','A lição','Comenta'];
-const TOTAL=31.0;
+const TOTAL=34.0;
 
 // ---------- cenas (coordenadas antes da escala SC) ----------
 const SC=1.3, X=q=>P(540+(q.x-540)*SC,F+(q.y-F)*SC);
@@ -273,7 +274,7 @@ function scene4(u,t){
 }
 const CART=[[-44,-48],[0,-48],[44,-48],[-44,-92],[0,-92],[44,-92],[-22,-136],[22,-136]];
 function scene5(u,t){
-  const cx=480, k=prog(u,.3,2.8);
+  const cx=480, k=prog(u,.3,5.2);
   const nb=Math.floor(k*CART.length+.0001);
   const ph=(u*2.2)%1, reach=Math.sin(ph*Math.PI);
   const loj=man(270,1,{lean:8,bob:Math.sin(t*2)*2,
@@ -285,18 +286,18 @@ function scene5(u,t){
     g+=box(cx+dx,F+dy+((1-eout(a))*-60),40,40,Math.min(1,a*3));
   }
   // pilha de moedas diminuindo
-  const kc=eio(prog(u,.3,2.9)), n=lerp(11,2,kc), sx=780;
+  const kc=eio(prog(u,.3,5.4)), n=lerp(11,2,kc), sx=780;
   for(let i=0;i<Math.ceil(n);i++){
     const op=Math.min(1,n-i); const y=F-10-i*14;
     g+=`<g opacity="${op.toFixed(2)}"><ellipse cx="${sx}" cy="${y+4}" rx="40" ry="11" fill="#c9bdbd"/><ellipse cx="${sx}" cy="${y}" rx="40" ry="11" fill="#fff"/><ellipse cx="${sx}" cy="${y}" rx="28" ry="7" fill="none" stroke="#c9bdbd" stroke-width="2"/></g>`;
   }
-  const ped=Math.round(lerp(120,410,eio(prog(u,.3,2.8))));
+  const ped=Math.round(lerp(120,410,eio(prog(u,.3,5.2))));
   const luc=lerp(18,6,kc).toFixed(2).replace('.',',');
   const cS=X(P(cx,F-150)), mS=X(P(sx,F-20-Math.ceil(n)*14));
   const tags=[
     tagOf(60,450,'Pedidos no mês<br>'+ped,eout(prog(u,.2,.4)),P(cS.x-20,cS.y-20),150,512),
     tagOf(640,450,'Lucro por venda<br>R$ '+luc,eout(prog(u,.35,.4)),P(mS.x,mS.y-10),760,512),
-    tagOf(330,1165,'Vende mais · ganha menos',eout(prog(u,2.0,.35)),null,0,0,'hi'),
+    tagOf(330,1165,'Vende mais · ganha menos',eout(prog(u,1.8,.35)),null,0,0,'hi'),
   ];
   return {g,tags};
 }
@@ -380,7 +381,7 @@ function renderAt(t){
   let pl=PILLS[0]; SCN.forEach((s,i)=>{if(t>=s-.05) pl=PILLS[i];});
   document.getElementById('pilltxt').textContent='• '+pl;
   // CTA final
-  const cta=document.getElementById('cta'), kc=prog(t,27.45,.5);
+  const cta=document.getElementById('cta'), kc=prog(t,30.05,.5);
   cta.style.opacity=kc>0?Math.min(1,kc*2.5):0;
   cta.style.transform=`scale(${kc>0?lerp(.7,1,eback(kc)).toFixed(3):1})`;
   // legenda palavra a palavra
