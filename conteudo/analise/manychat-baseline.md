@@ -1683,3 +1683,17 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Post já no ar quando a montagem começou: amarrado direto. `DgxmoQaEV28` ("Para de pedir pro seu time vestir a camisa da empresa", capa "Pede pro time vestir a camisa?", card "há 1 minuto"), pego numa segunda aba sem perder a edição.
 - "Atualização" deixou STOPPED; Ativar clicado. Conferido recarregando: LIVE, post novo, campaign nova (a do modelo fora), DM nova (a do modelo fora), 1 botão. Nenhum comentário antes da ativação.
 - NP tirado em `POSTS/Carrossel Joel/` e no Drive (`10-12-2026/J478_camisa-do-proprio-sonho`). Data e post_id no registro-posts.csv.
+
+## 10/12/2026 — `IG | 2026-12-10 | DECIDIR | raca nao faz crescer` (carrossel 352) — MONTADA STOPPED 09/12 (máquina do Pedro), LIVE ~18h37 (post às 18h35)
+- Caminho MBV. Link (fixo, decisão do Pedro): `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-10-DECIDIR&utm_content=352-raca` (sem o código do post; a campanha identifica o post).
+- Palavras `DECIDIR, decidir, Decidir`; busca "decidir": 6 automações, todas específicas. DM (kit, Claude do Pedro): "Raça abre empresa. Decidir se aprende. Quer ver como eu ensino a decidir como dono no MBV?". Botão `>> Quero ver <<`.
+- Automação content20261209203131_028404, presa antes ao post do BILHAO (`Dgu6lpIkSJ1`). Kit e roteiro de ativação no Drive (`10-12-2026/18h35_352_cresceu-na-raca/`).
+- Timer 18h36 na hora; post `DgyIcq_EUKn` ("Raça é a coisa mais valiosa que um dono tem", capa do caixote, card "há 2 minutos"). Só amarrado: Atualização (ficou STOPPED) e Ativar.
+- Conferido recarregando: LIVE, post novo, BILHAO fora, campaign, `352-raca`, DM, 1 botão. Nenhum comentário antes da ativação.
+
+## 10/12/2026 — `IG | 2026-12-10 | ALMA | alem do salario` (carrossel 354) — MONTADA STOPPED 10/12 ~14h50 (máquina do Pedro), LIVE ~20h32 (post às 20h30)
+- Caminho MBV. Link (fixo, decisão do Pedro): `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-10-ALMA&utm_content=354-alma`.
+- Palavras `ALMA, alma, Alma`; busca "alma": só ela. DM (kit, Claude do Pedro): "Reconhecimento alimenta a alma do time. Quer ver como eu ensino gestão de pessoas no MBV?". Botão `>> Quero ver <<`.
+- Automação content20261210174756_307442, presa antes ao post do PRESSAO (`DgvjrBPEkRy`). Kit e roteiro no Drive (`10-12-2026/20h30_354_alem-do-salario/`).
+- Timer 20h31 na hora; post `DgyVqa7kYbA` ("Faz um teste. Tira o salário da conta", capa só texto, card "há 2 minutos"). Só amarrado: Atualização (ficou STOPPED) e Ativar.
+- Conferido recarregando: LIVE, post novo, PRESSAO fora, campaign, `354-alma`, DM, 1 botão. Nenhum comentário antes da ativação.
