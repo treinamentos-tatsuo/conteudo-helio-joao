@@ -1674,3 +1674,12 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Post: reel DgxjNMAPx0H, legenda "A Câmara aprovou em 9 de dezembro um imposto novo...", primeiro card da grade com a prévia da legenda conferida.
 - Conferido recarregando: LIVE, post novo, campaign novo, dgc1, nada de planner2027, DM nova, um botão só.
 - **Pegadinhas novas:** (1) o texto do botão tem **limite de 20 caracteres** (">> Quero o diagnóstico <<" não salva; o modal mostra o erro e não grava nem o link); conferir o botão depois de fechar o modal. (2) O primeiro "Atualização" salvou palavras e DM mas não o botão (o modal com erro ficou pra trás): refeito na amarração.
+
+## 10/12/2026 — `IG | 2026-12-10 | CULTURA | camisa do proprio sonho` (carrossel J478) — MONTADA e LIVE ~13h42 (post às 13h39)
+- Caminho MBV (pedido do João). Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-10-CULTURA&utm_content=https://www.instagram.com/p/DgxmoQaEV28/`
+- Palavras: `CULTURA, cultura, Cultura`. Busca "cultura": 22 automações, todas de post específico (nenhuma global); não colide.
+- DM (do kit, 102 caracteres): "Ninguém veste a camisa do sonho dos outros. Quer ver como eu ensino o dono a segurar gente boa no MBV?". Botão `>> Quero ver <<`.
+- Modelo duplicado (intocado): `IG | 2026-11-10 | CULTURA | quem fala pobrema` (J360). Cópia: content20261210163958_186243.
+- Post já no ar quando a montagem começou: amarrado direto. `DgxmoQaEV28` ("Para de pedir pro seu time vestir a camisa da empresa", capa "Pede pro time vestir a camisa?", card "há 1 minuto"), pego numa segunda aba sem perder a edição.
+- "Atualização" deixou STOPPED; Ativar clicado. Conferido recarregando: LIVE, post novo, campaign nova (a do modelo fora), DM nova (a do modelo fora), 1 botão. Nenhum comentário antes da ativação.
+- NP tirado em `POSTS/Carrossel Joel/` e no Drive (`10-12-2026/J478_camisa-do-proprio-sonho`). Data e post_id no registro-posts.csv.
