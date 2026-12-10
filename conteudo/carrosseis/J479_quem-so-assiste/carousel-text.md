@@ -12,4 +12,4 @@
 
 **Publicação:** 10/12 (hoje).
 
-**Status:** APROVADA pelo João em 10/12 com a img-01 ("a 1 .. salve ela e a legenda no pc e no drive no dia de hoje"). Publicada 10/12. Etiquetada em 10/12 (mediana, 120-256 shares). Entregue em POSTS/Frase sem rosto/Postadas/J479_quem-so-assiste/ e no Drive HÉLIO TATSUO/DEZEMBRO/10-12-2026/.
+**Status:** APROVADA pelo João em 10/12 com a img-01 ("a 1 .. salve ela e a legenda no pc e no drive no dia de hoje"). Publicada 10/12. Etiquetada em 10/12 (mediana, 120-256 shares). Entregue em POSTS/Frase sem rosto/NP J479_quem-so-assiste/ (a pasta Postadas é do João, ele move depois de postar) e no Drive HÉLIO TATSUO/DEZEMBRO/10-12-2026/.
