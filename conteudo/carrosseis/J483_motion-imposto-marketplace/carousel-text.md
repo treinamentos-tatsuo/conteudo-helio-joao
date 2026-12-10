@@ -56,4 +56,4 @@ Fontes: InvestNews (09/12/2026) e BTG Pactual.
 - `motion/J483_imposto-marketplace-v1.mp4`: v1 com narração e trilha.
 
 ## Status
-Roteiro aprovado pelo João em 10/12/2026. v1 entregue em 10/12/2026 em `Desktop/POSTS/Video Motion Tatsuo Academy/NP J483_motion-imposto-marketplace/`. Aguardando revisão. Manychat novo pra palavra MARGEM na hora de postar. Postar enquanto a notícia está quente (o projeto ainda está no Senado).
+Roteiro e v1 aprovados pelo João em 10/12/2026; etiquetado no mesmo dia (mediana 1-3 com. em D+7). Entregue em `Desktop/POSTS/Video Motion Tatsuo Academy/NP J483_motion-imposto-marketplace/`. Manychat novo pra palavra MARGEM na hora de postar. Postar enquanto a notícia está quente (o projeto ainda está no Senado).
