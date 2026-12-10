@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'MontB';src:url('file:///C:/Users/DELL/AppData/Local/Microsoft/Windows/Fonts/Montserrat-Bold.otf');}
+@font-face{font-family:'MontXB';src:url('file:///C:/Users/DELL/AppData/Local/Microsoft/Windows/Fonts/Montserrat-ExtraBold.otf');}
+html,body{margin:0;padding:0;background:#120405;}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#120405;}
+svg{position:absolute;left:0;top:0;}
+.mono{font-family:Consolas,'Courier New',monospace;text-transform:uppercase;}
+#eyebrow{position:absolute;left:64px;top:206px;font-size:19px;letter-spacing:.32em;color:rgba(255,255,255,.55);}
+#pill{position:absolute;left:58px;top:246px;display:flex;align-items:center;gap:14px;padding:9px 20px 9px 12px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;font-size:18px;letter-spacing:.25em;color:rgba(255,255,255,.8);}
+#pill .dot{width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.8);}
+#center{position:absolute;left:50%;top:352px;transform:translateX(-50%);padding:10px 26px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;font-size:18px;letter-spacing:.25em;color:rgba(255,255,255,.8);white-space:nowrap;}
+.tag{position:absolute;padding:6px 10px;border:1.5px solid rgba(255,255,255,.7);font-size:17px;letter-spacing:.16em;line-height:1.35;color:#fff;background:rgba(18,4,5,.55);white-space:nowrap;}
+.tag.hi{background:#fff;color:#120405;border-color:#fff;font-weight:bold;font-size:22px;padding:8px 16px;}
+#cap{position:absolute;left:50%;top:1290px;transform:translateX(-50%);width:max-content;max-width:900px;padding:16px 28px;background:rgba(20,5,6,.88);border:1.5px solid rgba(255,255,255,.12);border-radius:8px;font-family:'MontB';font-size:44px;line-height:1.25;text-align:center;color:#fff;}
+#cap b{font-family:'MontXB';font-weight:normal;}
+#cta{position:absolute;left:0;width:1080px;top:470px;text-align:center;}
+#cta .c1{font-family:'MontXB';font-size:118px;color:#fff;letter-spacing:-.01em;line-height:1;text-shadow:0 6px 30px rgba(0,0,0,.5);}
+#cta .c2{display:inline-block;margin-top:22px;padding:10px 40px 16px;background:#A91C20;border:3px solid #fff;font-family:'MontXB';font-size:150px;line-height:1;color:#fff;box-shadow:0 10px 50px rgba(0,0,0,.55);}
+#cta .c0{font-size:22px;letter-spacing:.3em;color:rgba(255,255,255,.75);margin-bottom:26px;}
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="bg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <svg id="sc" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <div id="eyebrow" class="mono">Tatsuo · MBV</div>
+  <div id="pill" class="mono"><div class="dot"></div><span id="pilltxt"></span></div>
+  <div id="center" class="mono">Pilar lucratividade</div>
+  <div id="tags"></div>
+  <div id="cta"><div class="c0 mono">Quer o link do MBV?</div><div class="c1">COMENTA</div><div class="c2">MARGEM</div></div>
+  <div id="cap"></div>
+</div>
+<script>
+const W=1080,H=1920,F=1040;
+const D2R=Math.PI/180;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,k)=>a+(b-a)*k;
+const eio=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+const eout=k=>1-Math.pow(1-k,3);
+const eback=k=>{const c=1.7;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2);};
+const prog=(t,t0,d)=>clamp((t-t0)/d,0,1);
+const P=(x,y)=>({x,y});
+const lp=(a,b,k)=>P(lerp(a.x,b.x,k),lerp(a.y,b.y,k));
+const f1=v=>v.toFixed(1);
+
+// ---------- fundo ----------
+function rnd(s){return()=>{s=(s*16807)%2147483647;return s/2147483647;}}
+const R=rnd(11);
+const STARS=[...Array(80)].map(()=>({x:R()*W,y:R()*H*.62,r:.8+R()*1.8,ph:R()*6.28,sp:.4+R()*1.2,dr:4+R()*10}));
+const WIN=[...Array(60)].map(()=>R());
+document.getElementById('bg').innerHTML=`
+<defs>
+ <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#130405"/><stop offset=".30" stop-color="#2a0709"/>
+  <stop offset=".46" stop-color="#5e1014"/><stop offset=".52" stop-color="#8a1a1e"/>
+  <stop offset=".60" stop-color="#5a0f12"/><stop offset=".80" stop-color="#2a0708"/>
+  <stop offset="1" stop-color="#140405"/></linearGradient>
+ <radialGradient id="vig" cx=".5" cy=".5" r=".75">
+  <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient>
+ <radialGradient id="spot" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#d43a3e" stop-opacity=".35"/><stop offset="1" stop-color="#d43a3e" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#g1)"/>
+<ellipse cx="540" cy="${F+10}" rx="700" ry="190" fill="url(#spot)"/>
+<rect width="1080" height="1920" fill="url(#vig)"/>`;
+
+// ---------- boneco (mesmo do J414) ----------
+const L={T:100,U:56,Fo:54,Th:64,Sh:62,hr:27,lw:22,tw:44};
+function ik(a,b,l1,l2,s){
+  let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
+  const m=l1+l2-.5; if(d>m){b=P(a.x+dx/d*m,a.y+dy/d*m);dx=b.x-a.x;dy=b.y-a.y;d=m;}
+  d=Math.max(d,Math.abs(l1-l2)+1);
+  const al=Math.acos(clamp((l1*l1+d*d-l2*l2)/(2*l1*d),-1,1)),base=Math.atan2(dy,dx);
+  return {j:P(a.x+l1*Math.cos(base+s*al),a.y+l1*Math.sin(base+s*al)),e:b};
+}
+function figPts(o){
+  const ld=o.lean*D2R, up=P(Math.sin(ld),-Math.cos(ld));
+  const neck=P(o.hip.x+up.x*L.T,o.hip.y+up.y*L.T);
+  const sh=P(o.hip.x+up.x*L.T*.86,o.hip.y+up.y*L.T*.86);
+  const hd=(o.lean+o.head)*D2R;
+  const head=P(neck.x+Math.sin(hd)*(L.hr+10),neck.y-Math.cos(hd)*(L.hr+10));
+  const f=o.face;
+  const aN=ik(sh,o.handN,L.U,L.Fo,o.elbN??f), aF=ik(sh,o.handF,L.U,L.Fo,o.elbF??f);
+  const gN=ik(o.hip,o.footN,L.Th,L.Sh,-f), gF=ik(o.hip,o.footF,L.Th,L.Sh,-f);
+  return {hip:o.hip,neck,sh,head,aN,aF,gN,gF};
+}
+function seg(a,b,w,c){return `<line x1="${f1(a.x)}" y1="${f1(a.y)}" x2="${f1(b.x)}" y2="${f1(b.y)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;}
+function limb(a,k,w,c){return seg(a,k.j,w,c)+seg(k.j,k.e,w*.92,c);}
+function figSVG(p){
+  const back='#cfc7c7',fr='#fbf8f8';
+  return `<g filter="url(#glow)">`+
+   limb(p.sh,p.aF,L.lw,back)+limb(p.hip,p.gF,L.lw+2,back)+
+   seg(p.hip,p.neck,L.tw,fr)+
+   `<circle cx="${f1(p.head.x)}" cy="${f1(p.head.y)}" r="${L.hr}" fill="${fr}"/>`+
+   limb(p.hip,p.gN,L.lw+2,fr)+limb(p.sh,p.aN,L.lw,fr)+`</g>`;
+}
+// boneco em pé; face 1 = olha pra direita
+function man(x,face,o={}){
+  const s=face, y=o.y??F, bob=o.bob??0;
+  const q={hip:P(x,y-122+bob),lean:(o.lean??-4)*s,head:(o.head??-24)*s,face:s,
+    handN:o.hn??P(x+28*s,y-58),handF:o.hf??P(x-26*s,y-60),
+    footN:o.fn??P(x+18*s,y-4),footF:o.ff??P(x-16*s,y-4),elbN:o.eN??-s,elbF:o.eF??s};
+  return figPts(q);
+}
+
+// ---------- objetos ----------
+function counter(x1,x2,h=110,label=''){
+  return `<rect x="${x1}" y="${F-h}" width="${x2-x1}" height="${h}" fill="#1a0506" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>`+
+   `<rect x="${x1-6}" y="${F-h-10}" width="${x2-x1+12}" height="12" rx="2" fill="#efe9e9"/>`+
+   (label?`<text x="${(x1+x2)/2}" y="${F-h/2+7}" text-anchor="middle" font-family="Consolas,monospace" font-size="19" letter-spacing="3" fill="#fff" fill-opacity=".9">${label}</text>`:'');
+}
+const CT=h=>F-h-10; // topo do balcão
+function box(cx,by,w=56,h=44,op=1,sc=1){
+  return `<g opacity="${op}" transform="translate(${f1(cx)},${f1(by)}) scale(${sc.toFixed(3)})">
+   <rect x="${-w/2}" y="${-h}" width="${w}" height="${h}" rx="3" fill="#efe9e9"/>
+   <rect x="${-w/2}" y="${-h}" width="${w}" height="7" rx="2" fill="#fff"/>
+   <rect x="-5" y="${-h}" width="10" height="${h}" fill="#c9bdbd"/>
+   <rect x="${-w/2}" y="-6" width="${w}" height="6" rx="2" fill="#c9bdbd"/></g>`;
+}
+function coin(cx,cy,r=26,op=1){
+  return `<g opacity="${op}"><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${r}" fill="#fff" filter="url(#glow)"/>
+   <circle cx="${f1(cx)}" cy="${f1(cy)}" r="${r*.78}" fill="none" stroke="#c9bdbd" stroke-width="2"/>
+   <text x="${f1(cx)}" y="${f1(cy+r*.3)}" text-anchor="middle" font-family="MontXB" font-size="${(r*.8).toFixed(1)}" fill="#120405">R$</text></g>`;
+}
+function plaque(cx,cy,sc=1,rot=0,op=1){
+  return `<g opacity="${op}" transform="translate(${f1(cx)},${f1(cy)}) rotate(${rot.toFixed(2)}) scale(${sc.toFixed(3)})">
+   <rect x="-64" y="-36" width="128" height="72" rx="8" fill="#fff" filter="url(#glow)"/>
+   <rect x="-58" y="-30" width="116" height="60" rx="5" fill="none" stroke="#A91C20" stroke-width="2.5"/>
+   <text x="0" y="17" text-anchor="middle" font-family="MontXB" font-size="48" fill="#A91C20">5%</text></g>`;
+}
+function building(x1,x2,top,op=1){
+  let w=`<g opacity="${op}"><rect x="${x1}" y="${top}" width="${x2-x1}" height="${F-top}" fill="#24070a" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>`;
+  const cols=4, cw=(x2-x1-50)/cols; let i=0;
+  for(let y=top+90;y<F-60;y+=62){for(let c=0;c<cols;c++){const v=WIN[i++%WIN.length];
+    w+=`<rect x="${f1(x1+28+c*cw)}" y="${y}" width="${f1(cw-16)}" height="38" fill="#ffd9d9" fill-opacity="${(.06+v*.3).toFixed(2)}"/>`;}}
+  w+=`<rect x="${x1+18}" y="${top+18}" width="${x2-x1-36}" height="48" fill="#120405" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>`+
+     `<text x="${(x1+x2)/2}" y="${top+50}" text-anchor="middle" font-family="Consolas,monospace" font-size="23" letter-spacing="4" fill="#fff">MARKETPLACE</text></g>`;
+  return w;
+}
+function cart(x){
+  const s='stroke="#fff" stroke-opacity=".9" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"';
+  let g=`<polygon points="${x-80},${F-130} ${x+80},${F-130} ${x+62},${F-48} ${x-62},${F-48}" ${s}/>`;
+  for(let i=1;i<6;i++){const k=i/6; g+=`<line x1="${f1(x-80+160*k)}" y1="${F-130}" x2="${f1(x-62+124*k)}" y2="${F-48}" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>`;}
+  g+=`<line x1="${x-71}" y1="${F-89}" x2="${x+71}" y2="${F-89}" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>`;
+  g+=`<polyline points="${x-80},${F-130} ${x-100},${F-162} ${x-122},${F-162}" ${s}/>`;
+  g+=`<line x1="${x-62}" y1="${F-48}" x2="${x-50}" y2="${F-22}" ${s}/><line x1="${x+62}" y1="${F-48}" x2="${x+50}" y2="${F-22}" ${s}/><line x1="${x-50}" y1="${F-22}" x2="${x+50}" y2="${F-22}" ${s}/>`;
+  g+=`<circle cx="${x-46}" cy="${F-11}" r="10" fill="#120405" ${s}/><circle cx="${x+46}" cy="${F-11}" r="10" fill="#120405" ${s}/>`;
+  return g;
+}
+
+// ---------- tempos ----------
+const CAPS=[ // [início, fim, texto, duração da fala]
+ [0.40,4.50,'A Câmara aprovou um *imposto* *novo* *de* *5%* sobre os marketplaces.',3.83],
+ [4.70,7.90,'Ele cai na *comissão* que a plataforma cobra de quem vende lá.',2.90],
+ [8.10,11.85,'E o Mercado Livre já avisou: *parte* *dessa* *conta* *vai* *pro* *lojista.*',3.47],
+ [12.05,15.50,'Se a taxa sobe e o preço fica, *quem* *paga* *é* *a* *sua* *margem.*',3.20],
+ [15.70,19.00,'Tem dono *vendendo* *mais* todo mês e *ganhando* *menos* em cada venda.',3.08],
+ [19.20,21.30,'Cada canal tem a *sua* *margem.*',1.48],
+ [21.50,23.45,'Quem não conhece a sua *trabalha* *pra* *plataforma.*',2.60],
+ [23.90,27.15,'Você sabe *quanto* *sobra* de cada venda no marketplace?',2.85],
+];
+const SCN=[0,4.55,7.95,11.9,15.55,19.05,23.7];
+const PILLS=['Novo imposto','Onde pega','O repasse','A margem','O erro','A lição','Comenta'];
+const TOTAL=31.0;
+
+// ---------- cenas (coordenadas antes da escala SC) ----------
+const SC=1.3, X=q=>P(540+(q.x-540)*SC,F+(q.y-F)*SC);
+const tagOf=(x,y,html,op,to,ax,ay,cls='')=>({x,y,html,op,to,ax,ay,cls});
+
+function scene1(u,t){
+  let g=building(600,930,520);
+  const bob=Math.sin(t*2)*2;
+  const lk=eio(prog(u,.7,1.0));
+  const loj=man(330,1,{bob,hn:P(392,CT(110)-6),hf:P(300,CT(110)-4),head:lerp(-24,-48,lk)});
+  // placa desce
+  const yEnd=CT(110)-36, k=prog(u,.6,1.15);
+  let py=lerp(80,yEnd,eout(k)); const land=prog(u,1.75,.35);
+  const sq=u>1.75?1+Math.sin(land*Math.PI)*.08:1;
+  const sw=Math.sin(u*5)*(1-k)*6;
+  g+=figSVG(loj)+counter(200,470)+box(250,CT(110))+box(250,CT(110)-44,46,36)+box(305,CT(110),44,34);
+  g+=`<line x1="400" y1="-300" x2="400" y2="${f1(py-36)}" stroke="#fff" stroke-opacity="${(.6*(1-prog(u,1.7,.3))).toFixed(2)}" stroke-width="2"/>`;
+  if(u>.55) g+=plaque(400,py,sq,sw);
+  const pS=X(P(400,yEnd)), hd=X(loj.head);
+  const tags=[
+    tagOf(640,640,'Cide-Digital · 5%',eout(prog(u,1.8,.4)),P(pS.x+60,pS.y-50),735,676),
+    tagOf(60,560,'Lojista',eout(prog(u,.3,.4)),P(hd.x-14,hd.y-30),110,596),
+  ];
+  return {g,tags};
+}
+function scene2(u,t){
+  let g=building(650,940,660,.75);
+  const bob=Math.sin(t*2)*2;
+  // caixa: balcão -> cliente
+  const kb=eio(prog(u,.15,.8));
+  const bx=lerp(400,585,kb), by=lerp(CT(110),F-150,kb)-Math.sin(kb*Math.PI)*40;
+  // moeda: cliente -> lojista
+  const kc=eio(prog(u,1.0,.8));
+  let cpos=lp(P(585,F-205),P(360,F-200),kc); cpos.y-=Math.sin(kc*Math.PI)*120;
+  // fatia: sai da moeda e sobe
+  const ks=eio(prog(u,2.0,.7));
+  let spos=lp(P(360,F-200),P(560,640),ks); spos.y-=Math.sin(ks*Math.PI)*60;
+  const hov=u>2.7?Math.sin((u-2.7)*4)*5:0; spos.y+=hov;
+  const loj=man(290,1,{bob,hn:u<1.0?P(lerp(380,440,Math.min(1,kb*1.4)),CT(110)-14):P(lerp(380,350,kc),lerp(CT(110)-14,F-215,kc)),hf:P(230,CT(110)-4)});
+  const cli=man(650,-1,{bob:-bob,hn:u<1.0?P(lerp(600,610,kb),lerp(F-70,F-170,kb)):P(600,F-120),hf:u<1.0?P(lerp(690,570,kb),lerp(F-70,F-170,kb)):P(560,F-150)});
+  g+=figSVG(loj)+counter(170,440);
+  g+=figSVG(cli);
+  if(u<1.05) g+=box(bx,by);
+  else g+=box(575,F-120,56,44,1);
+  if(u>.95) g+=coin(cpos.x,cpos.y,30);
+  if(u>2.0) g+=coin(spos.x,spos.y,18);
+  const kp=prog(u,2.55,.4);
+  if(u>2.5) g+=plaque(spos.x,lerp(380,spos.y-34,eout(kp)),.55,0,Math.min(1,(u-2.5)*5));
+  const cS=X(cpos), sS=X(spos);
+  const tags=[
+    tagOf(60,640,'Sua venda',eout(prog(u,1.8,.35)),P(cS.x-24,cS.y-30),120,676),
+    tagOf(660,430,'Comissão<br>da plataforma',eout(prog(u,2.6,.35)),P(sS.x+40,sS.y-50),680,490),
+  ];
+  return {g,tags};
+}
+function scene3(u,t){
+  let g=building(640,945,660);
+  const k=eio(prog(u,.4,2.3));
+  const px=lerp(830,580,k), plx=px-118;
+  const walk=Math.sin(u*9)*(k>0&&k<1?1:0);
+  const plat=man(px,-1,{lean:18,head:10,bob:Math.abs(walk)*-4,hn:P(plx+60,CT(110)-30),hf:P(plx+64,CT(110)-14)});
+  const back=eio(prog(u,1.9,.6));
+  const loj=man(250,1,{lean:lerp(-4,-16,back),head:lerp(-24,-6,back),
+    hn:lp(P(300,CT(110)-6),P(330,F-270),back),hf:lp(P(220,CT(110)-4),P(285,F-285),back)});
+  g+=figSVG(loj)+figSVG(plat)+counter(150,935);
+  g+=plaque(plx,CT(110)-36,1,Math.sin(u*9)*1.2*(k<1?1:0));
+  const pH=X(plat.head), lH=X(loj.head);
+  const tags=[
+    tagOf(560,420,'Mercado Livre<br>até R$ 1,5 bi em 2027',eout(prog(u,.3,.4)),P(pH.x+10,pH.y-34),700,482),
+    tagOf(60,560,'Lojista',eout(prog(u,.5,.4)),P(lH.x-10,lH.y-32),110,596),
+  ];
+  return {g,tags};
+}
+function scene4(u,t){
+  const x0=170,x1=910,y0=620,h=90,BW=x1-x0;
+  const kc=eio(prog(u,1.0,1.6));
+  const com=15+12*kc, sob=28-12*kc;
+  const segs=[['Custo',45,'rgba(255,255,255,.16)','#fff'],['Comissão',com,'#A91C20','#fff'],['Frete',12,'rgba(255,255,255,.30)','#fff'],['Sobra',sob,'#fff','#120405']];
+  const appear=eout(prog(u,.05,.5));
+  let g=`<text x="${x0}" y="${y0-22}" font-family="Consolas,monospace" font-size="18" letter-spacing="4" fill="#fff" fill-opacity="${(.75*appear).toFixed(2)}">PREÇO DO PRODUTO · R$ 100</text>`;
+  let cx=x0, comX=0, sobC=0;
+  for(const [n,p,fill,tc] of segs){
+    const w=BW*p/100-4;
+    g+=`<g opacity="${appear.toFixed(2)}"><rect x="${f1(cx)}" y="${y0}" width="${f1(w)}" height="${h}" rx="3" fill="${fill}" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>`+
+       `<text x="${f1(cx+w/2)}" y="${y0+38}" text-anchor="middle" font-family="Consolas,monospace" font-size="15" letter-spacing="1.5" fill="${tc}">${n.toUpperCase()}</text>`+
+       `<text x="${f1(cx+w/2)}" y="${y0+68}" text-anchor="middle" font-family="MontXB" font-size="24" fill="${tc}">${Math.round(p)}%</text></g>`;
+    if(n==='Comissão') comX=cx+w/2;
+    if(n==='Sobra') sobC=cx+w/2;
+    cx+=w+4;
+  }
+  // placa cai na comissão e some dentro dela
+  const kp=prog(u,.3,.5), ki=prog(u,.85,.35);
+  if(u>.25&&ki<1) g+=plaque(comX,lerp(380,y0-20,eout(kp))+ki*40,.6*(1-ki),0,1-ki);
+  const despair=eio(prog(u,2.3,.6));
+  const lx=800, bob=Math.sin(t*2)*2;
+  const loj=man(lx,-1,{bob,head:lerp(-24,-40,despair),lean:lerp(-4,6,despair),
+    hn:lp(P(lx-28,F-58),P(lx-40,F-262),despair),hf:lp(P(lx+26,F-60),P(lx+24,F-272),despair)});
+  g+=figSVG(loj);
+  const sS=X(P(sobC,y0)), bS=X(P(x0,y0+h));
+  const tags=[
+    tagOf(760,410,'Sua margem',eout(prog(u,1.2,.4)),P(sS.x,sS.y-4),860,446),
+    tagOf(60,660,'O preço fica',eout(prog(u,.4,.4)),P(bS.x+20,bS.y+4),120,660),
+  ];
+  return {g,tags};
+}
+const CART=[[-44,-48],[0,-48],[44,-48],[-44,-92],[0,-92],[44,-92],[-22,-136],[22,-136]];
+function scene5(u,t){
+  const cx=480, k=prog(u,.3,2.8);
+  const nb=Math.floor(k*CART.length+.0001);
+  const ph=(u*2.2)%1, reach=Math.sin(ph*Math.PI);
+  const loj=man(270,1,{lean:8,bob:Math.sin(t*2)*2,
+    hn:lp(P(320,F-210),P(cx-30,F-170),reach),hf:P(240,F-70)});
+  let g=figSVG(loj)+cart(cx);
+  for(let i=0;i<Math.min(nb+1,CART.length);i++){
+    const a=i<nb?1:clamp((k*CART.length-i)*1.2,0,1); if(a<=0) continue;
+    const [dx,dy]=CART[i];
+    g+=box(cx+dx,F+dy+((1-eout(a))*-60),40,40,Math.min(1,a*3));
+  }
+  // pilha de moedas diminuindo
+  const kc=eio(prog(u,.3,2.9)), n=lerp(11,2,kc), sx=780;
+  for(let i=0;i<Math.ceil(n);i++){
+    const op=Math.min(1,n-i); const y=F-10-i*14;
+    g+=`<g opacity="${op.toFixed(2)}"><ellipse cx="${sx}" cy="${y+4}" rx="40" ry="11" fill="#c9bdbd"/><ellipse cx="${sx}" cy="${y}" rx="40" ry="11" fill="#fff"/><ellipse cx="${sx}" cy="${y}" rx="28" ry="7" fill="none" stroke="#c9bdbd" stroke-width="2"/></g>`;
+  }
+  const ped=Math.round(lerp(120,410,eio(prog(u,.3,2.8))));
+  const luc=lerp(18,6,kc).toFixed(2).replace('.',',');
+  const cS=X(P(cx,F-150)), mS=X(P(sx,F-20-Math.ceil(n)*14));
+  const tags=[
+    tagOf(60,450,'Pedidos no mês<br>'+ped,eout(prog(u,.2,.4)),P(cS.x-20,cS.y-20),150,512),
+    tagOf(640,450,'Lucro por venda<br>R$ '+luc,eout(prog(u,.35,.4)),P(mS.x,mS.y-10),760,512),
+    tagOf(330,1165,'Vende mais · ganha menos',eout(prog(u,2.0,.35)),null,0,0,'hi'),
+  ];
+  return {g,tags};
+}
+function scene6(u,t){
+  const C=[['Loja',290,300,32,32],['Site',540,200,21,21],['Marketplace',790,80,9,3]];
+  let g='';
+  const drain=eio(prog(u,2.5,1.3));
+  C.forEach(([n,x,hh,p,p2],i)=>{
+    const kk=eout(prog(u,.1+i*.25,.8));
+    let bh=hh*kk; if(i===2) bh=lerp(hh,26,drain)*kk;
+    const top=CT(90)-bh;
+    g+=counter(x-105,x+105,90,n.toUpperCase());
+    g+=`<rect x="${x-42}" y="${f1(top)}" width="84" height="${f1(bh)}" rx="3" fill="${i===2?'#A91C20':'#fff'}" stroke="#fff" stroke-width="2" filter="url(#glow)"/>`;
+    const pv=i===2?Math.round(lerp(p,p2,drain)):p;
+    g+=`<text x="${x}" y="${f1(top-16)}" text-anchor="middle" font-family="MontXB" font-size="36" fill="#fff" opacity="${kk.toFixed(2)}">${pv}%</text>`;
+  });
+  // moedas saindo do marketplace pra plataforma
+  for(let j=0;j<6;j++){
+    const a=prog(u,2.55+j*.22,.9); if(a<=0||a>=1) continue;
+    const s=P(790,CT(90)-60), e=P(990,560);
+    const q=lp(s,e,eio(a)); q.y-=Math.sin(a*Math.PI)*90;
+    g+=coin(q.x,q.y,16,1-prog(a,.8,.2));
+  }
+  const lS=X(P(290,CT(90)-300)), mS=X(P(840,CT(90)-50));
+  const tags=[
+    tagOf(60,410,'Margem por canal',eout(prog(u,.4,.4)),P(lS.x-40,lS.y-40),150,446),
+    tagOf(700,560,'Pra plataforma',eout(prog(u,2.6,.35)),P(mS.x+20,mS.y-30),790,596),
+  ];
+  return {g,tags};
+}
+function scene7(u,t){
+  const bob=Math.sin(t*2)*2;
+  let g=`<g opacity=".4">`;
+  const loj=man(280,1,{bob,hn:P(370,F-165),hf:P(350,F-160),lean:10});
+  g+=figSVG(loj)+cart(450);
+  for(const [dx,dy] of CART.slice(0,5)) g+=box(450+dx,F+dy,40,40);
+  const plat=man(800,-1,{bob:-bob});
+  g+=figSVG(plat)+'</g>';
+  return {g,tags:[]};
+}
+const SCENES=[scene1,scene2,scene3,scene4,scene5,scene6,scene7];
+
+// ---------- quadro ----------
+function renderAt(t){
+  let body='', tags=[];
+  for(let i=0;i<SCENES.length;i++){
+    const a=SCN[i], b=i+1<SCN.length?SCN[i+1]:TOTAL+1;
+    if(t<a-.2||t>b+.2) continue;
+    const op=Math.min(i===0?1:prog(t,a-.18,.36), i===SCENES.length-1?1:1-prog(t,b-.18,.36));
+    if(op<=0) continue;
+    const r=SCENES[i](t-a,t);
+    body+=`<g opacity="${op.toFixed(3)}">${r.g}</g>`;
+    for(const q of r.tags) tags.push(Object.assign(q,{op:q.op*op}));
+  }
+  let stars='';
+  for(const s of STARS){
+    const o=.25+.55*(.5+.5*Math.sin(t*s.sp+s.ph));
+    stars+=`<circle cx="${f1(s.x)}" cy="${f1((s.y-t*s.dr+H)%(H*.62))}" r="${s.r.toFixed(2)}" fill="#ffb3b3" opacity="${o.toFixed(2)}"/>`;
+  }
+  const scene=`<g transform="translate(540,${F}) scale(${SC}) translate(-540,${-F})">`+body+'</g>';
+  const leader=(x1,y1,x2,y2)=>`<polyline points="${x1},${y1} ${f1(x2)},${f1(y2)}" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.5"/><circle cx="${f1(x2)}" cy="${f1(y2)}" r="3.5" fill="#fff"/>`;
+  let leaders='';
+  for(const q of tags) if(q.to&&q.op>0) leaders+=`<g opacity="${q.op.toFixed(2)}">${leader(q.ax,q.ay,q.to.x,q.to.y)}</g>`;
+  document.getElementById('sc').innerHTML=`
+   <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/>
+     <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 .85 0 0 0  0 0 .85 0 0  0 0 0 .55 0" result="g"/>
+     <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="rf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="rm"><rect x="0" y="${F}" width="1080" height="500" fill="url(#rf)"/></mask>
+   </defs>
+   ${stars}
+   <line x1="0" y1="${F}" x2="1080" y2="${F}" stroke="#ff8a8a" stroke-opacity=".18" stroke-width="1.5"/>
+   <g mask="url(#rm)"><g transform="translate(0,${2*F}) scale(1,-1)">${scene}</g></g>
+   ${scene}
+   <text x="540" y="${F+40}" text-anchor="middle" font-family="Consolas,monospace" font-size="20" letter-spacing="5" fill="#fff" fill-opacity=".22">@TATSUO.ACADEMY</text>
+   ${leaders}`;
+  document.getElementById('tags').innerHTML=tags.filter(q=>q.op>0).map(q=>
+    `<div class="tag mono ${q.cls}" style="left:${q.x}px;top:${q.y}px;opacity:${q.op.toFixed(2)}">${q.html}</div>`).join('');
+  // pílula
+  let pl=PILLS[0]; SCN.forEach((s,i)=>{if(t>=s-.05) pl=PILLS[i];});
+  document.getElementById('pilltxt').textContent='• '+pl;
+  // CTA final
+  const cta=document.getElementById('cta'), kc=prog(t,27.45,.5);
+  cta.style.opacity=kc>0?Math.min(1,kc*2.5):0;
+  cta.style.transform=`scale(${kc>0?lerp(.7,1,eback(kc)).toFixed(3):1})`;
+  // legenda palavra a palavra
+  const cap=document.getElementById('cap'); let c=null;
+  for(const q of CAPS) if(t>=q[0]-.05&&t<q[1]) c=q;
+  if(!c){cap.style.opacity=0;}
+  else{
+    const words=c[2].split(' '), dur=c[3]*.92, tot=c[2].replace(/\*/g,'').length; let acc=0;
+    const starts=words.map(w=>{const v=acc/tot; acc+=w.replace(/\*/g,'').length+1; return v;});
+    const inA=prog(t,c[0],.18), outA=1-prog(t,c[1]-.18,.18);
+    cap.style.opacity=Math.min(inA,outA);
+    cap.innerHTML=words.map((w,i)=>{
+      const on=t>=c[0]+.12+dur*starts[i]; const kw=w.startsWith('*'); const tx=w.replace(/\*/g,'');
+      return `<span style="color:${on?'#fff':'rgba(255,215,215,.38)'}">${kw?'<b>'+tx+'</b>':tx}</span>`;
+    }).join(' ');
+  }
+}
+window.renderAt=renderAt; window.TOTAL=TOTAL;
+renderAt(parseFloat(new URLSearchParams(location.search).get('t')||'2.5'));
+</script>
+</body>
+</html>
