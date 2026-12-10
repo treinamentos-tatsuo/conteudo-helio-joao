@@ -10,4 +10,4 @@
 
 **Legenda:** `legenda.txt`, curta, primeira pessoa, CTA pro link da bio.
 
-**Status:** entregue em 10/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 10/12 ("Aprovado"). Etiquetada em 10/12 (mediana, 50-256 shares).
