@@ -1008,3 +1008,25 @@ Opções de 09/11 pra última frase da semana:
 | 216 | O peso procura quem aguenta. (4.371 shares) | A carga procura quem aguenta. | aprovada 01/12 (post J435, seg 07/12) |
 | 217 | Ninguém elogia o alicerce. (3.919) | Ninguém aplaude o alicerce. | aprovada 01/12 (post J436, qui 03/12; reserva no lugar do feijão) |
 | 218 | Parede torta começa no primeiro tijolo. (3.719) | Muro torto começa no primeiro tijolo. | aprovada 01/12 (post J437, sáb 05/12; reserva no lugar do calo) |
+
+## Lote 31 — campeãs de janeiro a março pra reaproveitar (10/12, guardado a pedido do João)
+
+> Ranking dos posts de imagem única de jan-mar por shares (desempenho.json, pulled_at 15/11). A arte dessa época não está na máquina; a frase é a primeira linha da legenda. Frases longas e explicadas: pra reaproveitar, encurtar no formato atual (lei curta + objeto do dia a dia). João: "guarde essas 12 frases".
+
+| # | Data | Shares | Alcance | Frase (1ª linha da legenda) | Status |
+|---|---|---|---|---|---|
+| 219 | 18/02 | 38.139 | 3,7 mi | Tem gente que não cansa… porque nunca entra. (Cansar é um privilégio de quem está no jogo) | versões feitas: J430 (01/12), J479 (10/12) |
+| 220 | 11/03 | 1.294 | 145 mil | Ninguém atinge um grande resultado sem pagar um preço. | candidata a versão nova |
+| 221 | 22/03 | 402 | 40 mil | Você quer vida nova com cabeça velha. | candidata |
+| 222 | 11/02 | 334 | 34 mil | No mundo do empresário, o fracasso é um professor. | candidata |
+| 223 | 04/02 | 309 | 26 mil | Empreender não é romântico. Nem fácil. | candidata |
+| 224 | 15/03 | 296 | 54 mil | Conforto parece paz. Mas, pra empresário, muitas vezes é só anestesia. | candidata |
+| 225 | 18/01 | 226 | 66 mil | A cada decisão empurrada com a barriga, um pedaço da sua autoridade vai embora. | candidata |
+| 226 | 07/01 | 214 | 27 mil | Tô cansado de ver empresário querendo parecer rico em vez de ser. | candidata |
+| 227 | 08/02 | 202 | 38 mil | O empresário adora dizer que falta tempo. Mas o que falta mesmo é coragem. | candidata |
+| 228 | 14/01 | 156 | 25 mil | O empresário que vive com medo de perder… já está preso. | candidata |
+| 229 | 22/02 | 145 | 20 mil | Crescer é abrir mão do orgulho para sustentar a visão. | candidata |
+| 230 | 15/02 | 135 | 22 mil | Tem muita gente com "posição" e zero presença. | candidata |
+
+**Versões da 219 que sobraram (10/12):** "Arquibancada não cansa." (arquibancada vazia de várzea; indicada) · "Só cansa quem entrou no jogo." (bola gasta na linha do campo) · "Sapato gasto é de quem andou." (sapatos com a sola gasta) · "Quem nunca cansa é porque nunca começou." (trocar a imagem: tênis novo já é da J296). Espaçar da J430 e da J479.
+
