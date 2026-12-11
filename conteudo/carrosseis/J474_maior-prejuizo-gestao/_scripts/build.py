@@ -61,7 +61,7 @@ S = {
      '<div class="t">Dono gasta com carro novo,<br><span class="n">com escritório bonito.</span></div>'
      '<div class="p">E economiza justo no que faz a empresa dar dinheiro:</div>'
      '<div class="pk" style="font-size:46px;margin-top:34px"><span class="hl">aprender a ser empresário.</span></div>'),
- 11: ("photo", ("MBV-TATSUOAC-227", .55, .52, 1.3),
+ 11: ("photo", ("MBV-TATSUOAC-227", .363, .607, 1.4),
      lg("rgba(11,11,11,0) 0%", "rgba(11,11,11,0) 36%", "rgba(11,11,11,.85) 50%", "rgba(11,11,11,1) 58%"),
      '<div class="b" style="left:110px;right:110px;bottom:150px;text-align:center">'
      '<div class="w7" style="font-size:38px">Tudo o que eu levei 29 anos pra aprender<br>está no MBV, o meu treinamento<br>de gestão pra donos de PME.</div>'
