@@ -1704,3 +1704,16 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Busca "leilao"/"leilão": só ela. Sem global.
 - Timer 13h01 na hora; post `Dg0G-_4kb8F` ("Todo dono já perdeu alguém bom pro concorrente por mil reais a mais", capa do martelo, card "há 2 minutos"). Atualização (ficou STOPPED) e Ativar.
 - Conferido recarregando: LIVE, post novo, 354 fora, nada de ALMA, campaign, `355-leilao`, DM, 1 botão. Nenhum comentário antes da ativação.
+
+## 11/12/2026 — `IG | 2026-12-11 | PREPARADO | medo da crise 2027` (carrossel J487) — MONTADA STOPPED ~14h33, ativação no timer das 19h51 (post programado às 19h50)
+- Caminho MBV (turma de janeiro). Link montado: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-11-PREPARADO` (100 chars, conferido por JS no modal); `utm_content` entra na hora de amarrar.
+- Palavras: `PREPARADO, preparado, Preparado`. Busca "PREPARADO": 11 resultados, todos por texto de DM; nenhuma automação com a palavra (nem global).
+- DM (do kit, 90 caracteres): "Quem espera a crise chegar já perdeu. Quer ver como eu ensino o dono a agir antes, no MBV?". Botão `>> Quero ver <<` (1 só).
+- Modelo duplicado (intocado): `IG | 2026-12-10 | CULTURA | camisa do proprio sonho` (J478). Cópia: content20261211172925_75854. Ainda presa ao post do J478 (miniatura herdada): trocar no post.
+- Conferido recarregando: STOPPED, palavras novas, DM nova, campaign nova (a do modelo fora), 1 botão.
+- Timer de shell no Windows (`until` com data, 202612111951) + keep-awake do app (session_idle).
+
+## 11/12/2026 — `IG | 2026-12-11 | CONTROLE | eu perdi a europa` (carrossel J489) — MONTADA STOPPED ~15h55, pro post das 21h
+
+- Duplicada da `IG | 2026-11-19 | CONTROLE | olho de dono` (J398, por post específico, LIVE, intocada). Easy builder `content20261211184835_026365`. Caminho imersão MBV.
+- Palavras `CONTROLE, controle, Controle`; DM "Em 2008 eu perdi uma operação inteira por vender muito e não controlar nada. Quer ver como eu ensino o dono a controlar a empresa com número, no MBV?", botão `>> Quero ver <<`; link com `utm_campaign=2026-12-11-CONTROLE`. Conferido no modo de edição depois de recarregar.
