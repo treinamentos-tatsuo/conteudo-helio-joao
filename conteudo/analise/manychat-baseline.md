@@ -1697,3 +1697,10 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Automação content20261210174756_307442, presa antes ao post do PRESSAO (`DgvjrBPEkRy`). Kit e roteiro no Drive (`10-12-2026/20h30_354_alem-do-salario/`).
 - Timer 20h31 na hora; post `DgyVqa7kYbA` ("Faz um teste. Tira o salário da conta", capa só texto, card "há 2 minutos"). Só amarrado: Atualização (ficou STOPPED) e Ativar.
 - Conferido recarregando: LIVE, post novo, PRESSAO fora, campaign, `354-alma`, DM, 1 botão. Nenhum comentário antes da ativação.
+
+## 11/12/2026 — `IG | 2026-12-11 | LEILAO | empresa leilao` (carrossel 355) — CORRIGIDA ~12h30, LIVE ~13h02 (post às 13h00)
+- Caminho MBV. Link (fixo, padrão do Pedro): `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-11-LEILAO&utm_content=355-leilao`.
+- **Pegadinha:** a cópia da ALMA (content20261211135918_662767, máquina do Pedro) tinha sido só renomeada: palavras ALMA, DM da ALMA, link `2026-12-10-ALMA`/`354-alma` e post do 354. Corrigida aqui antes do post: palavras `LEILAO, leilao, Leilao, LEILÃO, leilão, Leilão`; DM (kit, 78 caracteres) "Salário atrai, futuro segura. Quer ver como eu ensino gestão de pessoas no MBV?"; link acima. Conferida recarregando (STOPPED, nada da ALMA). A ALMA original (354) intocada. Lição: conferir por dentro toda automação pronta antes de armar o timer, não só o nome na lista.
+- Busca "leilao"/"leilão": só ela. Sem global.
+- Timer 13h01 na hora; post `Dg0G-_4kb8F` ("Todo dono já perdeu alguém bom pro concorrente por mil reais a mais", capa do martelo, card "há 2 minutos"). Atualização (ficou STOPPED) e Ativar.
+- Conferido recarregando: LIVE, post novo, 354 fora, nada de ALMA, campaign, `355-leilao`, DM, 1 botão. Nenhum comentário antes da ativação.
