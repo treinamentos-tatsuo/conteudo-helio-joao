@@ -1016,7 +1016,7 @@ Opções de 09/11 pra última frase da semana:
 | # | Data | Shares | Alcance | Frase (1ª linha da legenda) | Status |
 |---|---|---|---|---|---|
 | 219 | 18/02 | 38.139 | 3,7 mi | Tem gente que não cansa… porque nunca entra. (Cansar é um privilégio de quem está no jogo) | versões feitas: J430 (01/12), J479 (10/12) |
-| 220 | 11/03 | 1.294 | 145 mil | Ninguém atinge um grande resultado sem pagar um preço. | candidata a versão nova |
+| 220 | 11/03 | 1.294 | 145 mil | Ninguém atinge um grande resultado sem pagar um preço. | versão feita: J484 "Vista bonita cobra a subida." (11/12) |
 | 221 | 22/03 | 402 | 40 mil | Você quer vida nova com cabeça velha. | candidata |
 | 222 | 11/02 | 334 | 34 mil | No mundo do empresário, o fracasso é um professor. | candidata |
 | 223 | 04/02 | 309 | 26 mil | Empreender não é romântico. Nem fácil. | candidata |
