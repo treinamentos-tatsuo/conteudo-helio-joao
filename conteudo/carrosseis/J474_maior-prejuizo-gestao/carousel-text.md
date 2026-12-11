@@ -72,3 +72,5 @@ Seja Bem-Vindo ao Fim do Analfabetismo Empresarial.
 ## Divergências registradas
 
 (nenhuma ainda)
+
+- **Drive (João, 11/12):** postagem marcada pra amanhã, 12/12. Copiado pra `POST CLAUDE/HÉLIO TATSUO/DEZEMBRO/12-12-2026/J474_maior-prejuizo-gestao/` antes de ir ao ar, a pedido dele. O NP no POSTS só sai quando o post estiver no ar. Avisado de que o J489 (11/12) conta a mesma virada do vendedor sem gestão.
