@@ -10,4 +10,4 @@
 
 **Legenda:** `legenda.txt` v1, 1.499 caracteres, termina no CTA fixo (legenda.py: OK).
 
-**Status:** APROVADA pelo João em 11/12 com a img-01 ("a imagem 1"). Etiquetada em 11/12 (mediana, 80-256 shares).
+**Status:** APROVADA pelo João em 11/12 com a img-01 ("a imagem 1"). Etiquetada em 11/12 (mediana, 80-227 shares).
