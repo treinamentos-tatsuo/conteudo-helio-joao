@@ -1742,3 +1742,8 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Modelo duplicado (intocado): `IG | 2026-12-11 | PREPARADO | medo da crise 2027` (J487). Cópia: content20261212154932_137316. Ainda presa ao post do J487 (miniatura herdada): trocar no post.
 - Conferido recarregando: STOPPED, DM nova, campaign nova (a do modelo fora), palavras do modelo fora, 1 botão.
 - Timer novo no Windows: script PowerShell que chama `SetThreadExecutionState(ES_CONTINUOUS|ES_SYSTEM_REQUIRED)` a cada 20 s até 21h01 (o `until` do bash + keep-awake do app deixaram o PC dormir em 11/12). Keep-awake do app também pedido.
+
+## 12/12/2026 — `IG | 2026-12-13 | CLAREZA | isso nao e dividendo` (carrossel J492) — MONTADA STOPPED ~16h10, pro post de 13/12 às 19h50
+
+- Duplicada da CONTROLE de 11/12 (J489). As CLAREZA de 06/10, 12/10 e 23/10 são por post específico: sem conflito. Easy builder `content20261212160512_175811`. Caminho imersão MBV.
+- Palavras `CLAREZA, clareza, Clareza`; DM "Quem chama pró-labore de dividendo é empregado da própria empresa. Quer ver como eu ensino o dono a ter clareza nos números, no MBV?", botão `>> Quero ver <<`; link com `utm_campaign=2026-12-13-CLAREZA`. Conferido no modo de edição depois de recarregar.
