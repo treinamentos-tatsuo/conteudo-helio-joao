@@ -10,4 +10,4 @@
 
 **Legenda:** `legenda.txt` v1, 1.491 caracteres, termina no CTA fixo (legenda.py: OK).
 
-**Status:** entregue em 12/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 12/12 com a img-01 ("salve a 1 vou postar"). Publicada 12/12. Etiquetada em 12/12 (mediana, 50-227 shares). Drive: HÉLIO TATSUO/DEZEMBRO/12-12-2026/J490_tombo-aula-paga/. No POSTS fica na raiz de Frase sem rosto (a pasta Postadas é do João).
