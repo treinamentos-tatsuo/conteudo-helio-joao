@@ -1747,3 +1747,12 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 
 - Duplicada da CONTROLE de 11/12 (J489). As CLAREZA de 06/10, 12/10 e 23/10 são por post específico: sem conflito. Easy builder `content20261212160512_175811`. Caminho imersão MBV.
 - Palavras `CLAREZA, clareza, Clareza`; DM "Quem chama pró-labore de dividendo é empregado da própria empresa. Quer ver como eu ensino o dono a ter clareza nos números, no MBV?", botão `>> Quero ver <<`; link com `utm_campaign=2026-12-13-CLAREZA`. Conferido no modo de edição depois de recarregar.
+
+## 12/12/2026 — `IG | 2026-12-13 | DNA | cultura no piloto automatico` (carrossel J494) — MONTADA STOPPED ~13h47, ativação no timer de 13/12 às 19h51 (post programado pra 13/12 às 19h50)
+- Caminho MBV (pedido do João, turma de janeiro). Link montado: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-13-DNA` (94 chars, conferido por JS no modal); `utm_content` entra na hora de amarrar.
+- Palavras: `DNA, dna, Dna`. Busca "DNA": só a automação `DNA` de post específico (LIVE, 4 envios, de ~3 semanas); nenhuma global, não colide.
+- DM (do kit, 102 caracteres): "Cultura é o que o time faz quando você não está. Quer ver como eu ensino o dono a formar gente no MBV?". Botão `>> Quero ver <<` (1 só).
+- Modelo duplicado (intocado): `IG | 2026-12-12 | LIDERANCA | junior precisa de comando` (J491, ainda STOPPED até 21h01). Cópia: content20261212164345_301897. Ainda presa ao post do J487 (miniatura herdada): trocar no post.
+- Conferido recarregando: STOPPED, palavras DNA, DM nova, campaign nova (a do modelo fora), 1 botão.
+- Timer: script PowerShell com `SetThreadExecutionState` até 13/12 19h51 (atravessa a noite). **Atenção:** o J492 (`19h50_J492_isso-nao-e-dividendo`, outra frente, automação CLAREZA) também está programado pra 13/12 às 19h50 — dois carrosséis no mesmo minuto; avisado ao João.
+- Drive: pasta renomeada pra `13-12-2026/19h50_NP J494_cultura-no-piloto-automatico` (regra nova do João: horário na frente do nome).
