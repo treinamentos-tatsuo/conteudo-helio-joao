@@ -31,7 +31,7 @@ SLIDES = [
     ("img-09.jpg", "62% 30%", "ESTRUTURA", "NÃO É PATRIMÔNIO.",
      ["Loja, ponto e equipe existem pra vender. Se não vendem, viram custo com endereço.",
       "**E custo com endereço cobra todo dia 5.**"], ""),
-    ("img-10.jpg", "50% 52%", "QUAL PARTE DA SUA ESTRUTURA", "O SEU CLIENTE<br>JÁ ABANDONOU?",
+    ("img-10.jpg", "3% 67%;background-size:1250px auto", "QUAL PARTE DA SUA ESTRUTURA", "O SEU CLIENTE<br>JÁ ABANDONOU?",
      ["Se você não sabe o resultado de cada loja, de cada ponto, de cada vendedor, eu me preocuparia seriamente.",
       "**[[Comenta CLAREZA]] que eu te mostro como enxergar o resultado de cada parte da sua empresa, do jeito que eu ensino no MBV, o meu treinamento de gestão pra donos de PME.**"], ""),
 ]
