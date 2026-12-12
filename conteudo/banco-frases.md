@@ -1018,7 +1018,7 @@ Opções de 09/11 pra última frase da semana:
 | 219 | 18/02 | 38.139 | 3,7 mi | Tem gente que não cansa… porque nunca entra. (Cansar é um privilégio de quem está no jogo) | versões feitas: J430 (01/12), J479 (10/12) |
 | 220 | 11/03 | 1.294 | 145 mil | Ninguém atinge um grande resultado sem pagar um preço. | versão feita: J484 "Vista bonita cobra a subida." (11/12) |
 | 221 | 22/03 | 402 | 40 mil | Você quer vida nova com cabeça velha. | candidata |
-| 222 | 11/02 | 334 | 34 mil | No mundo do empresário, o fracasso é um professor. | candidata |
+| 222 | 11/02 | 334 | 34 mil | No mundo do empresário, o fracasso é um professor. | versão feita: J490 "Todo tombo é uma aula paga." (12/12) |
 | 223 | 04/02 | 309 | 26 mil | Empreender não é romântico. Nem fácil. | candidata |
 | 224 | 15/03 | 296 | 54 mil | Conforto parece paz. Mas, pra empresário, muitas vezes é só anestesia. | candidata |
 | 225 | 18/01 | 226 | 66 mil | A cada decisão empurrada com a barriga, um pedaço da sua autoridade vai embora. | candidata |
