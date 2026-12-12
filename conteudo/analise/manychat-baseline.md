@@ -1734,3 +1734,11 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Conferido recarregando: LIVE, reel novo, J478 fora, campaign, DM, palavras, nada do PREPARADO, 1 botão.
 - **Causa do atraso:** o timer de shell (`until` com data 202612112026) só terminou às 22h58 de 11/12 e a conversa só foi reacordada às 11h15 de 12/12 (PC suspenso/app parado, mesmo com o keep-awake `session_idle` do app). No Windows, o keep-awake do app não bastou: considerar o `powercfg /change standby-timeout-ac 0` do WINDOWS.md antes de armar timer longo (este foi de ~5 horas).
 - Comentários antes da ativação: a prévia do Manychat mostrava 2 comentários; o painel do Instagram web mostrou "Ainda não há nenhum comentário". DM manual pro João conferir.
+
+## 12/12/2026 — `IG | 2026-12-12 | LIDERANCA | junior precisa de comando` (carrossel J491) — MONTADA STOPPED ~12h52, ativação no timer das 21h01 (post programado às 21h00)
+- Caminho MBV (turma de janeiro). Link montado: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-12-LIDERANCA` (100 chars, conferido por JS no modal); `utm_content` entra na hora de amarrar.
+- Palavras: `LIDERANCA, lideranca, Lideranca, LIDERANÇA, liderança, Liderança`. Busca "lideranca" e "liderança": só texto de DM, nenhuma automação com a palavra (nem global).
+- DM (do kit, 99 caracteres): "Júnior precisa de comando e acompanhamento. Quer ver como eu ensino o dono a liderar o time no MBV?". Botão `>> Quero ver <<` (1 só).
+- Modelo duplicado (intocado): `IG | 2026-12-11 | PREPARADO | medo da crise 2027` (J487). Cópia: content20261212154932_137316. Ainda presa ao post do J487 (miniatura herdada): trocar no post.
+- Conferido recarregando: STOPPED, DM nova, campaign nova (a do modelo fora), palavras do modelo fora, 1 botão.
+- Timer novo no Windows: script PowerShell que chama `SetThreadExecutionState(ES_CONTINUOUS|ES_SYSTEM_REQUIRED)` a cada 20 s até 21h01 (o `until` do bash + keep-awake do app deixaram o PC dormir em 11/12). Keep-awake do app também pedido.
