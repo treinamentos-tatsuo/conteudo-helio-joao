@@ -1722,4 +1722,15 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Amarrada ao post `Dg014OTka-I` ("Se eu tenho medo da crise de 2027? Claro que tenho...", capa "Tem medo da crise de 2027?", fora dos 4 primeiros cards: escolhido em "Mostrar Todos" pela capa; na frente dele estava o post `Dg094r4EcaQ` de outra frente, "Em 2008 eu perdi uma operação...", mesmo tema). Link final `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-11-PREPARADO&utm_content=https://www.instagram.com/p/Dg014OTka-I/` (153 chars, 1 `?`, conferido no modal).
 - "Atualização" deixou STOPPED; Ativar clicado (botão virou Interromper). Conferido recarregando: LIVE, post novo, post do modelo (DgxmoQaEV28) fora, campaign nova, DM nova, 1 botão.
 - **Pegadinha nova (Windows):** keep-awake do app não segurou o PC acordado a noite toda. Pra post à noite com montagem de manhã, deixar a "Keep computer awake" do título da sessão ligada ou pedir ao João pra não deixar o PC suspender.
-- NP tirado em `POSTS/Carrossel Joel/` e copiado pro Drive (`11-12-2026/J487_medo-da-crise-2027`). Data e post_id no registro-posts.csv.
+- NP tirado em `POSTS/Carrossel Joel/POSTADO/` (o João já tinha movido a pasta pra lá) e copiado pro Drive (`11-12-2026/J487_medo-da-crise-2027`, 12 arquivos). Data e post_id no registro-posts.csv.
+
+## 11/12/2026 — `IG | 2026-12-11 | DIVIDENDO | reel numero do dividendo MBV` (reel, sem pasta) — MONTADA STOPPED ~15h40 (11/12), LIVE ~11h20 de 12/12 (reel programado às 20h25 de 11/12) — ATRASO DE ~15 HORAS
+- **Exceção à regra "reel não leva automação específica"**: argumentei pela troca da CTA pra "Comenta MBV" (a global responde); o João manteve DIVIDENDO ("Mantém DIVIDENDO", 11/12). Legenda escrita nesta conversa, aprovada pelo João.
+- Caminho MBV (turma de janeiro). Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-11-DIVIDENDO&utm_content=https://www.instagram.com/p/Dg054fdByHF/` (153 chars, conferido por JS).
+- Palavras: `DIVIDENDO, dividendo, Dividendo`. Busca "DIVIDENDO": `IG | 2026-09-07 | DIVIDENDO | emprego caro` (LIVE, específica de outro post) e a global `dividendo` (STOPPED). Sem colisão.
+- DM (escrita pelo Claude, 91 caracteres): "Dono sem número no papel é o último a receber. Quer ver como eu ensino a mudar isso no MBV?". Botão `>> Quero ver <<` (1 só).
+- Modelo duplicado (intocado): `IG | 2026-12-11 | PREPARADO | medo da crise 2027`. Cópia: content20261211183033_546675.
+- Post: reel `Dg054fdByHF` ("Quanto você quer tirar de dividendo da sua empresa em 2027?"), card "há 15 horas" na grade (via Mostrar Todos).
+- Conferido recarregando: LIVE, reel novo, J478 fora, campaign, DM, palavras, nada do PREPARADO, 1 botão.
+- **Causa do atraso:** o timer de shell (`until` com data 202612112026) só terminou às 22h58 de 11/12 e a conversa só foi reacordada às 11h15 de 12/12 (PC suspenso/app parado, mesmo com o keep-awake `session_idle` do app). No Windows, o keep-awake do app não bastou: considerar o `powercfg /change standby-timeout-ac 0` do WINDOWS.md antes de armar timer longo (este foi de ~5 horas).
+- Comentários antes da ativação: a prévia do Manychat mostrava 2 comentários; o painel do Instagram web mostrou "Ainda não há nenhum comentário". DM manual pro João conferir.
