@@ -1713,7 +1713,8 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Conferido recarregando: STOPPED, palavras novas, DM nova, campaign nova (a do modelo fora), 1 botão.
 - Timer de shell no Windows (`until` com data, 202612111951) + keep-awake do app (session_idle).
 
-## 11/12/2026 — `IG | 2026-12-11 | CONTROLE | eu perdi a europa` (carrossel J489) — MONTADA STOPPED ~15h55, pro post das 21h
+## 11/12/2026 — `IG | 2026-12-11 | CONTROLE | eu perdi a europa` (carrossel J489) — MONTADA STOPPED ~15h55; LIVE em 12/12 ~11h20 no post `Dg094r4EcaQ`
 
 - Duplicada da `IG | 2026-11-19 | CONTROLE | olho de dono` (J398, por post específico, LIVE, intocada). Easy builder `content20261211184835_026365`. Caminho imersão MBV.
 - Palavras `CONTROLE, controle, Controle`; DM "Em 2008 eu perdi uma operação inteira por vender muito e não controlar nada. Quer ver como eu ensino o dono a controlar a empresa com número, no MBV?", botão `>> Quero ver <<`; link com `utm_campaign=2026-12-11-CONTROLE`. Conferido no modo de edição depois de recarregar.
+- **Ativação atrasada (12/12, ~11h20):** o post foi ao ar em 11/12 às 21h como `Dg094r4EcaQ`, mas o PC dormiu e o timer de 21h01 só voltou às 11h15 do dia seguinte. Comentários CONTROLE da noite não receberam DM (a automação não reprocessa comentário antigo). Amarrada ao post (mediaSelected conferido), link com `&utm_content=https://www.instagram.com/p/Dg094r4EcaQ/`, Salvar → Atualização → Ativar. Recarregada: LIVE, Interromper, capa do J489. **Lição:** o keep-awake por `SetThreadExecutionState` não impede suspensão com a tampa fechada ou pelo botão; pra post noturno, pedir ao João que deixe o PC aberto na tomada ou avise "postei".

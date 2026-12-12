@@ -1,6 +1,6 @@
 # J489 — Eu perdi a Europa (formato do J400/J401, perfil do Hélio)
 
-**Status:** aprovado pelo João em 11/12 ("aprovado salva ele com a legenda e a automação"). Programado pra hoje, 11/12, às 21h. Entregue em `POSTS/Carrossel Foto/NP J489_eu-perdi-a-europa/` e `carrosseis claude/europa/`. Manychat CONTROLE montado STOPPED (content20261211184835_026365); amarrar e ativar às 21h. Fotos: DSCF3105 (capa), mbv-recebido-2026-11-06_17 (slide 8), MBV-TATSUOAC-230 (CTA).
+**Status:** postado em 11/12 às 21h (`https://www.instagram.com/p/Dg094r4EcaQ/`). Manychat CONTROLE por post LIVE só em 12/12 ~11h20 (o PC dormiu e o timer das 21h01 não disparou; os comentários da noite ficaram sem DM). NP retirado (`POSTS/Carrossel Foto/J489_eu-perdi-a-europa/`) e cópia no Drive em `POST CLAUDE/HÉLIO TATSUO/DEZEMBRO/11-12-2026/J489_eu-perdi-a-europa`. Também em `carrosseis claude/europa/`.
 
 **Origem:** vídeo do próprio Hélio contando 2008 (transcrição colada pelo João em 11/12). Ele pediu carrossel com fotos do Hélio, como o último, e CTA do MBV. O vídeo fechava chamando pra aula de 07/12 (palavra PLANEJAMENTO), que já passou.
 **Regime:** `espinha` (fala do próprio Hélio, beats na ordem do vídeo).
