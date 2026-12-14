@@ -10,4 +10,4 @@
 
 **Legenda:** `legenda.txt` v1, termina no CTA fixo (legenda.py: OK).
 
-**Status:** entregue em 14/12, aguardando o ok do João. Etiqueta na aprovação.
+**Status:** APROVADA pelo João em 14/12 com a img-01 ("salve todas elas cada uma em uma pasta de dia.. a partir de amanhã"). Etiquetada em 14/12 (mediana, 50-227 shares). Agendada pra 15/12: Drive `HÉLIO TATSUO/DEZEMBRO/15-12-2026/NP J497_fachada-bonita/` (NP até ir ao ar).
