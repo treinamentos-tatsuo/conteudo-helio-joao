@@ -1,6 +1,7 @@
 # J494 — Vai fazer discurso na confraternização? (modelo joel)
 
 **Status:** v1 APROVADA pelo João (12/12/2026: "pode salvar na pasta de amanhã no drive.. será postado as 19h50"; "a automação é pro MBV").
+**No ar (14/12):** Manychat ligado com atraso em 14/12 (PC desligado no fim de semana); nenhum comentário com a palavra antes disso. NP tirado; Drive com o horário na frente.
 **Entrega (12/12):** copiado pra `Desktop/POSTS/Carrossel Joel/NP J494_cultura-no-piloto-automatico/` e, a pedido do João, já pro Drive em `HÉLIO TATSUO/DEZEMBRO/13-12-2026/19h50_NP J494_cultura-no-piloto-automatico/` (antes de ir ao ar, decisão dele; NP até postar). Post programado pra 13/12 às 19h50; Manychat DNA (MBV) montado parado e ativado no timer das 19h51.
 **Origem:** vídeo do próprio Hélio (transcrição colada pelo João em 12/12): cultura não é o que está no quadro (missão, visão, valores no playbook) nem o discurso da confraternização com o microfone ("nossa empresa vai mudar o mundo"); quanto maior você quer a empresa, mais vai precisar da habilidade de formar gente; "cultura é aquilo que está no piloto automático das pessoas".
 **Regime:** espinha (os beats do Hélio na ordem), com as regras do J477/J478: uma dor só, topo de funil, vícios e fala ácida do Hélio, no máximo 2 linhas por bloco, destaque na frase que explica.
