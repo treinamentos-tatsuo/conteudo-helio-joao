@@ -1,6 +1,6 @@
 # J504 — Cansaço de quem joga (base: "Tem gente que nunca cansa", DV8nRkoDoO-, 16/03/2026)
 
-**Status:** v1 (14/12), texto e render mostrados ao João juntos (pedido dele: "reescrever com outras palavras e fazer nesse formato carrossel joel"). Aguardando aprovação.
+**Status:** aprovado pelo João em 14/12. Entregue em `POSTS/Carrossel Joel/NP J504_cansaco-de-quem-joga/` e no Drive em `DEZEMBRO/17-12-2026/19h50_NP J504_cansaco-de-quem-joga/` (post programado pra 17/12 às 19h50).
 **Origem:** um dos 3 carrosséis de melhor desempenho de março/2026 (ranking feito em 14/12 com o pacote de 15/11).
 **Base:** DV8nRkoDoO- (16/03/2026, 8 slides, imagem + texto, CTA COMANDO global): 265.050 de alcance, 16.842 interações, 3.811 compartilhamentos, 2.167 salvos, 272 seguidores, 36 comentários. Texto dos slides lido no post em 14/12. Nunca virou carrossel de novo; a mesma tese saiu nas frases J430 (01/12) e J479 (10/12).
 **Regime de leitura:** `espinha`. Os beats e a ordem da base ficam; as palavras são novas e entram os tiques do Hélio, a pergunta que encurrala e o CTA do MBV.

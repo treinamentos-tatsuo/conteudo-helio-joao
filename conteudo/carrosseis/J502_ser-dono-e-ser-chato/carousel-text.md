@@ -1,6 +1,6 @@
 # J502 — Ser dono é ser chato (base: "PME é um sonho com CNPJ", DVg0pCTkQx6, 05/03/2026)
 
-**Status:** aprovado pelo João em 14/12 ("aprovado esse salve no pc e na pasta de amanha no drive"). Entregue em `POSTS/Carrossel Joel/NP J502_ser-dono-e-ser-chato/` e no Drive em `DEZEMBRO/15-12-2026/NP J502_ser-dono-e-ser-chato/` (sem horário ainda).
+**Status:** aprovado pelo João em 14/12 ("aprovado esse salve no pc e na pasta de amanha no drive"). Entregue em `POSTS/Carrossel Joel/NP J502_ser-dono-e-ser-chato/` e no Drive em `DEZEMBRO/15-12-2026/19h50_NP J502_ser-dono-e-ser-chato/` (post programado pra 15/12 às 19h50; pasta `19h50_NP J502_ser-dono-e-ser-chato`).
 **Origem:** um dos 3 carrosséis de melhor desempenho de março/2026 (ranking feito em 14/12 com o pacote de 15/11).
 **Base:** DVg0pCTkQx6 (05/03/2026): 491.548 de alcance, 59.125 interações, 17.478 compartilhamentos, 7.674 salvos, 2.026 seguidores, 928 comentários. Maior carrossel de março. Já repostado em 19/09 (132_ser-dono-e-ser-chato-repost, editorial-punch).
 **Regime de leitura:** `espinha`. Os beats e a ordem da base ficam; as palavras são novas e entram os tiques do Hélio, a pergunta que encurrala e o CTA do MBV.
