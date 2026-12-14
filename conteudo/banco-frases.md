@@ -1022,9 +1022,9 @@ Opções de 09/11 pra última frase da semana:
 | 223 | 04/02 | 309 | 26 mil | Empreender não é romântico. Nem fácil. | candidata |
 | 224 | 15/03 | 296 | 54 mil | Conforto parece paz. Mas, pra empresário, muitas vezes é só anestesia. | candidata |
 | 225 | 18/01 | 226 | 66 mil | A cada decisão empurrada com a barriga, um pedaço da sua autoridade vai embora. | candidata |
-| 226 | 07/01 | 214 | 27 mil | Tô cansado de ver empresário querendo parecer rico em vez de ser. | candidata |
-| 227 | 08/02 | 202 | 38 mil | O empresário adora dizer que falta tempo. Mas o que falta mesmo é coragem. | candidata |
-| 228 | 14/01 | 156 | 25 mil | O empresário que vive com medo de perder… já está preso. | candidata |
+| 226 | 07/01 | 214 | 27 mil | Tô cansado de ver empresário querendo parecer rico em vez de ser. | versão feita: J497 "Fachada bonita não paga conta." (14/12) |
+| 227 | 08/02 | 202 | 38 mil | O empresário adora dizer que falta tempo. Mas o que falta mesmo é coragem. | versão feita: J498 "Quem não decide culpa a agenda." (14/12) |
+| 228 | 14/01 | 156 | 25 mil | O empresário que vive com medo de perder… já está preso. | versão feita: J499 "Gaiola aberta não solta quem tem medo." (14/12) |
 | 229 | 22/02 | 145 | 20 mil | Crescer é abrir mão do orgulho para sustentar a visão. | candidata |
 | 230 | 15/02 | 135 | 22 mil | Tem muita gente com "posição" e zero presença. | candidata |
 
