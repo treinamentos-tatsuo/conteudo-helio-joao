@@ -1763,3 +1763,10 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - **DNA** (content20261212164345_301897): LIVE ~9h43 de 14/12. Post `Dg55yDkEdcO` (saiu 13/12 às **19h00**, não 19h50; "Vai fazer discurso na confraternização?…"). Link final `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-13-DNA&utm_content=https://www.instagram.com/p/Dg55yDkEdcO/` (147 chars, 1 `?`). Conferido recarregando: LIVE, post novo, posts de modelo fora, campaign e DM novas, 1 botão. Comentários antes da ativação: 3, nenhum com DNA → nenhuma DM manual.
 - Pegadinha: a aba do Chrome foi fechada no meio da primeira edição da LIDERANCA (edição perdida, nada salvo); refeita do zero numa aba nova.
 - NP tirado nos dois em `POSTS/Carrossel Joel/`. Drive: `12-12-2026/21h00_J491_junior-precisa-de-comando` (copiado agora) e `13-12-2026/19h00_J494_cultura-no-piloto-automatico` (renomeada: hora real e sem NP). post_id no registro-posts.csv.
+
+## 14/12/2026 — `IG | GLOBAL | 2026-12-14 | MANUAL | reel playbook manual` (reel do Hélio sobre IA, playbook e manual) — LIVE ~17h20 (pedido do João: "faça ela global e enviando para o link do mbv")
+- Automação content20261214202127_126709, duplicada da `IG | GLOBAL | 2026-12-08 | PLANEJAMENTO | planejamento estrategico 2027` (intocada, segue STOPPED). Gatilho "qualquer publicação ou Reel" (global, sem post amarrado, por isso sem `utm_content`).
+- Palavras: `MANUAL, manual, Manual`. Colisão: a busca "MANUAL" só achou a palavra no texto da DM da `IG | 2026-09-10 | PEQUENO` (específica); nenhuma automação com MANUAL de palavra-chave.
+- Respostas no comentário herdadas do modelo. DM (101 chars, escrita pelo Claude): "Empresa sem manual vive no improviso. Quer ver como eu ensino a colocar método na sua empresa no MBV?"
+- Botão `>> Quero ver <<` (trocado do `>> Quero o plano <<` do modelo) → `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-14-MANUAL-global` (104 chars, conferido).
+- Conferido recarregando: LIVE, gatilho global, palavras, DM inteira, campaign novo, link /v2, 1 botão, nada do modelo (PLANEJAMENTO/planejamento2027).
