@@ -1,6 +1,6 @@
 # J503 — Escolha o seu estresse (base: DWcJ_t_kdeb, 28/03/2026)
 
-**Status:** v1 (14/12), texto e render mostrados ao João juntos (pedido dele: "reescrever com outras palavras e fazer nesse formato carrossel joel"). Aguardando aprovação.
+**Status:** aprovado pelo João em 14/12 ("Aprovado, próximo"). Entregue em `POSTS/Carrossel Joel/NP J503_escolha-o-seu-estresse/`. Drive e data a definir (sugestão: segurar pra janeiro, o J472 com a mesma tese saiu em 07/12).
 **Origem:** um dos 3 carrosséis de melhor desempenho de março/2026 (ranking feito em 14/12 com o pacote de 15/11).
 **Base:** DWcJ_t_kdeb (28/03/2026): 235.501 de alcance, 23.639 interações, 5.997 compartilhamentos, 2.544 salvos, 372 seguidores, 59 comentários. Já reescrito no J472 (editorial-punch, palavra MAIOR), publicado em 07/12/2026 (DgqqvPeEeDL).
 **Regime de leitura:** `espinha`. Os beats e a ordem da base ficam; as palavras são novas e entram os tiques do Hélio, a pergunta que encurrala e o CTA do MBV.
