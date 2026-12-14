@@ -1770,3 +1770,13 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Respostas no comentário herdadas do modelo. DM (101 chars, escrita pelo Claude): "Empresa sem manual vive no improviso. Quer ver como eu ensino a colocar método na sua empresa no MBV?"
 - Botão `>> Quero ver <<` (trocado do `>> Quero o plano <<` do modelo) → `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-14-MANUAL-global` (104 chars, conferido).
 - Conferido recarregando: LIVE, gatilho global, palavras, DM inteira, campaign novo, link /v2, 1 botão, nada do modelo (PLANEJAMENTO/planejamento2027).
+
+## 14/12/2026 — `IG | 2026-12-14 | CLAREZA | isso nao e dividendo` (carrossel J492) — MONTADA STOPPED (renomeada de 2026-12-13), LIVE ~19h54 (post às 19h50)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-14-CLAREZA&utm_content=https://www.instagram.com/p/Dg8kS6xEVAf/` (151 chars, conferido por JS antes de salvar). O campaign saiu de 2026-12-13 pra 2026-12-14 com 0 cliques.
+- Palavras `CLAREZA, clareza, Clareza`. DM do kit: "Quem chama pró-labore de dividendo é empregado da própria empresa. Quer ver como eu ensino o dono a ter clareza nos números, no MBV?". Botão `>> Quero ver <<`.
+- Post `Dg8kS6xEVAf` (22:50 UTC), legenda "Muitas vezes o cara dirige uma empresa de 1 milhão, tira 40 mil por mês e fala que aquilo é dividendo...", capa "Isso não é dividendo p*** nenhuma." (1º card da grade, "há 2 minutos"). Antes presa a Dg094r4EcaQ.
+- Timer 19h51 disparou na hora. Atualização deixou o botão em "Ativar"; Ativar clicado. Conferido recarregando: LIVE, post novo, campaign novo, DM, 1 botão, nada do post velho. Nenhum comentário antes da ativação. content20261212160512_175811.
+
+## 14/12/2026 — `IG | 2026-12-14 | ELO | empresa nao e familia repost` (repost 359) — post saiu às 19h05, não às 21h
+- O João disse 21h, mas o post `Dg8fDBPEboX` subiu às 19h05 (22:05 UTC; legenda "Empresa não é família. Eu sustento isso: família releva, empresa precisa de placar."). Achado pela grade do Manychat ("há 47 minutos") ao ativar a CLAREZA.
+- Às 19h57 a ELO já estava LIVE e amarrada a ele, ativada por outra sessão; conferido por JS: LIVE, `Dg8fDBPEboX`, `2026-12-14-ELO`, `359-elo`, DM, 1 botão, nada do MACHADO (Dg5onukEYAH). Timer das 21h01 cancelado. A pasta do Drive já estava `19h05_359_...` sem NP. content20261214153035_895128.
