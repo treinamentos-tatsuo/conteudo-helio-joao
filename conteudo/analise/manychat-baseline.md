@@ -1790,3 +1790,11 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Timer de shell armado pra 18h36 + keep-awake do app; pasta do Drive renomeada pra `18h35_NP J516_promovido-executor-repost`.
 
 **Ativação (timer 18h36, disparou na hora):** post achado no perfil, `Dg_Aa7UkcwG` (datetime 21:35 UTC = 18h35), capa "Uma lição para líderes e donos / Você não foi promovido para continuar sendo o melhor executor da sala." com a foto do ator, legenda "Você foi promovido porque executava melhor do que todo mundo...". Na grade do editor era o 2º card (o 1º era o 359 Empresa não é família). `utm_content=https://www.instagram.com/p/Dg_Aa7UkcwG/` completado no próprio botão (link com 149 caracteres, um `?` só). Atualização → Ativar. Recarregado e conferido por JS: live, novo (Dg_Aa7UkcwG), camp 2026-12-15-LIDER, DM exata, 1 botão, nada do modelo ELO (Dg8fDBPEboX). LIVE ~2 min depois do post. Drive `15-12-2026/18h35_J516_promovido-executor-repost` e Desktop/REPOST/J516 sem NP.
+
+## 15/12/2026 — `IG | 2026-12-15 | CHATO | ser dono e ser chato` (carrossel J502) — MONTADA STOPPED ~09h00, LIVE ~19h53 (post às 19h50)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-15-CHATO&utm_content=https://www.instagram.com/p/Dg_JGaEEb0r/` (149 chars, conferido por JS).
+- Palavras `CHATO, chato, Chato`. Colisão: a busca achou COBRAR, PADRAO e a `IG | 2026-09-19 | CHATO | ser dono e ser chato repost` (específica, palavras DONO); nenhuma global.
+- DM do kit: "Ser dono é ser chato: quem não cobra ensina o time a não entregar. Quer ver como eu ensino o dono a comandar no MBV?". Botão `>> Quero ver <<`. Duplicada da CLAREZA (intocada).
+- Post `Dg_JGaEEb0r` (22:50 UTC), legenda "Quer ser amado pelo time inteiro? Então abre um bar...", 1º card da grade ("há 2 minutos").
+- Timer 19h51 na hora. Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão, nada do Dg8kS6xEVAf. Nenhum CHATO antes da ativação. content20261215120054_061134.
+- Pasta do Drive estava em `15-12-2026/POSTADAS/` (movida por outra sessão); renomeada lá pra `19h50_J502_...`.
