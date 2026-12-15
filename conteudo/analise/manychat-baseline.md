@@ -1780,3 +1780,11 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 ## 14/12/2026 — `IG | 2026-12-14 | ELO | empresa nao e familia repost` (repost 359) — post saiu às 19h05, não às 21h
 - O João disse 21h, mas o post `Dg8fDBPEboX` subiu às 19h05 (22:05 UTC; legenda "Empresa não é família. Eu sustento isso: família releva, empresa precisa de placar."). Achado pela grade do Manychat ("há 47 minutos") ao ativar a CLAREZA.
 - Às 19h57 a ELO já estava LIVE e amarrada a ele, ativada por outra sessão; conferido por JS: LIVE, `Dg8fDBPEboX`, `2026-12-14-ELO`, `359-elo`, DM, 1 botão, nada do MACHADO (Dg5onukEYAH). Timer das 21h01 cancelado. A pasta do Drive já estava `19h05_359_...` sem NP. content20261214153035_895128.
+
+## 15/12/2026 — `IG | 2026-12-15 | LIDER | promovido executor repost` (repost J516) — MONTADA STOPPED ~14h45, timer 18h36 (post programado pelo João pras 18h35)
+- Caminho imersão MBV. Repost de `DZDPAgTkRZx` (01/06/2026, "Você foi promovido porque executava melhor do que todo mundo"; capa "Uma lição para líderes e donos"), CTA original LÍDER mantido.
+- Palavras `LIDER, lider, Lider, LÍDER, líder, Líder`. Colisão: a global `lider` ("qualquer publicação") está STOPPED; as outras com LIDER (2026-09-10 só o time nomeia, 2026-10-16 líderes não só cobram repost, LIDERAR, LIDERES, LIDERANCA) são de post específico e não cruzam.
+- DM (100 caracteres, escrita pelo Claude): "Se ninguém cresce perto de você, você não está liderando. Quer ver como eu ensino a liderar no MBV?". Botão `>> Quero ver <<` (1 só).
+- Link `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-15-LIDER` (utm_content entra no post na ativação).
+- Modelo duplicado: `IG | 2026-12-14 | ELO | empresa nao e familia repost` (intocado). Automação content20261215172455_654387. Conferido após reload: STOPPED, palavras, DM, campaign novo, nada do ELO, 1 botão. Ainda presa ao post do ELO até a ativação.
+- Timer de shell armado pra 18h36 + keep-awake do app; pasta do Drive renomeada pra `18h35_NP J516_promovido-executor-repost`.
