@@ -6,9 +6,14 @@
 - **Conteúdo:** "06 problemas x 06 livros" (Lucro Primeiro; O Líder 360º; Mais Esperto que o Diabo; Atitude Mental Positiva; Como Falar Corretamente e Sem Inibições; Receita Previsível). Último slide: "Faltou algum nessa lista? Me diz aqui nos comentários." O original saiu em collab com @tatsuo.academy.
 - **Regime:** repost literal nos slides 1 a 7; o slide 8 ganhou oferta e CTA (ver abaixo).
 
-## Slides 1 a 7
+## Versão 2: identidade visual atual (16/12/2026, pedido do João)
 
-Literais, iguais ao original (PNGs em `instagram/`).
+"Deixe o conteúdo igual porém com a identidade visual mais atual." Refeito no visual do modelo **joel** (Montserrat, fundo branco/grafite/carmim, texto à esquerda, `@helio.tatsuo` embaixo), o mais recente do perfil. Texto igual ao da v1; só mudou a caixa (frase normal em vez de caixa alta, regra do modelo).
+
+- **Exceção ao modelo:** o joel não usa imagem, mas aqui a capa do livro é o conteúdo. Entra como card (recortado dos slides originais, `_scripts/capas/`), com título e autor ao lado.
+- **Capa:** sem a foto da mão, só "06 problemas x 06 livros" + "Arrasta pro lado →".
+- **CTA dividido em dois slides (8 → 9):** slide 8 carmim com a lei ("Livro te dá a ideia. / Quem coloca em prática na sua empresa é você."), slide 9 branco com a oferta e "Comenta PRÁTICA que eu te mando o link." Sem o telefone.
+- Fundos: 1 w · 2 w · 3 d · 4 w · 5 d · 6 w · 7 d · 8 r · 9 w. Gerador: `_scripts/build.py`. A arte antiga (v1, 8 slides) ficou em `_v1-arte-original/`.
 
 ## Legenda (post)
 
