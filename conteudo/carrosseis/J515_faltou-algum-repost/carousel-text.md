@@ -13,7 +13,7 @@
 - **Exceção ao modelo:** o joel não usa imagem, mas aqui a capa do livro é o conteúdo. Entra como card (recortado dos slides originais, `_scripts/capas/`), com título e autor ao lado.
 - **Capa:** sem a foto da mão, só "06 problemas x 06 livros" + "Arrasta pro lado →".
 - **CTA dividido em dois slides (8 → 9):** slide 8 carmim com a lei ("Livro te dá a ideia. / Quem coloca em prática na sua empresa é você."), slide 9 branco com a oferta e "Comenta PRÁTICA que eu te mando o link." Sem o telefone.
-- Fundos: 1 w · 2 w · 3 d · 4 w · 5 d · 6 w · 7 d · 8 r · 9 w. Gerador: `_scripts/build.py`. A arte antiga (v1, 8 slides) ficou em `_v1-arte-original/`.
+- Fundos: 1 a 7 brancos (pedido do João em 16/12: slides com livro todos no branco), 8 r, 9 w. Gerador: `_scripts/build.py`. A arte antiga (v1, 8 slides) ficou em `_v1-arte-original/`.
 
 ## Legenda (post)
 
