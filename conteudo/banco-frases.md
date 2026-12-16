@@ -1020,13 +1020,36 @@ Opções de 09/11 pra última frase da semana:
 | 221 | 22/03 | 402 | 40 mil | Você quer vida nova com cabeça velha. | versão feita: J495 "Chave velha não abre porta nova." (14/12) |
 | 222 | 11/02 | 334 | 34 mil | No mundo do empresário, o fracasso é um professor. | versão feita: J490 "Todo tombo é uma aula paga." (12/12) |
 | 223 | 04/02 | 309 | 26 mil | Empreender não é romântico. Nem fácil. | candidata |
-| 224 | 15/03 | 296 | 54 mil | Conforto parece paz. Mas, pra empresário, muitas vezes é só anestesia. | candidata |
-| 225 | 18/01 | 226 | 66 mil | A cada decisão empurrada com a barriga, um pedaço da sua autoridade vai embora. | candidata |
+| 224 | 15/03 | 296 | 54 mil | Conforto parece paz. Mas, pra empresário, muitas vezes é só anestesia. | versão feita: J523 "Analgésico não cura fratura." (16/12) |
+| 225 | 18/01 | 226 | 66 mil | A cada decisão empurrada com a barriga, um pedaço da sua autoridade vai embora. | versão feita: J524 "Fruta que ninguém colhe apodrece no pé." (16/12) |
 | 226 | 07/01 | 214 | 27 mil | Tô cansado de ver empresário querendo parecer rico em vez de ser. | versão feita: J497 "Fachada bonita não paga conta." (14/12) |
 | 227 | 08/02 | 202 | 38 mil | O empresário adora dizer que falta tempo. Mas o que falta mesmo é coragem. | versão feita: J498 "Quem não decide culpa a agenda." (14/12) |
 | 228 | 14/01 | 156 | 25 mil | O empresário que vive com medo de perder… já está preso. | versão feita: J499 "Gaiola aberta não solta quem tem medo." (14/12) |
-| 229 | 22/02 | 145 | 20 mil | Crescer é abrir mão do orgulho para sustentar a visão. | candidata |
-| 230 | 15/02 | 135 | 22 mil | Tem muita gente com "posição" e zero presença. | candidata |
+| 229 | 22/02 | 145 | 20 mil | Crescer é abrir mão do orgulho para sustentar a visão. | versão feita: J537 "Porta baixa só passa quem abaixa a cabeça." (16/12) |
+| 230 | 15/02 | 135 | 22 mil | Tem muita gente com "posição" e zero presença. | versão feita: J526 "Cadeira vazia não lidera ninguém." (16/12) |
 
 **Versões da 219 que sobraram (10/12):** "Arquibancada não cansa." (arquibancada vazia de várzea; indicada) · "Só cansa quem entrou no jogo." (bola gasta na linha do campo) · "Sapato gasto é de quem andou." (sapatos com a sola gasta) · "Quem nunca cansa é porque nunca começou." (trocar a imagem: tênis novo já é da J296). Espaçar da J430 e da J479.
 
+
+## Lote 32 — 16 frases filosóficas de 20/12 a 04/01 (16/12)
+
+> João pediu 16 frases novas, construídas com a lei primeiro e depois o objeto do dia a dia. As 231, 232, 234 e 245 são releituras das candidatas 224, 225, 230 e 229 do lote 31.
+
+| # | Frase | Lei | Status |
+|---|---|---|---|
+| 231 | Analgésico não cura fratura. | conforto disfarça o problema, não resolve | aprovada 16/12 (post J523, 20/12) |
+| 232 | Fruta que ninguém colhe apodrece no pé. | decisão adiada estraga | aprovada 16/12 (post J524, 21/12) |
+| 233 | Balde furado não enche a caixa d'água. | não adianta entrar mais se continua vazando | aprovada 16/12 (post J525, 22/12) |
+| 234 | Cadeira vazia não lidera ninguém. | autoridade vem da presença, não do cargo | aprovada 16/12 (post J526, 23/12) |
+| 235 | Pão quentinho de manhã é madrugada de alguém. | todo resultado bonito tem um trabalho que ninguém vê | aprovada 16/12 (post J527, 24/12) |
+| 236 | Quem planta sombra quase nunca senta nela. | o que vale a pena se constrói pra quem vem depois | aprovada 16/12 (post J528, 25/12) |
+| 237 | Mato que ninguém arranca toma o quintal. | o que você tolera se espalha | aprovada 16/12 (post J529, 26/12) |
+| 238 | Lupa só queima quando junta a luz. | força espalhada não faz efeito, foco faz | aprovada 16/12 (post J530, 27/12) |
+| 239 | Brasa fora da fogueira apaga. | sozinho, até quem tem fogo esfria | aprovada 16/12 (post J531, 28/12) |
+| 240 | Pneu que você não calibra, você troca. | a manutenção é barata, o conserto é caro | aprovada 16/12 (post J532, 29/12) |
+| 241 | Espelho não tem culpa da cara. | o que mostra o problema não é o problema | aprovada 16/12 (post J533, 30/12) |
+| 242 | A fruta de hoje é a poda do ano passado. | o resultado chega atrasado em relação à decisão | aprovada 16/12 (post J534, 31/12) |
+| 243 | Carro parado não faz curva. | só corrige a rota quem já está em movimento | aprovada 16/12 (post J535, 01/01) |
+| 244 | Escovar os dentes uma vez por mês não adianta. | o pequeno todo dia vence o grande de vez em quando | aprovada 16/12 (post J536, 02/01) |
+| 245 | Porta baixa só passa quem abaixa a cabeça. | crescer exige deixar o orgulho de lado | aprovada 16/12 (post J537, 03/01) |
+| 246 | Goteira pequena apodrece a viga. | descuido pequeno e repetido derruba o que é grande | aprovada 16/12 (post J538, 04/01) |
