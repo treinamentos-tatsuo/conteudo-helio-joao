@@ -1805,3 +1805,11 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - DM escrita pelo Claude (kit sem DM, 109 chars): "Vontade sem direção não leva a empresa a lugar nenhum. Quer ver como eu ensino o dono a montar método no MBV?". Botão `>> Quero ver <<`. Duplicada da CHATO (intocada).
 - Post `Dg_REamkWeG` (00:00 UTC de 16/12), legenda com "Vontade é combustível, não é direção" e "comenta METODO", capa "Talento sozinho não paga boleto." (1º card, "há 2 minutos").
 - Timer 21h01 na hora. Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão, nada do modelo. Nenhum comentário antes da ativação. content20261215120520_295334.
+
+## 16/12/2026 — Manychat DESLOGADO no Chrome deste PC: J501 (CAIXA) e J506 (FOCO) sem automação
+- 12h40: ao montar a FOCO (J506, programado 13h), o app.manychat.com caiu na tela de login (`/signin`). Login não é feito pelo Claude; João avisado às 12h45 e de novo às 13h01. Continuava deslogado às ~13h45.
+- J506 `DhA-5BAER2O` saiu às 13h00 ("Se a sua empresa fatura menos de 30 milhões por ano..."), sem automação. Link previsto: `/v2?...utm_campaign=2026-12-16-FOCO&utm_content=https://www.instagram.com/p/DhA-5BAER2O/`.
+- J501 `DhA4p18Efn9` (Casas Bahia, 12h05, palavra CAIXA) também sem automação; o João notou às ~13h40.
+- DM manual (texto aprovado pelo João: "Pode mandar") enviada pelo direct do @helio.tatsuo aos 12 que comentaram CAIXA até ~13h50: "Crescer vendendo a prazo sem caixa é virar o banco do cliente. Quer ver como eu ensino o dono a crescer com caixa próprio no MBV?" + `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-16-CAIXA&utm_content=https://www.instagram.com/p/DhA4p18Efn9/`. Cada envio conferido por JS (link com os 4 UTMs no balão).
+- **Pegadinha nova (direct do Instagram web):** digitar o link transforma `_texto_` em itálico e some com os `_` (quebra o UTM). Solução: colar o texto por evento `paste` (DataTransfer) no campo `[contenteditable][role=textbox]` e conferir que o `innerText` tem os 4 `_`. `ig.me/m/<user>` só abre conversa já existente; nos outros, perfil → Opções (`...`) → "Enviar mensagem" (cuidado: o 1º item do menu é Bloquear).
+- Pendente: montar CAIXA e FOCO assim que o João logar no Manychat.
