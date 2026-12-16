@@ -1798,3 +1798,10 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Post `Dg_JGaEEb0r` (22:50 UTC), legenda "Quer ser amado pelo time inteiro? Então abre um bar...", 1º card da grade ("há 2 minutos").
 - Timer 19h51 na hora. Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão, nada do Dg8kS6xEVAf. Nenhum CHATO antes da ativação. content20261215120054_061134.
 - Pasta do Drive estava em `15-12-2026/POSTADAS/` (movida por outra sessão); renomeada lá pra `19h50_J502_...`.
+
+## 15/12/2026 — `IG | 2026-12-15 | METODO | vontade sem direcao` (carrossel J505) — MONTADA STOPPED ~09h05, LIVE ~21h03 (post às 21h00)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-15-METODO&utm_content=https://www.instagram.com/p/Dg_REamkWeG/` (150 chars, conferido por JS).
+- Palavras `METODO, metodo, Metodo, MÉTODO, método, Método`. Colisão: só a `IG | 2026-09-05 | METODO | loja as seis` (específica) e FOLGA (texto); nenhuma global.
+- DM escrita pelo Claude (kit sem DM, 109 chars): "Vontade sem direção não leva a empresa a lugar nenhum. Quer ver como eu ensino o dono a montar método no MBV?". Botão `>> Quero ver <<`. Duplicada da CHATO (intocada).
+- Post `Dg_REamkWeG` (00:00 UTC de 16/12), legenda com "Vontade é combustível, não é direção" e "comenta METODO", capa "Talento sozinho não paga boleto." (1º card, "há 2 minutos").
+- Timer 21h01 na hora. Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão, nada do modelo. Nenhum comentário antes da ativação. content20261215120520_295334.
