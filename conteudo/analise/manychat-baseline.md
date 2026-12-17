@@ -1826,3 +1826,10 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Respostas no comentário herdadas. DM (107 chars, escrita pelo Claude): "Empresa é creche de adulto, e quem cuida é o dono. Quer ver como eu ensino a desenvolver o seu time no MBV?"
 - Botão `>> Quero ver <<` → `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-17-CULTURA-global` (105 chars, conferido).
 - Conferido recarregando: LIVE (botão Interromper), gatilho global, palavras, DM inteira, campaign novo, link /v2, 1 botão, nada do modelo (MANUAL).
+
+## 17/12/2026 — `IG | 2026-12-17 | COMANDO | porte medio repost` (repost J517) — MONTADA STOPPED ~15h50, LIVE ~18h38 (post às 18h35)
+- CTA literal do original: COMANDO. A global `Comando!! MBV` (qualquer publicação) segue **STOPPED** desde 15/10 (4.899 exec.), então sem colisão; as outras com "comando" (`IG | 2026-10-15 | COMANDO | ultimo a saber`, `comando repost`, etc.) são específicas.
+- Palavras `COMANDO, comando, Comando`. DM escrita pelo Claude (sem kit): "Porte médio é onde a empresa trava se o dono não comanda. Quer ver como eu ensino o dono a comandar no MBV?". Botão `>> Quero ver <<`. Duplicada da LEVE (intocada).
+- Link `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-17-COMANDO&utm_content=https://www.instagram.com/p/DhEKE14kZax/`.
+- Post `DhEKE14kZax` (21:35 UTC), legenda "O porte mais perigoso não é o pequeno. Nem o grande. É o médio.", 1º card ("há 2 minutos"). Timer 18h36 na hora; Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão. Nenhum comentário antes. content20261217184759_006452.
+- Drive: `17-12-2026/POSTADAS/18h35_J517_porte-medio-repost` (sem NP). Sem pasta no Desktop/POSTS e sem linha no registro-posts.csv (não etiquetado).
