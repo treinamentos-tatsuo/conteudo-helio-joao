@@ -262,7 +262,7 @@ function parede(w, h, { kicker, titulo, itens, lembrete3, kanji, kanjiLegenda, e
   :root { --graf: #3B3A3A; --vinho: #8E2B2F; }
   /* sem o overflow no html, o ensō vaza pra direita e o Chrome encolhe a página inteira no PDF (texto ia pro canto) */
   html, body { overflow: hidden; }
-  body { background: #F4F2EE; color: var(--graf); padding: 2.4rem 2rem 1.2rem; align-items: center; text-align: center; }
+  body { background: #FFF7E8; color: var(--graf); padding: 2.4rem 2rem 1.2rem; align-items: center; text-align: center; }
   .enso { position: absolute; width: 27rem; height: 27rem; left: -1.2rem; top: 3.2rem; z-index: 0; opacity: .3; }
   header, main, .rodape { position: relative; z-index: 1; }
   .ligacao { display: flex; align-items: center; justify-content: center; gap: .6rem; font-size: .7rem; letter-spacing: .02em; }
@@ -283,13 +283,13 @@ function parede(w, h, { kicker, titulo, itens, lembrete3, kanji, kanjiLegenda, e
     .ico svg { stroke: #fff; } .ico .v { stroke: #EBC9C9; } .ico .f { fill: #EBC9C9; }` : ''}
   ${estilo === 'bonecos' ? `ol { width: 15.6rem; } .ico { width: 2.75rem; height: 2.75rem; } .ico svg { stroke-width: 2.4; } li { padding: .08rem 0; gap: .6rem; } .lembrete { margin-top: .35rem; } .lembrete .cursiva { font-size: 1.75rem; }
     .ico .r { fill: #F1E1DE; } .ico .p { fill: var(--graf); stroke: none; } .ico .w { fill: #fff; } .ico .f { fill: var(--vinho); stroke: none; }
-    .ico .b { fill: var(--vinho); stroke: #F4F2EE; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3; }
-    .ico .ok { fill: var(--graf); stroke: #F4F2EE; stroke-width: 2; } .ico .okw { stroke: #fff; stroke-width: 2.8; } .ico .sf { fill: var(--graf); stroke: none; } .ico .sm { stroke: var(--graf); stroke-width: 5.4; } .ico .corpo { fill: var(--graf); stroke: none; }` : ''}
+    .ico .b { fill: var(--vinho); stroke: #FFF7E8; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3; }
+    .ico .ok { fill: var(--graf); stroke: #FFF7E8; stroke-width: 2; } .ico .okw { stroke: #fff; stroke-width: 2.8; } .ico .sf { fill: var(--graf); stroke: none; } .ico .sm { stroke: var(--graf); stroke-width: 5.4; } .ico .corpo { fill: var(--graf); stroke: none; }` : ''}
   ${estilo === 'divertido' ? `.ico { width: 2.25rem; height: 2.25rem; } .ico svg { stroke-width: 2.6; } li { padding: .2rem 0; gap: .7rem; } .lembrete { margin-top: .7rem; }
     .ico .r { fill: #F1E1DE; } .ico .p { fill: var(--graf); stroke: none; } .ico .w { fill: #fff; } .ico .bo { fill: #E6A4A1; stroke: none; }
-    .ico .b { fill: var(--vinho); stroke: #F4F2EE; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3.2; }` : ''}
+    .ico .b { fill: var(--vinho); stroke: #FFF7E8; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3.2; }` : ''}
   ${estilo === 'carinha' ? `.ico { width: 2rem; height: 2rem; } .ico .r { fill: #EAD9D6; } .ico .p { fill: var(--graf); stroke: none; }
-    .ico .b { fill: var(--vinho); stroke: #F4F2EE; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3.4; }` : ''}
+    .ico .b { fill: var(--vinho); stroke: #FFF7E8; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3.4; }` : ''}
   .lembrete { margin-top: 1.1rem; font-size: .8rem; line-height: 1.2; }
   .lembrete .cursiva { display: block; font-family: 'Great Vibes', cursive; font-size: 2rem; line-height: 1.05; color: var(--vinho); margin: .05rem 0 .1rem; }
   .rodape { width: 100%; justify-content: center; border-top: 0; padding-top: .4rem; }
@@ -307,7 +307,7 @@ function parede(w, h, { kicker, titulo, itens, lembrete3, kanji, kanjiLegenda, e
 // ---- Estilo parede para as demais placas ----
 const PAREDE_CSS = `
   :root { --graf: #3B3A3A; --vinho: #8E2B2F; }
-  body { background: #F4F2EE; color: var(--graf); }
+  body { background: #FFF7E8; color: var(--graf); }
   .enso { position: absolute; z-index: 0; opacity: .3; }
   header, main, .rodape, .kanji, .marca { position: relative; z-index: 1; }
   .anton { font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: .02em; line-height: 1.05; }
@@ -320,8 +320,8 @@ const PAREDE_CSS = `
   .ico svg { width: 100%; height: 100%; display: block; stroke: var(--graf); stroke-width: 2.4; }
   .ico .v { stroke: var(--vinho); } .ico .f { fill: var(--vinho); stroke: none; }
   .ico .r { fill: #F1E1DE; } .ico .p { fill: var(--graf); stroke: none; } .ico .w { fill: #fff; }
-  .ico .b { fill: var(--vinho); stroke: #F4F2EE; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3; }
-  .ico .ok { fill: var(--graf); stroke: #F4F2EE; stroke-width: 2; } .ico .okw { stroke: #fff; stroke-width: 2.8; } .ico .sf { fill: var(--graf); stroke: none; } .ico .sm { stroke: var(--graf); stroke-width: 5.4; } .ico .corpo { fill: var(--graf); stroke: none; }
+  .ico .b { fill: var(--vinho); stroke: #FFF7E8; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3; }
+  .ico .ok { fill: var(--graf); stroke: #FFF7E8; stroke-width: 2; } .ico .okw { stroke: #fff; stroke-width: 2.8; } .ico .sf { fill: var(--graf); stroke: none; } .ico .sm { stroke: var(--graf); stroke-width: 5.4; } .ico .corpo { fill: var(--graf); stroke: none; }
   .marca { font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--graf); }`;
 const KANJI = (k, legenda) => `<div class="kanji">${[...k].map(c => `<b>${c}</b>`).join('')}${legenda ? `<span>${legenda}</span>` : ''}</div>`;
 
@@ -405,8 +405,8 @@ const comParede = modelo => (w, h, dados) => {
   const lado = largo ? h * 1.3 : w * 1.25;
   const pos = largo ? `right:${-h * .3}mm;top:${-h * .15}mm` : `left:${-w * .08}mm;top:${h * .16}mm`;
   const css = `
-  :root { --verm: #8E2B2F; --capa: #F4F2EE; --tinta: #3B3A3A; --cinza: #6F6B67; --fio: rgba(59,58,58,.18); --card: #EAE5DE; --papel: #F4F2EE; }
-  html, body { overflow: hidden; } body { background: #F4F2EE !important; color: #3B3A3A !important; }
+  :root { --verm: #8E2B2F; --capa: #FFF7E8; --tinta: #3B3A3A; --cinza: #6F6B67; --fio: rgba(59,58,58,.18); --card: #EAE5DE; --papel: #FFF7E8; }
+  html, body { overflow: hidden; } body { background: #FFF7E8 !important; color: #3B3A3A !important; }
   .diag { display: none; }
   .enso { position: absolute; z-index: 0; opacity: .3; width: ${lado}mm; height: ${lado}mm; ${pos}; }
   header, main, ol, .rodape, .lembrete { position: relative; z-index: 1; }
@@ -420,8 +420,8 @@ const comParede = modelo => (w, h, dados) => {
   li.ic .ico { width: 2.7rem; height: 2.7rem; } li.ic { padding: .22rem 0; gap: .7rem; }
   .ico svg { width: 100%; height: 100%; display: block; stroke: #3B3A3A; stroke-width: 2.4; }
   .ico .v { stroke: #8E2B2F; } .ico .f { fill: #8E2B2F; stroke: none; } .ico .r { fill: #F1E1DE; } .ico .p { fill: #3B3A3A; stroke: none; } .ico .w { fill: #fff; }
-  .ico .b { fill: #8E2B2F; stroke: #F4F2EE; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3; }
-  .ico .ok { fill: #3B3A3A; stroke: #F4F2EE; stroke-width: 2; } .ico .okw { stroke: #fff; stroke-width: 2.8; }
+  .ico .b { fill: #8E2B2F; stroke: #FFF7E8; stroke-width: 2; } .ico .bw { stroke: #fff; stroke-width: 3; }
+  .ico .ok { fill: #3B3A3A; stroke: #FFF7E8; stroke-width: 2; } .ico .okw { stroke: #fff; stroke-width: 2.8; }
   .ico .sf { fill: #3B3A3A; stroke: none; } .ico .sm { stroke: #3B3A3A; stroke-width: 5.4; }</style>`;
   return modelo(w, h, dados).replace('</style>', css).replace('<body>', `<body>${enso(7)}`).replace(/#A00F0F/g, '#8E2B2F');
 };
@@ -506,7 +506,7 @@ function destaque(w, h, { kicker, titulo, linhas, ico }) {
 
 // Placa de porta: fio vermelho, nome em serifa, complemento em rótulo. Unidade = largura/20.
 // Pictogramas das portas dos banheiros: executivo de terno e executiva de blazer (busto, grafite chapado).
-const G = '#3B3A3A', V = '#8E2B2F', PELE = '#F4F2EE';
+const G = '#3B3A3A', V = '#8E2B2F', PELE = '#FFF7E8';
 const PICTO = {
   executivo: `<svg viewBox="0 0 64 64" stroke-linecap="round" stroke-linejoin="round">
     <path d="M10 64c0-13 7-20 22-22 15 2 22 9 22 22z" fill="${G}"/>
