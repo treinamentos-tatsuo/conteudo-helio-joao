@@ -1833,3 +1833,9 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Link `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-17-COMANDO&utm_content=https://www.instagram.com/p/DhEKE14kZax/`.
 - Post `DhEKE14kZax` (21:35 UTC), legenda "O porte mais perigoso não é o pequeno. Nem o grande. É o médio.", 1º card ("há 2 minutos"). Timer 18h36 na hora; Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão. Nenhum comentário antes. content20261217184759_006452.
 - Drive: `17-12-2026/POSTADAS/18h35_J517_porte-medio-repost` (sem NP). Sem pasta no Desktop/POSTS e sem linha no registro-posts.csv (não etiquetado).
+
+## 17/12/2026 — `IG | 2026-12-17 | JOGO | cansaco de quem joga` (carrossel J504) — MONTADA STOPPED ~14h35, LIVE ~19h53 (post às 19h50)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-17-JOGO&utm_content=https://www.instagram.com/p/DhESsIqESju/`.
+- Palavras `JOGO, jogo, Jogo`. Colisão: só a `IG | 2026-10-28 | JOGO | atalho pro sucesso repost` (específica). DM do kit: "Cansaço sem placar vira desgaste. Quer ver como eu ensino o dono a jogar com número no MBV?". Botão `>> Quero ver <<`. Duplicada da FOCO (intocada).
+- Post `DhESsIqESju` (22:50 UTC), legenda "Tá cansado de tocar empresa? Amigo, isso pode ser um ótimo sinal.", 1º card ("há 2 minutos"). Timer 19h51 na hora; Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão. Nenhum comentário antes. content20261217173346_237924.
+- NP retirado: POSTS `Carrossel Joel/J504_...`, Drive `17-12-2026/POSTADAS/19h50_J504_...`.
