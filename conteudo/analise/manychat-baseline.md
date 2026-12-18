@@ -1839,3 +1839,9 @@ Primeira automação por post na **conta Tatsuo Academy** do Manychat (`fb539029
 - Palavras `JOGO, jogo, Jogo`. Colisão: só a `IG | 2026-10-28 | JOGO | atalho pro sucesso repost` (específica). DM do kit: "Cansaço sem placar vira desgaste. Quer ver como eu ensino o dono a jogar com número no MBV?". Botão `>> Quero ver <<`. Duplicada da FOCO (intocada).
 - Post `DhESsIqESju` (22:50 UTC), legenda "Tá cansado de tocar empresa? Amigo, isso pode ser um ótimo sinal.", 1º card ("há 2 minutos"). Timer 19h51 na hora; Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão. Nenhum comentário antes. content20261217173346_237924.
 - NP retirado: POSTS `Carrossel Joel/J504_...`, Drive `17-12-2026/POSTADAS/19h50_J504_...`.
+
+## 17/12/2026 — `IG | 2026-12-17 | LEVE | na raca tem limite` (carrossel J507) — MONTADA STOPPED ~14h40, LIVE ~21h03 (post às 21h00)
+- Caminho MBV. Link: `https://mbv.tatsuoacademy.com/v2?utm_source=manychat&utm_medium=dm&utm_campaign=2026-12-17-LEVE&utm_content=https://www.instagram.com/p/DhEanmykfWa/`.
+- Palavras `LEVE, leve, Leve`. Colisão: só a `IG | 2026-08-27 | LEVE | solidao da presidencia` (específica). DM escrita pelo Claude (kit sem DM): "Crescer só no braço tem limite. Quer ver como eu ensino o dono a crescer mais leve, com método, no MBV?". Botão `>> Quero ver <<`. Duplicada da JOGO (intocada).
+- Post `DhEanmykfWa` (00:00 UTC de 18/12), legenda "Todo empresário que eu conheço começou do mesmo jeito: fazendo tudo no braço...", capa "fazendo tudo no braço." (1º card, "há 2 minutos"). Timer 21h01 na hora; Atualização → "Ativar" → Ativar. Conferido recarregando: LIVE, post novo, campaign, DM, 1 botão. Nenhum comentário antes. content20261217173630_842707.
+- NP retirado: POSTS `Carrossel Foto/J507_...`, Drive `17-12-2026/POSTADAS/21h00_J507_...`.
