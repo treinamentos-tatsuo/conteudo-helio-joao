@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'MontL';src:url('file:///C:/Users/DELL/AppData/Local/Microsoft/Windows/Fonts/Montserrat-Light.otf');}
+@font-face{font-family:'Bahn';src:url('file:///C:/Windows/Fonts/bahnschrift.ttf');}
+html,body{margin:0;padding:0;background:transparent;}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:transparent;}
+#txt{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:1040px;text-align:center;color:#fff;text-transform:uppercase;}
+.l{display:block;white-space:nowrap;}
+.w{display:inline-block;will-change:transform,opacity,filter;}
+/* contorno esfumaçado preto */
+.forte{text-shadow:0 0 6px rgba(0,0,0,.95),0 0 18px rgba(0,0,0,.85),0 0 42px rgba(0,0,0,.7),0 0 80px rgba(0,0,0,.5);}
+.fina{text-shadow:0 0 3px #000,0 0 8px #000,0 0 16px rgba(0,0,0,.95),0 0 30px rgba(0,0,0,.85),0 0 55px rgba(0,0,0,.7);}
+.fina{font-family:'MontL';letter-spacing:.1em;line-height:1.05;}
+.forte{font-family:'Bahn';font-variation-settings:'wght' 700,'wdth' 75;line-height:1.0;letter-spacing:.005em;}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="txt">
+    <span class="l fina" style="font-size:92px"><span class="w">Mas</span></span>
+    <span class="l fina" style="font-size:122px"><span class="w">você</span> <span class="w">sabe</span></span>
+    <span class="l fina" style="font-size:78px"><span class="w">o</span> <span class="w">que</span></span>
+    <span class="l fina" style="font-size:126px;margin-bottom:10px"><span class="w">tem</span></span>
+    <span class="l forte" style="font-size:340px"><span class="w big">aqui</span></span>
+    <span class="l forte" style="font-size:340px"><span class="w big">atrás?</span></span>
+  </div>
+</div>
+<script>
+window.TOTAL = 3.0;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const eout=k=>1-Math.pow(1-k,3);
+const eback=k=>{const c=1.6;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2);};
+const W=[...document.querySelectorAll('#txt .w')];
+function renderAt(t){
+  let n=0;
+  W.forEach((el,i)=>{
+    if(!el.classList.contains('big')){
+      // finas: entram uma a uma, saindo do desfoque e encolhendo até o lugar
+      const t0=0.08+i*0.17, k=eout(clamp((t-t0)/0.45,0,1));
+      el.style.opacity=k;
+      el.style.transform=`scale(${1+(1-k)*0.25})`;
+      el.style.filter=`blur(${(1-k)*12}px)`;
+    }else{
+      // AQUI / ATRÁS?: batem com força, uma depois da outra
+      const t0=1.32+n*0.2, p=clamp((t-t0)/0.32,0,1); n++;
+      el.style.opacity=clamp(p*3,0,1);
+      el.style.transform=`scale(${1.6-0.6*eback(p)})`;
+      el.style.filter=`blur(${(1-eout(p))*10}px)`;
+    }
+  });
+  const z=1+0.03*(t/window.TOTAL);
+  document.getElementById('txt').style.transform=`translate(-50%,-50%) scale(${z})`;
+}
+renderAt(0);
+</script>
+</body>
+</html>
