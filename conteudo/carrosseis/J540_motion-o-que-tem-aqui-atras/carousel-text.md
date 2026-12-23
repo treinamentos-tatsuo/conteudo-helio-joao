@@ -7,3 +7,9 @@
 
 ## Texto
 Mas você sabe o que tem aqui atrás?
+
+## v2 (23/12/2026) — troca de fontes industriais
+- Pedido do João: "troca de fontes com algo mais industrial".
+- Texto em caixa alta, 222 px. Fonte final: Bahnschrift Bold Condensed (cara de placa/DIN).
+- Cada palavra entra embaralhando fontes industriais (Stencil, OCR-A, Impact, Agency FB, Consolas Bold, Tw Cen Condensed, Bahnschrift) a cada 2 quadros, por 0,4 s, e assenta. Por volta de 1,8–2,0 s, um segundo embaralho rápido. A largura de cada palavra fica travada, pra frase não pular.
+- Arquivo: `motion/J540_o-que-tem-aqui-atras-v2.mp4`.
