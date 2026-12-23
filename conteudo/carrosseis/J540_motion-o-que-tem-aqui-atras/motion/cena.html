@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'MontXB';src:url('file:///C:/Users/DELL/AppData/Local/Microsoft/Windows/Fonts/Montserrat-ExtraBold.otf');}
+html,body{margin:0;padding:0;background:#000;}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;}
+#txt{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:940px;
+  font-family:'MontXB';font-size:128px;line-height:1.08;letter-spacing:-.01em;text-align:center;color:#fff;}
+#txt .l{display:block;white-space:nowrap;}
+#txt .w{display:inline-block;will-change:transform,opacity,filter;}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="txt">
+    <span class="l"><span class="w">Mas</span> <span class="w">você</span></span>
+    <span class="l"><span class="w">sabe</span> <span class="w">o</span> <span class="w">que</span></span>
+    <span class="l"><span class="w">tem</span> <span class="w">aqui</span></span>
+    <span class="l"><span class="w">atrás?</span></span>
+  </div>
+</div>
+<script>
+window.TOTAL = 3.0;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const eout=k=>1-Math.pow(1-k,3);
+const W=[...document.querySelectorAll('#txt .w')];
+const txt=document.getElementById('txt');
+// cada palavra entra subindo e desfocando-se, uma depois da outra
+function renderAt(t){
+  W.forEach((el,i)=>{
+    const t0=0.08+i*0.11, k=eout(clamp((t-t0)/0.38,0,1));
+    el.style.opacity=k;
+    el.style.transform=`translateY(${(1-k)*60}px)`;
+    el.style.filter=`blur(${(1-k)*14}px)`;
+  });
+  // leve aproximação contínua durante o vídeo todo
+  const z=1+0.035*(t/window.TOTAL);
+  txt.style.transform=`translate(-50%,-50%) scale(${z})`;
+}
+renderAt(0);
+</script>
+</body>
+</html>
